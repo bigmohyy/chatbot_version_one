@@ -1,0 +1,43 @@
+[
+  {
+    "question": "What does the name 'Meni' imply about King Narmer's reign?",
+    "tokens": [
+      "Meni",
+      "imply",
+      "King",
+      "Narmer",
+      "reign"
+    ],
+    "ner_output": [
+      [
+        "Meni",
+        "O"
+      ],
+      [
+        "imply",
+        "O"
+      ],
+      [
+        "King",
+        "O"
+      ],
+      [
+        "Narmer",
+        "B-PHARAOH"
+      ],
+      [
+        "reign",
+        "O"
+      ]
+    ],
+    "labeled_query": [
+      [
+        "narmer",
+        "PHARAOH"
+      ]
+    ],
+    "results": [
+      {
+        "combined_score": 0.7462408439162305,
+        "bm25_score": 2.545530987084512,
+        "faiss_distance": 

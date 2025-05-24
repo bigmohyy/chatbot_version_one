@@ -1,0 +1,5207 @@
+[
+  {
+    "text": "What is the main debate surrounding Amenmesse's identity?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Amenmesse's identity",
+        "start": 31,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "What does some evidence suggest about Amenmesse's relationship to Seti II?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Amenmesse's relationship to Seti II",
+        "start": 33,
+        "end": 67
+      },
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 60,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "text": "What alternative interpretation exists about Amenmesse's claim to the throne?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Amenmesse's claim to the throne",
+        "start": 42,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "text": "Who is Takhat, and why is her role unclear?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Takhat",
+        "start": 7,
+        "end": 13
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "her role",
+        "start": 24,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "What do some scholars propose about the name \"Takhat\"?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "the name \"Takhat\"",
+        "start": 33,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "How is Takhat's depiction possibly linked to Seti II's victory?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Takhat's depiction",
+        "start": 7,
+        "end": 25
+      },
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II's victory",
+        "start": 44,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "text": "Who was Paneb, and what was he accused of?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Paneb",
+        "start": 7,
+        "end": 12
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "he accused of",
+        "start": 25,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "What does the trial of Paneb reveal about the period?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "the trial of Paneb",
+        "start": 10,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "text": "What is unclear about the \"war\" mentioned in records related to Paneb's trial?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "the \"war\" mentioned in records",
+        "start": 19,
+        "end": 48
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Paneb's trial",
+        "start": 63,
+        "end": 76
+      }
+    ]
+  },
+  {
+    "text": "What broader historical conflicts are hinted at in these debates?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "broader historical conflicts",
+        "start": 5,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "text": "When did Seti II die?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "entity": "DEATH",
+        "value": "die",
+        "start": 17,
+        "end": 20,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How long did Seti II rule before his death?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "entity": "DEATH",
+        "value": "rule before his death",
+        "start": 21,
+        "end": 41,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "When was Seti II’s death announced to the workers at Deir el-Medina?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "entity": "DEATH",
+        "value": "death announced to the workers at Deir el-Medina",
+        "start": 18,
+        "end": 64,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where was Seti II buried?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "entity": "DEATH",
+        "value": "buried",
+        "start": 18,
+        "end": 24,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Was Seti II’s tomb completed at the time of his death?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 7,
+        "end": 14
+      },
+      {
+        "entity": "DEATH",
+        "value": "tomb completed at the time of his death",
+        "start": 15,
+        "end": 52,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "In which year and month (Egyptian calendar) was Seti II’s death announced?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 53,
+        "end": 60
+      },
+      {
+        "entity": "DEATH",
+        "value": "year and month (Egyptian calendar) was death announced",
+        "start": 10,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How is Seti II’s burial site identified in the Valley of the Kings?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "entity": "DEATH",
+        "value": "burial site identified in the Valley of the Kings",
+        "start": 16,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How is Seti II's reign characterized in terms of stability?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "entity": "LEGACY",
+        "value": "reign characterized in terms of stability",
+        "start": 19,
+        "end": 55,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What types of construction projects did Seti II undertake?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 42,
+        "end": 49
+      },
+      {
+        "entity": "LEGACY",
+        "value": "construction projects",
+        "start": 20,
+        "end": 40,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why is Seti II remembered in modern times?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "entity": "LEGACY",
+        "value": "remembered in modern times",
+        "start": 19,
+        "end": 43,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What significant discovery was made in KV56?",
+    "entities": [
+      {
+        "entity": "LEGACY",
+        "value": "significant discovery was made in KV56",
+        "start": 5,
+        "end": 39,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was Seti II's main historical conflict?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "entity": "LEGACY",
+        "value": "main historical conflict",
+        "start": 21,
+        "end": 42,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What action was taken against Amenmesse's memory after the conflict?",
+    "entities": [
+      {
+        "entity": "LEGACY",
+        "value": "action was taken against Amenmesse's memory after the conflict",
+        "start": 5,
+        "end": 60,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the Trial of Paneb reveal about Seti II's reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 41,
+        "end": 48
+      },
+      {
+        "entity": "LEGACY",
+        "value": "Trial of Paneb reveal about reign",
+        "start": 10,
+        "end": 40,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did the pharaoh contribute to Egypt's architectural heritage?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "pharaoh",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "LEGACY",
+        "value": "contribute to Egypt's architectural heritage",
+        "start": 23,
+        "end": 63,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the \"Gold Tomb\" (KV56) indicate about his reign?",
+    "entities": [
+      {
+        "entity": "LEGACY",
+        "value": "\"Gold Tomb\" (KV56) indicate about his reign",
+        "start": 10,
+        "end": 49,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What were the major challenges during Seti II's rule?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 35,
+        "end": 42
+      },
+      {
+        "entity": "LEGACY",
+        "value": "major challenges during rule",
+        "start": 14,
+        "end": 42,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Chancellor Bay, and why was his promotion significant?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "Chancellor Bay",
+        "start": 4,
+        "end": 18
+      },
+      {
+        "entity": "Administration and Governance",
+        "value": "promotion significant",
+        "start": 39,
+        "end": 59,
+        "parent": "Chancellor Bay"
+      }
+    ]
+  },
+  {
+    "text": "What made Bay’s rise to power unusual during this period?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "Bay’s rise to power unusual",
+        "start": 9,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "Which regions did Amenmesse control before his defeat?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "regions",
+        "start": 12,
+        "end": 19,
+        "parent": "Amenmesse"
+      }
+    ]
+  },
+  {
+    "text": "How did the pharaoh Seti II respond to Amenmesse’s rebellion?",
+    "entities": [
+      {
+        "entity": "pharaoh",
+        "value": "Seti II",
+        "start": 18,
+        "end": 25
+      },
+      {
+        "entity": "Administration and Governance",
+        "value": "Amenmesse’s rebellion",
+        "start": 34,
+        "end": 54,
+        "parent": "pharaoh"
+      }
+    ]
+  },
+  {
+    "text": "What happened to Amenmesse’s legacy after his defeat?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "Amenmesse’s legacy",
+        "start": 16,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "What was the Trial of Paneb, and what did it reveal?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "Trial of Paneb",
+        "start": 12,
+        "end": 25
+      },
+      {
+        "entity": "Administration and Governance",
+        "value": "what did it reveal",
+        "start": 31,
+        "end": 48,
+        "parent": "Trial of Paneb"
+      }
+    ]
+  },
+  {
+    "text": "Where did Paneb work, and what crimes was he accused of?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "Paneb work",
+        "start": 9,
+        "end": 19
+      },
+      {
+        "entity": "Administration and Governance",
+        "value": "crimes was he accused of",
+        "start": 25,
+        "end": 47,
+        "parent": "Paneb"
+      }
+    ]
+  },
+  {
+    "text": "Who was Neferhotep in relation to Paneb?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "Neferhotep",
+        "start": 8,
+        "end": 18,
+        "parent": "Paneb"
+      }
+    ]
+  },
+  {
+    "text": "What specific theft was Paneb accused of committing?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "specific theft",
+        "start": 5,
+        "end": 19,
+        "parent": "Paneb"
+      }
+    ]
+  },
+  {
+    "text": "How did internal conflicts impact Seti II’s reign?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "internal conflicts",
+        "start": 8,
+        "end": 25
+      },
+      {
+        "entity": "pharaoh",
+        "value": "Seti II’s reign",
+        "start": 33,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "Which gods did Seti II honor in his religious practices?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 11,
+        "end": 18
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "gods did honor in his religious practices",
+        "start": 19,
+        "end": 55,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What type of structures did the pharaoh build as part of his religious activities?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "pharaoh",
+        "start": 25,
+        "end": 32
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "type of structures did build as part of his religious activities",
+        "start": 33,
+        "end": 86,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which temple did Seti II construct in the Timna Valley?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 16,
+        "end": 23
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "temple did construct in the Timna Valley",
+        "start": 24,
+        "end": 60,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "At which major religious site did Seti II make additions?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 35,
+        "end": 42
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "major religious site did make additions",
+        "start": 43,
+        "end": 78,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Did Seti II introduce new religious practices, or did he follow tradition?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "introduce new religious practices, or did follow tradition",
+        "start": 12,
+        "end": 66,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What happened to KV15 during Amenmesse's usurpation?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "KV15",
+        "start": 16,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "text": "Who was originally buried in KV13?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "KV13",
+        "start": 26,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "text": "Which queen was KV14 built for?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "KV14",
+        "start": 13,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "text": "What metal mining operations did Seti II expand?",
+    "entities": [
+      {
+        "entity": "pharaoh",
+        "value": "Seti II",
+        "start": 35,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "What structure did Seti II add to Karnak Temple?",
+    "entities": [
+      {
+        "entity": "pharaoh",
+        "value": "Seti II",
+        "start": 21,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "text": "Which deities were honored in Seti II's chapels at Karnak?",
+    "entities": [
+      {
+        "entity": "pharaoh",
+        "value": "Seti II",
+        "start": 31,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "What was the function of the barge station founded by Seti II?",
+    "entities": [
+      {
+        "entity": "pharaoh",
+        "value": "Seti II",
+        "start": 45,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh restored KV15 after its vandalism?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "KV15",
+        "start": 25,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "What type of conflicts characterized Seti II's reign rather than external military campaigns?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 29,
+        "end": 36
+      },
+      {
+        "entity": "Military Campaigns",
+        "value": "type of conflicts",
+        "start": 5,
+        "end": 22,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Seti II's main internal rival during his reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "entity": "Military Campaigns",
+        "value": "main internal rival",
+        "start": 16,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Were there any significant external military campaigns during this pharaoh's rule?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "pharaoh",
+        "start": 60,
+        "end": 67
+      },
+      {
+        "entity": "Military Campaigns",
+        "value": "significant external military campaigns",
+        "start": 16,
+        "end": 53,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What economic challenges likely faced Egypt during this period?",
+    "entities": [
+      {
+        "entity": "Economic Policies",
+        "value": "economic challenges",
+        "start": 5,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "text": "How might Seti II have used economic policies to stabilize Egypt?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "entity": "Economic Policies",
+        "value": "economic policies to stabilize Egypt",
+        "start": 21,
+        "end": 54,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the primary focus of Seti II's economic management?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 24,
+        "end": 31
+      },
+      {
+        "entity": "Economic Policies",
+        "value": "primary focus of economic management",
+        "start": 8,
+        "end": 42,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What social issues needed addressing after Amenmesse's usurpation?",
+    "entities": [
+      {
+        "entity": "Social Reforms",
+        "value": "social issues needed addressing",
+        "start": 5,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "What were Seti II's main social reform efforts focused on?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "entity": "Social Reforms",
+        "value": "main social reform efforts focused on",
+        "start": 18,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Did the original text explicitly mention Seti II's military campaigns?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 42,
+        "end": 49
+      },
+      {
+        "entity": "Military Campaigns",
+        "value": "military campaigns",
+        "start": 50,
+        "end": 67,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the main goal of Seti II's reign following the conflict with Amenmesse?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 23,
+        "end": 30
+      },
+      {
+        "entity": "Social Reforms",
+        "value": "main goal of reign",
+        "start": 8,
+        "end": 25,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which dynasty did Seti II belong to?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 17,
+        "end": 24
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "dynasty",
+        "start": 10,
+        "end": 17,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Seti II's immediate predecessor as pharaoh?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "immediate predecessor",
+        "start": 19,
+        "end": 40,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who succeeded Seti II as ruler of Egypt?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 15,
+        "end": 22
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "succeeded",
+        "start": 4,
+        "end": 13,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who were Seti II's parents?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "parents",
+        "start": 20,
+        "end": 27,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Seti II's Senior Queen who later became pharaoh?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "Senior Queen",
+        "start": 19,
+        "end": 31,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which possible wife of Seti II might have been the mother of Amenmesse?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 20,
+        "end": 27
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "possible wife",
+        "start": 9,
+        "end": 22,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Seti II's successor who might have been his son?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "successor",
+        "start": 19,
+        "end": 28,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was Seti II's throne name?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "throne name",
+        "start": 23,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which rival took control of Thebes and Nubia during Seti II's reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 51,
+        "end": 58
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "rival",
+        "start": 9,
+        "end": 14,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What action did Seti II take after defeating his rival?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 19,
+        "end": 26
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "defeating his rival",
+        "start": 5,
+        "end": 11,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was the fifth pharaoh of Egypt’s 19th Dynasty?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 7,
+        "end": 13
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "fifth pharaoh of Egypt’s 19th Dynasty",
+        "start": 7,
+        "end": 41,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What were the dates of this ruler’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "dates of this ruler’s reign",
+        "start": 5,
+        "end": 31,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the throne name Userkheperure Setepenre mean?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "throne name Userkheperure Setepenre mean",
+        "start": 5,
+        "end": 45,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What major challenge did the pharaoh face during his rule?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "major challenge did the pharaoh face during his rule",
+        "start": 5,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who temporarily seized control of Thebes and Nubia during this reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "temporarily seized control of Thebes and Nubia during this reign",
+        "start": 5,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Did the ruler successfully reclaim power after the usurpation?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "successfully reclaim power after the usurpation",
+        "start": 5,
+        "end": 48,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What is Seti II known for constructing?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "known for constructing",
+        "start": 15,
+        "end": 36,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which non-royal official gained significant power under this pharaoh?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "non-royal official gained significant power under this pharaoh",
+        "start": 5,
+        "end": 59,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How long did the pharaoh rule Egypt?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "long did the pharaoh rule Egypt",
+        "start": 5,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the dynasty of this Egyptian ruler?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Seti II",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "dynasty of this Egyptian ruler",
+        "start": 5,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What marked Merneptah's reign in terms of Egypt's stability?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 5,
+        "end": 21
+      },
+      {
+        "entity": "LEGACY",
+        "value": "Egypt's stability",
+        "start": 36,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "text": "What is the Merneptah Stele, and why is it significant?",
+    "entities": [
+      {
+        "entity": "LEGACY",
+        "value": "Merneptah",
+        "start": 12,
+        "end": 26
+      },
+      {
+        "entity": "LEGACY",
+        "value": "significant",
+        "start": 42,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "What ancient group does the Merneptah Stele mention for the first time?",
+    "entities": [
+      {
+        "entity": "LEGACY",
+        "value": "Merneptah",
+        "start": 30,
+        "end": 44
+      },
+      {
+        "entity": "LEGACY",
+        "value": "mention for the first time",
+        "start": 45,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "text": "How is the pharaoh primarily remembered in modern times?",
+    "entities": {
+      "entity": "LEGACY",
+      "value": "primarily remembered in modern times",
+      "start": 19,
+      "end": 53
+    }
+  },
+  {
+    "text": "Why is the Merneptah Stele important for historians?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 12,
+        "end": 26
+      },
+      {
+        "entity": "LEGACY",
+        "value": "important for historians",
+        "start": 27,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "What military achievements helped secure Egypt’s borders under this ruler?",
+    "entities": [
+      {
+        "entity": "LEGACY",
+        "value": "military achievements",
+        "start": 5,
+        "end": 26
+      },
+      {
+        "entity": "LEGACY",
+        "value": "secure Egypt’s borders",
+        "start": 33,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "text": "Which groups did the pharaoh defeat to protect Egypt’s western frontier?",
+    "entities": {
+      "entity": "LEGACY",
+      "value": "defeat to protect Egypt’s western frontier",
+      "start": 23,
+      "end": 63
+    }
+  },
+  {
+    "text": "Why is the mention of Israel on the stele crucial for biblical studies?",
+    "entities": [
+      {
+        "entity": "LEGACY",
+        "value": "mention of Israel on the stele",
+        "start": 12,
+        "end": 39
+      },
+      {
+        "entity": "LEGACY",
+        "value": "crucial for biblical studies",
+        "start": 40,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "text": "Did Merneptah’s reign follow a period of long rule by another pharaoh?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 4,
+        "end": 20
+      },
+      {
+        "entity": "LEGACY",
+        "value": "follow a period of long rule by another pharaoh",
+        "start": 21,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "What does the Merneptah Stele reveal about ancient geopolitical conflicts?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 15,
+        "end": 29
+      },
+      {
+        "entity": "LEGACY",
+        "value": "reveal about ancient geopolitical conflicts",
+        "start": 30,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "text": "Who were the Ekwesh, and why is their identity debated?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Ekwesh",
+        "start": 11,
+        "end": 17
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "their identity debated",
+        "start": 33,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "text": "What detail about the Ekwesh conflicts with the theory that they were Greek?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Ekwesh",
+        "start": 20,
+        "end": 26
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "conflicts with the theory that they were Greek",
+        "start": 27,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "text": "Why do some scholars doubt that the Ekwesh were Greek?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Ekwesh",
+        "start": 33,
+        "end": 39
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "doubt that they were Greek",
+        "start": 40,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "text": "What claim does the Merneptah Stele make about Israel?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 19,
+        "end": 33
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "claim about Israel",
+        "start": 34,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "Does archaeological evidence support the stele’s claim that Israel was wiped out?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "archaeological evidence",
+        "start": 5,
+        "end": 29
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "stele’s claim that Israel was wiped out",
+        "start": 38,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "text": "What does the survival of Israel suggest about the stele’s accuracy?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "survival of Israel",
+        "start": 10,
+        "end": 27
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "stele’s accuracy",
+        "start": 48,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "text": "Could the pharaoh’s inscription about Israel’s destruction have been exaggerated?",
+    "entities": {
+      "entity": "CONTRADICTIONS",
+      "value": "Israel’s destruction have been exaggerated",
+      "start": 38,
+      "end": 77
+    }
+  },
+  {
+    "text": "What possible reason would Merneptah have for exaggerating Israel’s defeat?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 25,
+        "end": 34
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "exaggerating Israel’s defeat",
+        "start": 39,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "How does the Merneptah Stele contribute to debates on ancient propaganda?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 13,
+        "end": 27
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "contribute to debates on ancient propaganda",
+        "start": 28,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "text": "What does the Ekwesh circumcision detail reveal about historical records?",
+    "entities": [
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "Ekwesh circumcision detail",
+        "start": 10,
+        "end": 34
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "reveal about historical records",
+        "start": 35,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "What major change did the pharaoh make to Egypt’s administrative center?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 24,
+        "end": 32
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "major change to Egypt’s administrative center",
+        "start": 37,
+        "end": 77,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where was the new royal palace built in Memphis?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "new royal palace built in Memphis",
+        "start": 10,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "text": "Who excavated the palace in Memphis, and when?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "excavated the palace in Memphis",
+        "start": 4,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "Why did Merneptah relocate the capital back to Memphis?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "relocate the capital back to Memphis",
+        "start": 18,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What significant structure was built near the temple of Ptah?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "significant structure built near the temple of Ptah",
+        "start": 5,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "Which gods did the pharaoh honor during his reign?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "gods did the pharaoh honor during his reign",
+        "start": 8,
+        "end": 47,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Merneptah attribute his military victories in inscriptions?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "attribute his military victories in inscriptions",
+        "start": 18,
+        "end": 63,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What role did Amun play in the pharaoh’s battles?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "role did Amun play in the pharaoh’s battles",
+        "start": 5,
+        "end": 43,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Did religious practices change under this ruler’s reign?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "religious practices change under this ruler’s reign",
+        "start": 4,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "Why were victory inscriptions important to Merneptah’s rule?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 43,
+        "end": 52
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "victory inscriptions important to Merneptah’s rule",
+        "start": 8,
+        "end": 52,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did the pharaoh maintain control over Egypt?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "maintain control over Egypt",
+        "start": 24,
+        "end": 48,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was a key reason for moving the capital to Memphis?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "key reason for moving the capital to Memphis",
+        "start": 10,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "Did Merneptah follow his father’s policies?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 4,
+        "end": 13
+      },
+      {
+        "entity": "Administration and Governance",
+        "value": "follow his father’s policies",
+        "start": 14,
+        "end": 39,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which external threats did the ruler successfully defend against?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "external threats did the ruler successfully defend against",
+        "start": 8,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "text": "Why was stability maintained during this reign?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "stability maintained during this reign",
+        "start": 8,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "What economic demands did Merneptah's military campaigns create?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 25,
+        "end": 34
+      },
+      {
+        "entity": "ECONOMIC_POLICIES",
+        "value": "economic demands",
+        "start": 5,
+        "end": 22,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How might the pharaoh’s administrative reforms have impacted Egypt’s economy?",
+    "entities": [
+      {
+        "entity": "ECONOMIC_POLICIES",
+        "value": "administrative reforms",
+        "start": 24,
+        "end": 46,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "ECONOMIC_POLICIES",
+        "value": "Egypt’s economy",
+        "start": 65,
+        "end": 80,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Were there any recorded financial strategies during this ruler’s reign?",
+    "entities": [
+      {
+        "entity": "ECONOMIC_POLICIES",
+        "value": "financial strategies",
+        "start": 30,
+        "end": 49,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Merneptah ensure social stability after Ramesses II’s long reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social stability",
+        "start": 24,
+        "end": 40,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Did the pharaoh introduce any notable policies affecting daily life?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "notable policies affecting daily life",
+        "start": 29,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why was maintaining order important during this period?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "maintaining order",
+        "start": 7,
+        "end": 24,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "In which regnal year did the pharaoh defeat the Libyans and Sea Peoples?",
+    "entities": [
+      {
+        "entity": "Military Campaigns",
+        "value": "regnal year",
+        "start": 12,
+        "end": 23,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where did the battle against the Libyans and Sea Peoples take place?",
+    "entities": [
+      {
+        "entity": "Military Campaigns",
+        "value": "battle against the Libyans and Sea Peoples",
+        "start": 9,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "Which groups were among the invaders defeated by Merneptah?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 45,
+        "end": 54
+      },
+      {
+        "entity": "Military Campaigns",
+        "value": "groups were among the invaders",
+        "start": 7,
+        "end": 37,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How many enemy soldiers did Merneptah claim to have killed?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 30,
+        "end": 39
+      },
+      {
+        "entity": "Military Campaigns",
+        "value": "enemy soldiers",
+        "start": 16,
+        "end": 30,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What gruesome practice was used to count the dead enemies?",
+    "entities": [
+      {
+        "entity": "Military Campaigns",
+        "value": "gruesome practice was used to count the dead enemies",
+        "start": 5,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "text": "What happened to the circumcised dead after the battle?",
+    "entities": [
+      {
+        "entity": "Military Campaigns",
+        "value": "circumcised dead after the battle",
+        "start": 16,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "text": "What region did the pharaoh suppress revolts in, as recorded on the Merneptah Stele?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 71,
+        "end": 80
+      },
+      {
+        "entity": "Military Campaigns",
+        "value": "region did the pharaoh suppress revolts in",
+        "start": 5,
+        "end": 43,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What famous inscription mentions the destruction of Israel?",
+    "entities": [
+      {
+        "entity": "Military Campaigns",
+        "value": "famous inscription mentions the destruction of Israel",
+        "start": 5,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "text": "How does the Merneptah Stele describe Israel?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "entity": "Military Campaigns",
+        "value": "describe Israel",
+        "start": 25,
+        "end": 39,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why is the Merneptah Stele significant in biblical archaeology?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Merneptah",
+        "start": 12,
+        "end": 21
+      },
+      {
+        "entity": "Military Campaigns",
+        "value": "significant in biblical archaeology",
+        "start": 28,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the new capital established by Ramesses II?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 38,
+        "end": 49
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "new capital",
+        "start": 12,
+        "end": 23,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What types of structures dominated Pi-Ramesses?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "structures dominated Pi-Ramesses",
+        "start": 12,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "Where is the Ramesseum located, and what does it feature?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "Ramesseum",
+        "start": 12,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "text": "What are the Abu Simbel temples, and who were they dedicated to?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "Abu Simbel temples",
+        "start": 12,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "Name four other temple sites built or restored by the pharaoh.",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "other temple sites built or restored",
+        "start": 10,
+        "end": 42,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Ramesses II ensure his monuments would last?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 8,
+        "end": 19
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "ensure his monuments would last",
+        "start": 20,
+        "end": 48,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was unique about the construction of Abu Simbel?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "construction of Abu Simbel",
+        "start": 22,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "text": "Why was Pi-Ramesses strategically important?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "Pi-Ramesses strategically important",
+        "start": 8,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "What role did art play in Ramesses II’s monuments?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 29,
+        "end": 40
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "role did art play",
+        "start": 8,
+        "end": 36,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which temple served as Ramesses II’s mortuary complex?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 30,
+        "end": 41
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "mortuary complex",
+        "start": 42,
+        "end": 58,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which gods did Ramesses II promote?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 17,
+        "end": 28
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "gods promote",
+        "start": 8,
+        "end": 20,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the purpose of the temples he built?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "purpose of the temples he built",
+        "start": 8,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "text": "How many Sed festivals did the pharaoh celebrate?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "Sed festivals",
+        "start": 12,
+        "end": 32,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the significance of the Sed festival?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "significance of the Sed festival",
+        "start": 8,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "Name two major temples linked to Ramesses II’s religious devotion.",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 42,
+        "end": 53
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "major temples linked to religious devotion",
+        "start": 10,
+        "end": 50,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did the ruler reinforce his divine status?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "reinforce his divine status",
+        "start": 16,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "text": "What was the connection between Abu Simbel and solar alignment?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "connection between Abu Simbel and solar alignment",
+        "start": 12,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "text": "Why were traditional deities important to Ramesses II’s rule?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 48,
+        "end": 59
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "traditional deities important to rule",
+        "start": 8,
+        "end": 42,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did temple construction serve political purposes?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "temple construction serve political purposes",
+        "start": 8,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "What religious role did the pharaoh claim?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "religious role claim",
+        "start": 8,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "text": "How did Ramesses II maintain stability in Egypt?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 8,
+        "end": 19
+      },
+      {
+        "entity": "Administration and Governance",
+        "value": "maintain stability in Egypt",
+        "start": 20,
+        "end": 44,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who did the pharaoh appoint to manage his projects?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "appoint to manage his projects",
+        "start": 18,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "What was the Treaty of Kadesh, and with whom was it made?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "Treaty of Kadesh",
+        "start": 12,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "text": "Why was the treaty historically significant?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "treaty historically significant",
+        "start": 8,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "text": "How did the ruler ensure loyalty among officials?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "ensure loyalty among officials",
+        "start": 16,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "What was a key diplomatic achievement of Ramesses II?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 42,
+        "end": 53
+      },
+      {
+        "entity": "Administration and Governance",
+        "value": "key diplomatic achievement",
+        "start": 12,
+        "end": 37,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did the pharaoh handle military leadership?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "handle military leadership",
+        "start": 16,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "text": "What was the outcome of the Battle of Kadesh in reality?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "outcome of the Battle of Kadesh",
+        "start": 12,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "text": "How did the treaty impact Egypt’s borders?",
+    "entities": [
+      {
+        "entity": "Administration and Governance",
+        "value": "treaty impact Egypt’s borders",
+        "start": 8,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "text": "What was the long-term effect of Ramesses II’s governance?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 37,
+        "end": 48
+      },
+      {
+        "entity": "Administration and Governance",
+        "value": "long-term effect of governance",
+        "start": 12,
+        "end": 39,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why is Ramesses II considered a great pharaoh?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 7,
+        "end": 18
+      },
+      {
+        "entity": "Legacy",
+        "value": "considered a great pharaoh",
+        "start": 19,
+        "end": 44,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where is his mummy displayed today?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "mummy displayed today",
+        "start": 12,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "What modern recognition does he have?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "modern recognition",
+        "start": 8,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "text": "What was the Treaty of Kadesh’s historical importance?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "Treaty of Kadesh’s historical importance",
+        "start": 12,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "How has the ruler influenced modern Egyptology?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "influenced modern Egyptology",
+        "start": 16,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "text": "What cultural impact did his reign have?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "cultural impact reign have",
+        "start": 8,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "Why are his temples still significant today?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "temples still significant today",
+        "start": 12,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "What was unique about his reign’s longevity?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "unique about his reign’s longevity",
+        "start": 12,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "text": "How did Ramesses II shape Egyptian identity?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 8,
+        "end": 19
+      },
+      {
+        "entity": "Legacy",
+        "value": "shape Egyptian identity",
+        "start": 20,
+        "end": 41,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What makes his monuments stand out compared to others?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "monuments stand out compared to others",
+        "start": 12,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "When did Ramesses II die, and how old was he?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 8,
+        "end": 19
+      },
+      {
+        "entity": "Death",
+        "value": "die, and how old was he",
+        "start": 20,
+        "end": 42,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What health problems did the pharaoh suffer from?",
+    "entities": [
+      {
+        "entity": "Death",
+        "value": "health problems suffer from",
+        "start": 8,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "Where was he originally buried?",
+    "entities": [
+      {
+        "entity": "Death",
+        "value": "originally buried",
+        "start": 16,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "Why was his mummy moved?",
+    "entities": [
+      {
+        "entity": "Death",
+        "value": "mummy moved",
+        "start": 12,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "text": "When and where was his mummy rediscovered?",
+    "entities": [
+      {
+        "entity": "Death",
+        "value": "mummy rediscovered",
+        "start": 24,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "text": "What modern museum houses his remains?",
+    "entities": [
+      {
+        "entity": "Death",
+        "value": "modern museum houses his remains",
+        "start": 8,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "How did his long reign affect his burial preparations?",
+    "entities": [
+      {
+        "entity": "Death",
+        "value": "long reign affect burial preparations",
+        "start": 12,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "text": "What was unusual about his mummy’s preservation?",
+    "entities": [
+      {
+        "entity": "Death",
+        "value": "unusual about his mummy’s preservation",
+        "start": 12,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "How did tomb robbers impact his burial?",
+    "entities": [
+      {
+        "entity": "Death",
+        "value": "tomb robbers impact burial",
+        "start": 8,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "What does his mummy reveal about his life?",
+    "entities": [
+      {
+        "entity": "Death",
+        "value": "mummy reveal about his life",
+        "start": 12,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "text": "What was the real outcome of the Battle of Kadesh?",
+    "entities": [
+      {
+        "entity": "Contradictions",
+        "value": "real outcome of the Battle of Kadesh",
+        "start": 12,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "text": "Why did the Hittites accuse Ramesses II of harboring Mursili III?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 28,
+        "end": 39
+      },
+      {
+        "entity": "Contradictions",
+        "value": "harboring Mursili III",
+        "start": 8,
+        "end": 46,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What controversy surrounds the pharaoh’s hair color?",
+    "entities": [
+      {
+        "entity": "Contradictions",
+        "value": "controversy surrounds pharaoh’s hair color",
+        "start": 8,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "How do modern scholars view his victory claims at Kadesh?",
+    "entities": [
+      {
+        "entity": "Contradictions",
+        "value": "modern scholars view his victory claims at Kadesh",
+        "start": 8,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "text": "What was the diplomatic consequence of the Mursili III incident?",
+    "entities": [
+      {
+        "entity": "Contradictions",
+        "value": "diplomatic consequence of the Mursili III incident",
+        "start": 12,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "text": "Why do some scholars dispute the red hair findings?",
+    "entities": [
+      {
+        "entity": "Contradictions",
+        "value": "scholars dispute the red hair findings",
+        "start": 12,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "How did the Treaty of Kadesh resolve tensions?",
+    "entities": [
+      {
+        "entity": "Contradictions",
+        "value": "Treaty of Kadesh resolve tensions",
+        "start": 8,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "What evidence challenges Ramesses II’s propaganda?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 29,
+        "end": 40
+      },
+      {
+        "entity": "Contradictions",
+        "value": "evidence challenges propaganda",
+        "start": 8,
+        "end": 37,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How does the Battle of Kadesh reflect his leadership style?",
+    "entities": [
+      {
+        "entity": "Contradictions",
+        "value": "Battle of Kadesh reflect his leadership style",
+        "start": 8,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "What debates exist about his ethnic background?",
+    "entities": [
+      {
+        "entity": "Contradictions",
+        "value": "debates exist about his ethnic background",
+        "start": 8,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "What is another name for Ramesses II?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 24,
+        "end": 35
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "another name",
+        "start": 8,
+        "end": 21,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which dynasty did the pharaoh belong to?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "the pharaoh",
+        "start": 17,
+        "end": 28
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "dynasty",
+        "start": 12,
+        "end": 19,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How long was his reign?",
+    "entities": [
+      {
+        "entity": "INTRODUCTION",
+        "value": "reign",
+        "start": 16,
+        "end": 21,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why is he considered one of Egypt's greatest rulers?",
+    "entities": [
+      {
+        "entity": "INTRODUCTION",
+        "value": "considered one of Egypt's greatest rulers",
+        "start": 10,
+        "end": 47,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What major diplomatic achievement is he known for?",
+    "entities": [
+      {
+        "entity": "INTRODUCTION",
+        "value": "major diplomatic achievement",
+        "start": 5,
+        "end": 33,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which famous temples did he build?",
+    "entities": [
+      {
+        "entity": "INTRODUCTION",
+        "value": "famous temples",
+        "start": 12,
+        "end": 26,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "When did Ramesses II live (time period)?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "live (time period)",
+        "start": 21,
+        "end": 39,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was Egypt's historical period during his rule?",
+    "entities": [
+      {
+        "entity": "INTRODUCTION",
+        "value": "Egypt's historical period",
+        "start": 9,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What title is given to his era of rule?",
+    "entities": [
+      {
+        "entity": "INTRODUCTION",
+        "value": "title",
+        "start": 5,
+        "end": 10,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How is his legacy preserved today?",
+    "entities": [
+      {
+        "entity": "INTRODUCTION",
+        "value": "legacy preserved today",
+        "start": 10,
+        "end": 31,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Ramesses II’s father?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "father",
+        "start": 25,
+        "end": 31,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which queen was his chief wife?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "chief wife",
+        "start": 20,
+        "end": 30,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How many children did the pharaoh have?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "children",
+        "start": 16,
+        "end": 24,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who succeeded him as ruler?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "succeeded him as ruler",
+        "start": 4,
+        "end": 26,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was his Greek name?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "Greek name",
+        "start": 13,
+        "end": 23,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Was Ramesses II born a prince?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 4,
+        "end": 15
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "born a prince",
+        "start": 16,
+        "end": 29,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "At what age was he named prince regent?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "named prince regent",
+        "start": 17,
+        "end": 36,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "When did he officially become pharaoh?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "officially become pharaoh",
+        "start": 13,
+        "end": 37,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was his mother?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "mother",
+        "start": 12,
+        "end": 18,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Name two of his famous sons.",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "famous sons",
+        "start": 17,
+        "end": 28,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What early threats did Ramesses II face?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Ramesses II",
+        "start": 25,
+        "end": 36
+      },
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "early threats",
+        "start": 5,
+        "end": 18,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who did he fight in the Battle of Kadesh?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "Battle of Kadesh",
+        "start": 19,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Was the Battle of Kadesh a clear victory?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "Battle of Kadesh",
+        "start": 7,
+        "end": 22,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What treaty did he sign in Year 21?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "treaty",
+        "start": 5,
+        "end": 11,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which sea pirates did he defeat in his second year?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "sea pirates",
+        "start": 12,
+        "end": 24,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where did he reassert Egyptian control in his third campaign?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "reassert Egyptian control",
+        "start": 11,
+        "end": 35,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What region did he campaign in, as shown in Beit el-Wali?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "Beit el-Wali",
+        "start": 5,
+        "end": 11,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Did he fight against the Libyans?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "fight against the Libyans",
+        "start": 7,
+        "end": 32,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the outcome of his Syrian campaigns?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "Syrian campaigns",
+        "start": 27,
+        "end": 43,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which Hittite king did he make peace with?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "Hittite king",
+        "start": 12,
+        "end": 24,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who is Sekhmet in Egyptian mythology?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 7,
+        "end": 14
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "Egyptian mythology",
+        "start": 18,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "Which god is Sekhmet the daughter of?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "daughter of",
+        "start": 24,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What is Sekhmet often called as a manifestation of Ra’s power?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "manifestation of Ra’s power",
+        "start": 33,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "text": "What animal is associated with Sekhmet’s appearance?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 30,
+        "end": 37
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "appearance",
+        "start": 41,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What two opposing roles does Sekhmet play in Egyptian beliefs?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 32,
+        "end": 39
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "opposing roles",
+        "start": 16,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "During which events in mythology does Sekhmet play a central role?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 44,
+        "end": 51
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "central role",
+        "start": 55,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "text": "How was Sekhmet viewed in terms of disease?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "viewed in terms of disease",
+        "start": 23,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "What objects and structures were dedicated to Sekhmet?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 43,
+        "end": 50
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "objects and structures",
+        "start": 5,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "text": "Why is Sekhmet considered one of the most important Egyptian goddesses?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "most important Egyptian goddesses",
+        "start": 32,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "text": "Did pharaohs invoke Sekhmet for protection in wars?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 21,
+        "end": 28
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "protection in wars",
+        "start": 33,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "text": "What are Sekhmet’s main roles in Egyptian religion?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "main roles",
+        "start": 23,
+        "end": 33,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who is Sekhmet’s father in mythology?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "father",
+        "start": 23,
+        "end": 29,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which god was Sekhmet married to?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "married to",
+        "start": 24,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Name Sekhmet’s two children.",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 5,
+        "end": 12
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "children",
+        "start": 16,
+        "end": 24,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who is Sekhmet’s sibling, and what is her form?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "sibling",
+        "start": 23,
+        "end": 30,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How is Sekhmet usually depicted in art?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 7,
+        "end": 14
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "depicted in art",
+        "start": 22,
+        "end": 37,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "During which dynasty was Sekhmet first mentioned?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 29,
+        "end": 36
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "dynasty",
+        "start": 16,
+        "end": 23,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "When did her worship become most prominent?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "worship become most prominent",
+        "start": 12,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "Why was Sekhmet important to pharaohs like Amenhotep III?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "important to pharaohs",
+        "start": 23,
+        "end": 44,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What symbols does Sekhmet hold in her depictions?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 16,
+        "end": 23
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "symbols",
+        "start": 5,
+        "end": 12,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What goddess was associated with war and destruction in ancient Egypt?",
+    "entities": [
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "goddess associated with war and destruction",
+        "start": 5,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "How might Sekhmet have been involved in the pharaoh’s military campaigns?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 15,
+        "end": 22
+      },
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "involved in the pharaoh’s military campaigns",
+        "start": 26,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "text": "Why would a ruler invoke Sekhmet during conflicts?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 21,
+        "end": 28
+      },
+      {
+        "entity": "MILITARY_CAMPAIGNS",
+        "value": "during conflicts",
+        "start": 29,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "What major economic activity was linked to Sekhmet’s worship?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 21,
+        "end": 28
+      },
+      {
+        "entity": "ECONOMIC_POLICIES",
+        "value": "major economic activity",
+        "start": 5,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "How did the construction of Sekhmet’s temples impact the economy?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 21,
+        "end": 28
+      },
+      {
+        "entity": "ECONOMIC_POLICIES",
+        "value": "temples impact the economy",
+        "start": 8,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "text": "Why would a pharaoh allocate resources to build statues of Sekhmet?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 50,
+        "end": 57
+      },
+      {
+        "entity": "ECONOMIC_POLICIES",
+        "value": "allocate resources to build statues",
+        "start": 18,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "text": "What two opposing roles did Sekhmet play in Egyptian society?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 31,
+        "end": 38
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "two opposing roles",
+        "start": 5,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "text": "How might Sekhmet’s influence have affected health practices?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "influence have affected health practices",
+        "start": 18,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "Did the pharaoh promote any public health measures linked to Sekhmet?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "promote any public health measures",
+        "start": 13,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "How many statues of Sekhmet were constructed for the Mortuary Temple of Amenhotep III?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "statues",
+        "start": 15,
+        "end": 33
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "Mortuary Temple of Amenhotep III",
+        "start": 50,
+        "end": 81
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh built the Porch of Drunkenness at the Temple of Mut in Luxor?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "Porch of Drunkenness",
+        "start": 27,
+        "end": 48
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "Temple of Mut in Luxor",
+        "start": 57,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "text": "Where was a large temple dedicated to Sekhmet located in the Delta region?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "large temple",
+        "start": 14,
+        "end": 45
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "Delta region",
+        "start": 62,
+        "end": 75
+      }
+    ]
+  },
+  {
+    "text": "What was the purpose of the Porch of Drunkenness?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "Porch of Drunkenness",
+        "start": 24,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "During which kingdom were the 700+ Sekhmet statues made?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "700+ Sekhmet statues",
+        "start": 30,
+        "end": 50
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "Middle Kingdom",
+        "start": 55,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "text": "Who commissioned the construction of the Mortuary Temple statues?",
+    "entities": [
+      {
+        "entity": "Architectural Achievements",
+        "value": "Mortuary Temple statues",
+        "start": 45,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "text": "What structure was associated with Sekhmet's worship at the Temple of Mut?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+
+      {
+        "entity": "Architectural Achievements",
+        "value": "Temple of Mut",
+        "start": 55,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "text": "Which ancient city housed a major Sekhmet temple called Taremu?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "temple called Taremu",
+        "start": 26,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "text": "What material was likely used for the Sekhmet statues?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "statues",
+        "start": 35,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "Was the Mortuary Temple of Amenhotep III primarily dedicated to Sekhmet?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Architectural Achievements",
+        "value": "Mortuary Temple of Amenhotep III",
+        "start": 8,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "What dual roles did Sekhmet play in Egyptian religion?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "dual roles",
+        "start": 5,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "text": "What was the Festival of Intoxication, and why was it held?",
+    "entities": [
+      {
+        "entity": "Religious Practices",
+        "value": "Festival of Intoxication",
+        "start": 12,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh’s reign saw major Sekhmet festivals?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "festivals",
+        "start": 24,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "How did participants imitate Sekhmet’s myth during the festival?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "myth",
+        "start": 20,
+        "end": 41
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "festival",
+        "start": 52,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "text": "What was the role of priestesses in Sekhmet’s worship?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "role of priestesses",
+        "start": 5,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "text": "During which historical period was a temple for Maahes linked to Sekhmet’s cult?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "temple for Maahes",
+        "start": 38,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "text": "What beverage was central to Sekhmet’s festival?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "beverage central to festival",
+        "start": 5,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "Approximately how many people attended Sekhmet’s festivals?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "people attended",
+        "start": 23,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "Was Sekhmet worshipped more for destruction or healing?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "worshipped more for destruction or healing",
+        "start": 12,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "text": "What was the relationship between Maahes and Sekhmet?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Religious Practices",
+        "value": "relationship between Maahes",
+        "start": 12,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "text": "How does Sekhmet’s duality reflect ancient Egyptian beliefs?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Legacy",
+        "value": "ancient Egyptian beliefs",
+        "start": 35,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "text": "Who worships Sekhmet in modern times?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Legacy",
+        "value": "worships",
+        "start": 4,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "What aspect of Sekhmet is emphasized in museum collections today?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Legacy",
+        "value": "museum collections today",
+        "start": 38,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "text": "During which kingdom did her worship significantly influence rituals?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "worship significantly influence rituals",
+        "start": 27,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "text": "What philosophical concept does Sekhmet’s dual nature represent?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Legacy",
+        "value": "philosophical concept",
+        "start": 5,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "text": "Are there modern statues dedicated to Sekhmet?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Legacy",
+        "value": "modern statues",
+        "start": 12,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "Which religious movement includes Sekhmet veneration?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Legacy",
+        "value": "veneration",
+        "start": 5,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "Did Sekhmet’s myths impact only religious practices or also cultural ones?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Legacy",
+        "value": "myths impact",
+        "start": 4,
+        "end": 26
+      },
+      {
+        "entity": "Legacy",
+        "value": "religious practices or also cultural ones",
+        "start": 32,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "text": "What is a key reason for her continued relevance today?",
+    "entities": [
+      {
+        "entity": "Legacy",
+        "value": "key reason for her continued relevance today",
+        "start": 8,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "Was Sekhmet exclusively a feared goddess?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Legacy",
+        "value": "exclusively a feared goddess",
+        "start": 15,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "text": "What are the two different outcomes of the beer deception myth?",
+    "entities": [
+      {
+        "entity": "Contradictions",
+        "value": "beer deception myth",
+        "start": 12,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "text": "Why is Sekhmet sometimes confused with Bastet?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Contradictions",
+        "value": "confused with Bastet",
+        "start": 7,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "In one version of the myth, what happens after Sekhmet is tricked by the beer?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Contradictions",
+        "value": "tricked by the beer",
+        "start": 42,
+        "end": 76
+      }
+    ]
+  },
+  {
+    "text": "What feature makes distinguishing Sekhmet from other feline goddesses difficult?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Contradictions",
+        "value": "feline goddesses difficult",
+        "start": 5,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "text": "Did all versions of the myth end with Sekhmet returning to Ra?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Contradictions",
+        "value": "Ra",
+        "start": 8,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "text": "Which goddess shares iconographic similarities with Sekhmet?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Contradictions",
+        "value": "goddess shares iconographic",
+        "start": 5,
+        "end": 57
+      }
+    ]
+  },
+  {
+    "text": "What emotion does Sekhmet feel in the alternate myth where she leaves Egypt?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Contradictions",
+        "value": "alternate myth",
+        "start": 5,
+        "end": 73
+      }
+    ]
+  },
+  {
+    "text": "Are there clear artistic distinctions between Sekhmet and Bastet?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Contradictions",
+        "value": "clear artistic distinctions between Bastet",
+        "start": 12,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "text": "What was the consequence of Sekhmet leaving Egypt in some myths?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Contradictions",
+        "value": "leaving Egypt in some myths",
+        "start": 12,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "text": "Which deity’s power was said to diminish when Sekhmet left?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Sekhmet",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "entity": "Contradictions",
+        "value": "deity’s power",
+        "start": 5,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "What was Mutnofret's role in the 18th Dynasty?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "role in the 18th Dynasty",
+        "start": 8,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "Who was Mutnofret's husband?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "husband",
+        "start": 18,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "What does the name Mutnofret mean?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 20,
+        "end": 29
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "mean",
+        "start": 11,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "Who was Thutmose I's chief wife?",
+    "entities": [
+      {
+        "entity": "INTRODUCTION",
+        "value": "Thutmose I's chief wife",
+        "start": 8,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh was Mutnofret's son?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 18,
+        "end": 27
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "son",
+        "start": 28,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "text": "What title suggests Mutnofret was of royal descent?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 19,
+        "end": 28
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "title suggests royal descent",
+        "start": 8,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "How did Mutnofret connect Thutmose I to earlier kings?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "connect Thutmose I to earlier kings",
+        "start": 18,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "text": "Was Mutnofret the mother of Hatshepsut?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 4,
+        "end": 13
+      },
+      {
+        "entity": "INTRODUCTION",
+        "value": "mother of Hatshepsut",
+        "start": 17,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "Which dynasty did Mutnofret belong to?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 17,
+        "end": 26
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "dynasty",
+        "start": 8,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "text": "What was Mutnofret's relationship to Ahmose I?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "relationship to Ahmose I",
+        "start": 18,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "Which dynasty did Mutnofret belong to?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 17,
+        "end": 26
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "dynasty",
+        "start": 8,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "text": "What were Mutnofret's royal titles?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 12,
+        "end": 21
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "royal titles",
+        "start": 22,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "Who was her spouse, and was she his primary wife?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "spouse",
+        "start": 12,
+        "end": 18
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "primary wife",
+        "start": 32,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "Name at least one of her confirmed children.",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "confirmed children",
+        "start": 24,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh was her son?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "son",
+        "start": 21,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "text": "Who were Mutnofret's possible sons besides Thutmose II?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 11,
+        "end": 20
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "possible sons besides Thutmose II",
+        "start": 21,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "What does her title King's Daughterimply about her lineage?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "title King's Daughter imply about her lineage",
+        "start": 12,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "How did her marriage to Thutmose I strengthen his reign?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "marriage to Thutmose I strengthen his reign",
+        "start": 12,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "Was Mutnofret related to Amenhotep I?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 4,
+        "end": 13
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "related to Amenhotep I",
+        "start": 17,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "Why was she significant in the royal family?",
+    "entities": [
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "significant in the royal family",
+        "start": 12,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "Where was Mutnofret depicted during Thutmose III's reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 12,
+        "end": 21
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "depicted during Thutmose III's reign",
+        "start": 22,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "Which temple featured her image?",
+    "entities": [
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "temple featured her image",
+        "start": 8,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "Where was a stela of Mutnofret discovered?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 18,
+        "end": 27
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "stela discovered",
+        "start": 11,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "text": "On which pharaoh’s colossus was she depicted?",
+    "entities": [
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "pharaoh’s colossus depicted",
+        "start": 8,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "What evidence suggests she was honored during her son's reign?",
+    "entities": [
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "evidence suggests honored during her son's reign",
+        "start": 12,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "Which chapel housed a statue dedicated to her?",
+    "entities": [
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "chapel housed a statue dedicated to her",
+        "start": 8,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "Who commissioned her depictions at Deir el-Bahri?",
+    "entities": [
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "Deir el-Bahri",
+        "start": 8,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "Was Mutnofret's image found in non-royal monuments?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 4,
+        "end": 13
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "non-royal monuments",
+        "start": 14,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh’s reign featured her in artistic records?",
+    "entities": [
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "artistic records",
+        "start": 8,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "What type of artifact bore a dedication by Thutmose II to Mutnofret?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 53,
+        "end": 62
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "artifact bore a dedication by Thutmose II",
+        "start": 12,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "text": "What was Mutnofret’s key contribution to the 18th Dynasty?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "legacy",
+        "value": "key contribution",
+        "start": 22,
+        "end": 37,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Mutnofret help ensure the continuity of the royal lineage?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "legacy",
+        "value": "royal lineage",
+        "start": 22,
+        "end": 61,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why is Mutnofret less famous than other queens of the 18th Dynasty?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "legacy",
+        "value": "less famous than other queens",
+        "start": 21,
+        "end": 50,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where can Mutnofret’s depictions be found?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 10,
+        "end": 19
+      },
+      {
+        "entity": "legacy",
+        "value": "depictions",
+        "start": 22,
+        "end": 32,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What do Mutnofret’s depictions in temples and monuments indicate?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "entity": "legacy",
+        "value": "depictions in temples and monuments indicate",
+        "start": 21,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Mutnofret’s lineage strengthen Thutmose I’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "legacy",
+        "value": "lineage strengthen Thutmose I’s reign",
+        "start": 21,
+        "end": 56,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh’s legitimacy was reinforced by Mutnofret’s ancestry?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 45,
+        "end": 54
+      },
+      {
+        "entity": "legacy",
+        "value": "legitimacy was reinforced by ancestry",
+        "start": 22,
+        "end": 56,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What dynasty did Mutnofret belong to?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 18,
+        "end": 27
+      },
+      {
+        "entity": "legacy",
+        "value": "dynasty",
+        "start": 12,
+        "end": 19,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Mutnofret’s descendants benefit from her royal connections?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "legacy",
+        "value": "royal connections",
+        "start": 22,
+        "end": 65,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What historical role did Mutnofret play beyond being a queen?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 24,
+        "end": 33
+      },
+      {
+        "entity": "legacy",
+        "value": "historical role beyond being a queen",
+        "start": 4,
+        "end": 38,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What royal title did Mutnofret hold?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 18,
+        "end": 27
+      },
+      {
+        "entity": "contradictions",
+        "value": "royal title",
+        "start": 5,
+        "end": 16,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why is Queen Ahmose’s lack of the King’s Daughter title significant?",
+    "entities": [
+      {
+        "entity": "contradictions",
+        "value": "Queen Ahmose’s lack of the King’s Daughter title",
+        "start": 7,
+        "end": 53,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What incorrect assumption did older historical works make about Thutmose I’s lineage?",
+    "entities": [
+      {
+        "entity": "contradictions",
+        "value": "incorrect assumption did older historical works make",
+        "start": 5,
+        "end": 52,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How has the understanding of Mutnofret’s role evolved over time?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 29,
+        "end": 38
+      },
+      {
+        "entity": "contradictions",
+        "value": "understanding of role evolved over time",
+        "start": 8,
+        "end": 45,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What is uncertain about Mutnofret’s relationship with Thutmose I’s other sons?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 22,
+        "end": 31
+      },
+      {
+        "entity": "contradictions",
+        "value": "uncertain about relationship with Thutmose I’s other sons",
+        "start": 8,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh’s sons (Amenmose and Wadjmose) had unclear ties to Mutnofret?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 60,
+        "end": 69
+      },
+      {
+        "entity": "contradictions",
+        "value": "sons (Amenmose and Wadjmose) had unclear ties",
+        "start": 15,
+        "end": 59,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What debate exists regarding Mutnofret’s influence in the royal family?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 29,
+        "end": 38
+      },
+      {
+        "entity": "contradictions",
+        "value": "debate exists regarding influence in the royal family",
+        "start": 5,
+        "end": 54,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why is Mutnofret’s connection to earlier kings important?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "contradictions",
+        "value": "connection to earlier kings important",
+        "start": 21,
+        "end": 54,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What evidence is missing about Mutnofret’s status compared to Queen Ahmose?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 25,
+        "end": 34
+      },
+      {
+        "entity": "contradictions",
+        "value": "Queen Ahmose",
+        "start": 5,
+        "end": 58,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did earlier historians misinterpret Mutnofret’s role?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 37,
+        "end": 46
+      },
+      {
+        "entity": "contradictions",
+        "value": "earlier historians misinterpret role",
+        "start": 8,
+        "end": 41,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Was Mutnofret alive during her son's reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 4,
+        "end": 13
+      },
+      {
+        "entity": "death",
+        "value": "alive during her son's reign",
+        "start": 14,
+        "end": 39,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh was Mutnofret the mother of?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 14,
+        "end": 23
+      },
+      {
+        "entity": "death",
+        "value": "mother of",
+        "start": 27,
+        "end": 35,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What evidence suggests Mutnofret was alive during this period?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Mutnofret",
+        "start": 18,
+        "end": 27
+      },
+      {
+        "entity": "death",
+        "value": "evidence suggests was alive during this period",
+        "start": 5,
+        "end": 48,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+]

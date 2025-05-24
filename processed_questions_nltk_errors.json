@@ -1,0 +1,41 @@
+[
+  {
+    "index": 2915,
+    "sample": {
+      "text": "How is the pharaoh primarily remembered in modern times?",
+      "entities": {
+        "entity": "LEGACY",
+        "value": "primarily remembered in modern times",
+        "start": 19,
+        "end": 53
+      }
+    },
+    "error": "string indices must be integers, not 'str'"
+  },
+  {
+    "index": 2918,
+    "sample": {
+      "text": "Which groups did the pharaoh defeat to protect Egypt\u2019s western frontier?",
+      "entities": {
+        "entity": "LEGACY",
+        "value": "defeat to protect Egypt\u2019s western frontier",
+        "start": 23,
+        "end": 63
+      }
+    },
+    "error": "string indices must be integers, not 'str'"
+  },
+  {
+    "index": 2928,
+    "sample": {
+      "text": "Could the pharaoh\u2019s inscription about Israel\u2019s destruction have been exaggerated?",
+      "entities": {
+        "entity": "CONTRADICTIONS",
+        "value": "Israel\u2019s destruction have been exaggerated",
+        "start": 38,
+        "end": 77
+      }
+    },
+    "error": "string indices must be integers, not 'str'"
+  }
+]
