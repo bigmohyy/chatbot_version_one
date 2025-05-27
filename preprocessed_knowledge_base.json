@@ -4942,32 +4942,6 @@
     ],
     "personal_details": [
       {
-        "original_text": "Name: Sobekhotep V.",
-        "tokens": [
-          "name",
-          ":",
-          "sobekhotep",
-          "v",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "sobekhotep",
-          "v",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "sobekhotep",
-          "v"
-        ],
-        "metadata": {
-          "pharaoh": "Sobekhotep V",
-          "section": "personal_details"
-        }
-      },
-      {
         "original_text": "Dynasty: 13th Dynasty of the Second Intermediate Period.",
         "tokens": [
           "dynasty",
@@ -6601,17 +6575,10 @@
     ],
     "personal_details": [
       {
-        "original_text": "Name: Hor Awibre (hrw), also known as Hor I.",
+        "original_text": "Name: known as Hor I.",
         "tokens": [
           "name",
           ":",
-          "hor",
-          "awibre",
-          "(",
-          "hrw",
-          ")",
-          ",",
-          "also",
           "known",
           "as",
           "hor",
@@ -6621,13 +6588,6 @@
         "lemmas": [
           "name",
           ":",
-          "hor",
-          "awibre",
-          "(",
-          "hrw",
-          ")",
-          ",",
-          "also",
           "known",
           "a",
           "hor",
@@ -6636,10 +6596,6 @@
         ],
         "non_stop_lemmas": [
           "name",
-          "hor",
-          "awibre",
-          "hrw",
-          "also",
           "known",
           "a",
           "hor",
@@ -8604,32 +8560,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Ahmose I.",
-        "tokens": [
-          "name",
-          ":",
-          "ahmose",
-          "i",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "ahmose",
-          "i",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "ahmose",
-          "i"
-        ],
-        "metadata": {
-          "pharaoh": "Ahmose I",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Dynasty: 18th Dynasty of the New Kingdom.",
         "tokens": [
@@ -11190,29 +11120,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Hatshepsut.",
-        "tokens": [
-          "name",
-          ":",
-          "hatshepsut",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "hatshepsut",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "hatshepsut"
-        ],
-        "metadata": {
-          "pharaoh": "Hatshepsut",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Dynasty: 18th Dynasty of the New Kingdom.",
         "tokens": [
@@ -13803,32 +13710,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Thutmose III.",
-        "tokens": [
-          "name",
-          ":",
-          "thutmose",
-          "iii",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "thutmose",
-          "iii",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "thutmose",
-          "iii"
-        ],
-        "metadata": {
-          "pharaoh": "Thutmose III",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Dynasty: 18th Dynasty of the New Kingdom.",
         "tokens": [
@@ -16823,32 +16704,6 @@
     ],
     "personal_details": [
       {
-        "original_text": "Name: Amenhotep II.",
-        "tokens": [
-          "name",
-          ":",
-          "amenhotep",
-          "ii",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "amenhotep",
-          "ii",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "amenhotep",
-          "ii"
-        ],
-        "metadata": {
-          "pharaoh": "Amenhotep II",
-          "section": "personal_details"
-        }
-      },
-      {
         "original_text": "Dynasty: 18th Dynasty of the New Kingdom.",
         "tokens": [
           "dynasty",
@@ -19672,32 +19527,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Amenhotep III.",
-        "tokens": [
-          "name",
-          ":",
-          "amenhotep",
-          "iii",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "amenhotep",
-          "iii",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "amenhotep",
-          "iii"
-        ],
-        "metadata": {
-          "pharaoh": "Amenhotep III",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Dynasty: 18th Dynasty of the New Kingdom.",
         "tokens": [
@@ -22643,32 +22472,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Seti I.",
-        "tokens": [
-          "name",
-          ":",
-          "seti",
-          "i",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "seti",
-          "i",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "seti",
-          "i"
-        ],
-        "metadata": {
-          "pharaoh": "Seti I",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Dynasty: 19th Dynasty of the New Kingdom (c. 1292-c. 1191 BCE).",
         "tokens": [
@@ -54672,16 +54475,10 @@
     ],
     "personal_details": [
       {
-        "original_text": "Name: Narmer (Horus name), also referred to as Menes or Meni.",
+        "original_text": "Name: also referred to as Menes or Meni.",
         "tokens": [
           "name",
           ":",
-          "narmer",
-          "(",
-          "horus",
-          "name",
-          ")",
-          ",",
           "also",
           "referred",
           "to",
@@ -54694,12 +54491,6 @@
         "lemmas": [
           "name",
           ":",
-          "narmer",
-          "(",
-          "horus",
-          "name",
-          ")",
-          ",",
           "also",
           "referred",
           "to",
@@ -54710,9 +54501,6 @@
           "."
         ],
         "non_stop_lemmas": [
-          "name",
-          "narmer",
-          "horus",
           "name",
           "also",
           "referred",
@@ -56897,45 +56685,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Djoser (also written as Zoser).",
-        "tokens": [
-          "name",
-          ":",
-          "djoser",
-          "(",
-          "also",
-          "written",
-          "as",
-          "zoser",
-          ")",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "djoser",
-          "(",
-          "also",
-          "written",
-          "a",
-          "zoser",
-          ")",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "djoser",
-          "also",
-          "written",
-          "a",
-          "zoser"
-        ],
-        "metadata": {
-          "pharaoh": "Djoser",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Other Names: Netjerikhet (Horus name, meaning \"Divine of Body\").",
         "tokens": [
@@ -59951,27 +59700,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Snefru",
-        "tokens": [
-          "name",
-          ":",
-          "snefru"
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "snefru"
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "snefru"
-        ],
-        "metadata": {
-          "pharaoh": "Snefru",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Dynasty: 4th Dynasty of Egypt",
         "tokens": [
@@ -63519,41 +63247,6 @@
     ],
     "personal_details": [
       {
-        "original_text": "Name: Khufu (Greek: Cheops).",
-        "tokens": [
-          "name",
-          ":",
-          "khufu",
-          "(",
-          "greek",
-          ":",
-          "cheops",
-          ")",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "khufu",
-          "(",
-          "greek",
-          ":",
-          "cheops",
-          ")",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "khufu",
-          "greek",
-          "cheops"
-        ],
-        "metadata": {
-          "pharaoh": "Khufu",
-          "section": "personal_details"
-        }
-      },
-      {
         "original_text": "Full Name: Khnum-Khufu (meaning \"Protected by Khnum\").",
         "tokens": [
           "full",
@@ -66196,27 +65889,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Khafre",
-        "tokens": [
-          "name",
-          ":",
-          "khafre"
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "khafre"
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "khafre"
-        ],
-        "metadata": {
-          "pharaoh": "Khafre",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Other Names: Chephren",
         "tokens": [
@@ -69314,27 +68986,6 @@
     ],
     "personal_details": [
       {
-        "original_text": "Name: Menkaure",
-        "tokens": [
-          "name",
-          ":",
-          "menkaure"
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "menkaure"
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "menkaure"
-        ],
-        "metadata": {
-          "pharaoh": "Menkaure",
-          "section": "personal_details"
-        }
-      },
-      {
         "original_text": "Other Names: Mykerinos, Menkheres",
         "tokens": [
           "other",
@@ -72233,27 +71884,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Userkaf",
-        "tokens": [
-          "name",
-          ":",
-          "userkaf"
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "userkaf"
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "userkaf"
-        ],
-        "metadata": {
-          "pharaoh": "Userkaf",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Other Names: Ouserkaf, Weserkaf, Woserkaf",
         "tokens": [
@@ -75540,29 +75170,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Neferefre.",
-        "tokens": [
-          "name",
-          ":",
-          "neferefre",
-          "."
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "neferefre",
-          "."
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "neferefre"
-        ],
-        "metadata": {
-          "pharaoh": "Neferefre",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Other Names: Raneferef, Ranefer, Neferre",
         "tokens": [
@@ -79212,30 +78819,6 @@
     ],
     "personal_details": [
       {
-        "original_text": "Name: Nyuserre Ini",
-        "tokens": [
-          "name",
-          ":",
-          "nyuserre",
-          "ini"
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "nyuserre",
-          "ini"
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "nyuserre",
-          "ini"
-        ],
-        "metadata": {
-          "pharaoh": "Nyuserre Ini",
-          "section": "personal_details"
-        }
-      },
-      {
         "original_text": "Other Names: Niuserre Ini, Neuserre Ini, Nyuserra, Newoserre Any, Rathoris",
         "tokens": [
           "other",
@@ -82196,30 +81779,6 @@
       }
     ],
     "personal_details": [
-      {
-        "original_text": "Name: Menkauhor Kaiu",
-        "tokens": [
-          "name",
-          ":",
-          "menkauhor",
-          "kaiu"
-        ],
-        "lemmas": [
-          "name",
-          ":",
-          "menkauhor",
-          "kaiu"
-        ],
-        "non_stop_lemmas": [
-          "name",
-          "menkauhor",
-          "kaiu"
-        ],
-        "metadata": {
-          "pharaoh": "Menkauhor Kaiu",
-          "section": "personal_details"
-        }
-      },
       {
         "original_text": "Other Names: Menkheres",
         "tokens": [

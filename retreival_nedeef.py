@@ -15,7 +15,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
 
-with open("preprocessed_knowledge_base.json", "r") as f:
+with open("preprocessed_knowledge_base_lower.json", "r") as f:
     knowledge_base = json.load(f)
 
 documents = []
@@ -72,6 +72,11 @@ def get_pharaoh_from_query(query):
             pharaoh_tokens = [token]
         elif tag == "I-PHARAOH" and pharaoh_tokens:
             pharaoh_tokens.append(token)
+
+    if pharaoh_tokens and len(pharaoh_tokens) == 1:
+        if pharaoh_tokens[0].lower() in {"seti", "ahmose","amenemhat","senusret","ramses","ramesses"}:
+            pharaoh_tokens[0] += " i"
+
     return " ".join(pharaoh_tokens).title() if pharaoh_tokens else None
 
 
@@ -177,10 +182,13 @@ def expand_query(tokens, kb_dictionary, kb_word_embeddings, sentence_model):
         list: Expanded list of tokens.
     """
     expanded = []
+    print("input to expand query",tokens)
     for token in tokens:
         token_lower = token.lower()
+        print("input to map synonym",token_lower)
         # Map token to closest dictionary word if not in kb_dictionary
         mapped_token = map_synonym_to_dictionary(token_lower, kb_dictionary, kb_word_embeddings, sentence_model)
+        print("mapped token",mapped_token)
         expanded.append(mapped_token)
         # Add domain-specific synonyms for key terms
         domain_synonyms = {
@@ -214,6 +222,17 @@ def retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embed
     }
     
     # Extract entities and section from labeled query
+    pharaoh_name=0
+    print("query",query)
+    for token in query:
+        text,tag   =token
+        if tag=="B-PHARAOH":
+            pharaoh_name = text.lower()
+            break
+
+
+
+
     labeled_query = convert_ner_to_labeled_query(query)
     entities = []
     section_filter = None
@@ -227,10 +246,36 @@ def retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embed
     print("Ana hena gowa bm25")
     print(f"Entities: {entities}")
     print(f"Section Filter: {section_filter}\n")
+
+    
+            
     
     # Expand query with synonym mapping
-    cleaned_question_tokens = [token for token in question_tokens if token.isalnum()]
-    combined_query = cleaned_question_tokens + entities
+    # cleaned_question_tokens = [token for token in question_tokens if token.isalnum()]
+    suffixes = {'i', 'ii', 'iii','iv','I','II','III','IV'}
+
+    cleaned_question_tokens = []
+    skip_next = False
+
+    for idx, token in enumerate(question_tokens):
+        if skip_next:
+            skip_next = False
+            continue
+        token_lower = token.lower()
+        if token_lower==pharaoh_name:
+            if idx + 1 < len(question_tokens):
+                next_token = question_tokens[idx + 1].lower()
+                if next_token in suffixes:
+                    skip_next = True  
+            continue
+
+        if token.isalnum():
+            cleaned_question_tokens.append(token)
+
+    print("cleaned question tokens",cleaned_question_tokens)
+    print("entites",entities)
+    combined_query = [word for word in cleaned_question_tokens if word not in entities] + \
+                  [word for word in entities if word not in cleaned_question_tokens]
     combined_query = expand_query(combined_query, kb_dictionary, kb_word_embeddings, sentence_model)
     print("Ana hena gowa bm25 #2")
     print(f"Combined Query: {combined_query}\n")
@@ -245,9 +290,6 @@ def retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embed
         filtered_indices = []
         for i, meta in enumerate(metadata):
             if meta["pharaoh"].lower().replace(" ", "") == pharaoh.lower().replace(" ", ""):
-                print("meta",meta["pharaoh"].lower().replace(" ", "")== pharaoh.lower().replace(" ", ""),pharaoh, meta["pharaoh"])
-
-                print(section_filter and meta["section"] != section_filter,"ree")
                 if section_filter and meta["section"] != section_filter:
                     continue
                 filtered_docs.append(documents[i])
@@ -285,7 +327,7 @@ def retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embed
                 "text": filtered_meta[idx]["original_text"],
                 "global_index": filtered_indices[idx]
             })
-            print("results from bm25", filtered_meta[idx]["original_text"])
+            print("results from bm25", filtered_meta[idx]["original_text"],scores[idx])
         return results
     else:
         print("No pharaoh detected, using full BM25 search")
@@ -431,7 +473,7 @@ def process_new_question_with_ner(question):
     if not cleaned_question_tokens:
         print("No valid tokens after cleaning. Returning empty results.")
     else:
-        query =  predict_with_two_models("best_pharaoh_model.pt","best_entity_model.pt",cleaned_question_tokens)
+        query =  predict_with_two_models("best_pharaoh_model_lower.pt","best_entity_model_lower.pt",cleaned_question_tokens)
         print("NER Output:", query)
         labeled_query = convert_ner_to_labeled_query(query)
         print("Labeled Query:", labeled_query)
@@ -553,7 +595,7 @@ def save_retrieval_results(dataset_path, output_path):
             
             # Get NER tags
             print(f"  Step 2: Running NER model...")
-            query = predict_with_two_models("best_pharaoh_model.pt", "best_entity_model.pt", cleaned_question_tokens)
+            query = predict_with_two_models("best_pharaoh_model_lower.pt", "best_entity_model_lower.pt", cleaned_question_tokens)
             
             # Convert NER output to serializable format
             ner_output_serializable = [[str(token), str(tag)] for token, tag in query]
@@ -700,6 +742,6 @@ def save_retrieval_results(dataset_path, output_path):
 
 # Run the test
 if __name__ == "__main__":
-    dataset_path = "processed_questions.json"
-    output_path = "retrieval_results_nedeef.json"
+    dataset_path = "processed_questions_lower.json"
+    output_path = "retrieval_results_nedeef_lower2.json"
     save_retrieval_results(dataset_path, output_path)

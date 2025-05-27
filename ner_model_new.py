@@ -15,7 +15,7 @@ import pickle
 print("Libraries imported!")
 
 def load_questions():
-    with open("processed_questions.json", "r") as f:
+    with open("processed_questions_lower.json", "r") as f:
         raw_data = json.load(f)
     dataset = [(item["non_stop_lemmas"], item["non_stop_bio_tags"]) for item in raw_data]
     X = [pair[0] for pair in dataset]  
@@ -283,7 +283,7 @@ def train_model(X, y, model_name, fasttext_model, embedding_dim=100, hidden_dim=
                 'tagset_size': len(tag2idx),
                 'embedding_dim': embedding_dim,
                 'hidden_dim': hidden_dim
-            }, f"best_{model_name}_model.pt")
+            }, f"best_{model_name}_model_lower.pt")
             print(f"New best {model_name} model saved with F1: {best_f1:.4f}")
             no_improve = 0
         else:
@@ -292,7 +292,7 @@ def train_model(X, y, model_name, fasttext_model, embedding_dim=100, hidden_dim=
                 print("Early stopping triggered!")
                 break
     
-    return f"best_{model_name}_model.pt", word2idx, tag2idx, idx2tag, max_len
+    return f"best_{model_name}_model_lower.pt", word2idx, tag2idx, idx2tag, max_len
 
 def predict_with_two_models(pharaoh_model_path, entity_model_path, non_stop_lemmas):
     """Use both models to predict tags"""

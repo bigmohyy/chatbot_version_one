@@ -50,6 +50,7 @@ def process_text_with_bio(sample):
     
     Returns a dictionary with all processing results
     """
+    sample["text"]=sample["text"].lower()
     # Process the text with SpaCy for tokenization and linguistic features
     doc = nlp(sample["text"])
     
@@ -128,7 +129,7 @@ def process_new_question(question_text):
     Returns:
     - Dictionary with processed text features
     """
-  
+    question_text=question_text.lower()
     # Process the text with SpaCy
     doc = nlp(question_text)
     
@@ -485,7 +486,7 @@ def process_dataset_nltk(input_file, output_file):
 
 
 # Load your JSON knowledge base
-with open("knowledge_base.json", "r",encoding='utf-8') as f:
+with open("knowledge_base_lower.json", "r",encoding='utf-8') as f:
     kb = json.load(f)
 
 # Preprocess function
@@ -506,15 +507,15 @@ for pharaoh, sections in kb.items():
         ]
 
 # Save preprocessed knowledge base
-with open("preprocessed_knowledge_base.json", "w") as f:
+with open("preprocessed_knowledge_base_lower.json", "w") as f:
     json.dump(preprocessed_kb, f, indent=2)
     
   
   
 def main():
   # To process an entire dataset file, uncomment and modify the following:
-  process_dataset('questions.json', 'processed_questions.json')
-  process_dataset_nltk('questions.json', 'processed_questions_nltk.json')
+  process_dataset('questions.json', 'processed_questions_lower.json')
+#   process_dataset_nltk('questions.json', 'processed_questions_nltk.json')
   
 if __name__ == "__main__":
   main()  # Only runs when executed directly
