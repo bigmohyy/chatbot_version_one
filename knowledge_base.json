@@ -1300,7 +1300,7 @@
       "Djoser, also known as Netjerikhet, was an ancient Egyptian pharaoh of the 3rd Dynasty during the Old Kingdom.",
       "He is widely regarded as the founder of the Old Kingdom and is most renowned for his Step Pyramid at Saqqara, considered the earliest colossal stone building in Egypt."
     ],
-    "personal details": [
+    "personal_details": [
       "Name: Djoser (also written as Zoser).",
       "Other Names: Netjerikhet (Horus name, meaning \"Divine of Body\").",
       "Dynasty: 3rd Dynasty of Egypt.",
@@ -1316,16 +1316,16 @@
       "Spouse: Queen Hetephernebti.",
       "Children: Daughter named Inetkawes."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Djoser led several military campaigns to the Sinai Peninsula, securing valuable turquoise and copper mines.",
       "Inscriptions from the region depict symbols of both Horus and Set, suggesting continued religious and political integration under his rule.",
       "These expeditions strengthened Egypt's control over the strategic buffer zone between the Nile Valley and Asia."
     ],
-    "economic policies": [
+    "economic_policies": [
       "Djoser's reign marked a period of prosperity, supported by his military campaigns to secure resources like turquoise and copper from the Sinai Peninsula.",
       "His architectural projects, such as the Step Pyramid, likely stimulated economic activity through the mobilization of labor and resources."
     ],
-    "social reforms": [
+    "social_reforms": [
       "Djoser's reign saw advancements in state administration, which likely improved social organization and governance.",
       "His mother, Nimaathap, was venerated in later times, and her cult persisted into the reign of Sneferu, indicating the social importance of royal family members."
     ],
@@ -1342,12 +1342,12 @@
       "Includes the Great South Court, the Heb-Sed Court, and the Roofed Colonnade Entrance.",
       "Houses a serdab containing a limestone statue of Djoser, allowing his spirit to observe rituals performed in his honor."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Djoser's Horus name, Netjerikhet, meaning \"divine of body\", reflects his divine status.",
       "His reign saw advancements in religious practices, including the veneration of his mother, Nimaathap, whose cult persisted into later reigns.",
       "The Step Pyramid complex served both as a tomb and a site for religious rituals, showcasing the integration of religion and architecture."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Djoser's reign marked significant advancements in state administration, likely improving governance and resource management.",
       "His vizier, Imhotep, played a key role in overseeing major projects like the Step Pyramid, indicating a well-organized administrative system."
     ],
@@ -1470,7 +1470,7 @@
       "His full name was Khnum-Khufu, meaning \"Protected by Khnum,\" referring to the ram-headed creator god.",
       "He is best known for commissioning the construction of the Great Pyramid of Giza, the largest pyramid ever built and one of the Seven Wonders of the Ancient World."
     ],
-    "personal details": [
+    "personal_details": [
       "Name: Khufu (Greek: Cheops).",
       "Full Name: Khnum-Khufu (meaning \"Protected by Khnum\").",
       "Dynasty: 4th Dynasty of Egypt.",
@@ -1483,13 +1483,13 @@
       "Wives: Merityetes, Henutsen, and Nefert-kau (eldest daughter of Snefru).",
       "Children: Khafre and Redjedef (sons who succeeded him)."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "The original text does not mention any specific military campaigns conducted by Khufu."
     ],
-    "economic policies": [
+    "economic_policies": [
       "The original text does not provide details about Khufu's economic policies."
     ],
-    "social reforms": [
+    "social_reforms": [
       "The original text does not provide details about Khufu's social reforms."
     ],
     "architectural achievements": [
@@ -1502,11 +1502,11 @@
       "Other Architectural Projects",
       "The text does not mention additional construction projects beyond the Great Pyramid of Giza."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Khufu's full name, Khnum-Khufu, references the god Khnum, the ram-headed creator deity.",
       "The original text does not provide further details on religious practices during his reign."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Records indicate that Hemiunu, Khufu's nephew, played a crucial role in overseeing the construction of the Great Pyramid.",
       "The original text does not provide additional details regarding Khufu's governance or administrative structure."
     ],
@@ -1545,7 +1545,7 @@
       "He was the son of the great Pharaoh Khufu and succeeded his brother Djedefre to the throne.",
       "Khafre's reign is notable for the construction of the second-largest pyramid at Giza, known as the Pyramid of Khafre, as well as the Great Sphinx of Giza, which is believed to have been built in his honor."
     ],
-    "personal details": [
+    "personal_details": [
       "Name: Khafre",
       "Other Names: Chephren",
       "Dynasty: 4th Dynasty of the Old Kingdom",
@@ -1570,13 +1570,13 @@
       "His mother is thought to be Queen Meritites I, based on an inscription in which he honored her memory.",
       "After the reign of his brother Djedefre, Khafre ascended to the throne."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Not Mentioned in Original Text: The text does not provide specific details about Khafre's military campaigns."
     ],
-    "economic policies": [
+    "economic_policies": [
       "Not Mentioned in Original Text: The text does not provide specific details about Khafre's economic policies."
     ],
-    "social reforms": [
+    "social_reforms": [
       "Not Mentioned in Original Text: The text does not provide specific details about Khafre's social reforms."
     ],
     "architectural achievements": [
@@ -1598,10 +1598,10 @@
       "A colossal limestone statue depicting a lion's body with a human head, which many scholars argue resembles Khafre's facial features.",
       "Thought to have served as a guardian of Khafre's pyramid and a symbol of royal power."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Not Mentioned in Original Text: The text does not provide specific details about Khafre's religious practices, except for references to the goddesses Hathor and Bubastis in inscriptions near the Valley Temple."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Not Mentioned in Original Text: The text does not provide specific details about Khafre's administration or governance."
     ],
     "legacy": [
@@ -1634,7 +1634,7 @@
       "His reign, estimated to have lasted between 2550 BC and 2503 BC, was marked by architectural brilliance and strong governance.",
       "He is best known for constructing the Pyramid of Menkaure, the smallest of the three major pyramids at Giza."
     ],
-    "personal details": [
+    "personal_details": [
       "Name: Menkaure",
       "Other Names: Mykerinos, Menkheres",
       "Dynasty: 4th Dynasty of the Old Kingdom",
@@ -1655,13 +1655,13 @@
       "His father, Khafre, constructed the second-largest pyramid at Giza and the Great Sphinx, symbols of Egyptian ingenuity.",
       "Menkaure inherited the legacy of Egypt's most iconic structures and ascended to the throne after the reign of Khafre or possibly Bikheris."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Not Mentioned in Original Text: The text does not provide specific details about Menkaure's military campaigns."
     ],
-    "economic policies": [
+    "economic_policies": [
       "Not Mentioned in Original Text: The text does not provide specific details about Menkaure's economic policies."
     ],
-    "social reforms": [
+    "social_reforms": [
       "Not Mentioned in Original Text: The text does not provide specific details about Menkaure's social reforms."
     ],
     "architectural achievements": [
@@ -1673,10 +1673,10 @@
       "Name: Netjer-er-Menkaure (\"Menkaure is Divine\"), emphasizing his deified status.",
       "Other Structures: Not Mentioned in Original Text: The text does not mention additional architectural projects beyond the Pyramid of Menkaure."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Not Mentioned in Original Text: The text does not provide specific details about Menkaure's religious practices, except for the name of his pyramid, Netjer-er-Menkaure (\"Menkaure is Divine\"), which emphasizes his deified status."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Siblings and Court Officials: Menkaure's administration was strengthened by his half-brothers, who held key positions: Nebemakhet, Duaenre, Nikaure, and Iunmin (served as viziers, the highest-ranking administrative officials).",
       "Sekhemkare, likely a younger brother, may have continued in an administrative role after Menkaure's death.",
       "Reign Duration: The exact duration of Menkaure's reign is debated: Ancient historian Manetho estimated an exaggerated 63 years.",
@@ -1703,7 +1703,7 @@
       "His reign marked a significant shift towards the worship of the sun god Ra, establishing religious traditions that influenced subsequent pharaohs.",
       "He is noted for elevating the cult of Ra to unprecedented prominence and initiating the construction of sun temples."
     ],
-    "personal details": [
+    "personal_details": [
       "Name: Userkaf",
       "Other Names: Ouserkaf, Weserkaf, Woserkaf",
       "Dynasty: 5th Dynasty of Egypt",
@@ -1722,13 +1722,13 @@
       "Sahure (son and successor)",
       "Khamaat (daughter, mentioned in an inscription but little is known about her)"
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Not Mentioned in Original Text: The text does not provide specific details about Userkaf's military campaigns."
     ],
-    "economic policies": [
+    "economic_policies": [
       "Not Mentioned in Original Text: The text does not provide specific details about Userkaf's economic policies."
     ],
-    "social reforms": [
+    "social_reforms": [
       "Not Mentioned in Original Text: The text does not provide specific details about Userkaf's social reforms."
     ],
     "architectural achievements": [
@@ -1752,13 +1752,13 @@
       "Over time, rulers such as Sahure, Neferirkare Kakai, and Nyuserre Ini expanded the structure.",
       "Initially featuring an enclosure with a high mast, the temple later gained a granite obelisk on a pedestal and an altar with statue shrines to the east."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Sun Worship",
       "Userkaf elevated the cult of Ra to unprecedented prominence.",
       "He initiated the construction of sun temples, with his own temple, Nekhenre, serving as a mortuary site dedicated to Ra.",
       "The tradition of building sun temples continued for the next 80 years, underscoring the lasting impact of Userkaf's religious reforms."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Not Mentioned in Original Text: The text does not provide specific details about Userkaf's administration or governance."
     ],
     "legacy": [
@@ -1864,6 +1864,7 @@
       "It is unclear whether Neferefre's planned sun temple, Hotep-Re, was ever completed.",
       "Some scholars believe materials from it may have been repurposed for Nyuserre's sun temple, Shesepibre."
     ]
+
   },
   "Nyuserre Ini": {
     "introduction": [
@@ -1872,7 +1873,7 @@
       "As the younger son of Neferirkare Kakai and Queen Khentkaus II, and the brother of King Neferefre, Nyuserre rose to power amid uncertain succession dynamics.",
       "His contributions to Egyptian architecture, administration, and culture have left a lasting impact on history."
     ],
-    "personal details": [
+    "personal_details": [
       "Name: Nyuserre Ini",
       "Other Names: Niuserre Ini, Neuserre Ini, Nyuserra, Newoserre Any, Rathoris",
       "Dynasty: 5th Dynasty of Egypt",
@@ -1893,18 +1894,18 @@
       "Another hypothesis, supported by Egyptologist Miroslav Verner, proposes that Shepseskare reigned briefly between the two, perhaps only for a few months.",
       "Regardless, Nyuserre ultimately ascended the throne and ruled until succeeded by Menkauhor Kaiu, who may have been his nephew."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Not Mentioned in Original Text: The text does not provide specific details about Nyuserre Ini's military campaigns."
     ],
-    "economic policies": [
+    "economic_policies": [
       "International Trade: Egypt maintained trade relations with Byblos on the Levantine coast.",
       "Mining and Quarrying: Continued mining and quarrying expeditions to Sinai and Lower Nubia.",
       "Economic Stability: These activities indicate a stable and prosperous reign, though the text does not provide specific details about economic policies."
     ],
-    "social reforms": [
+    "social_reforms": [
       "Not Mentioned in Original Text: The text does not provide specific details about Nyuserre Ini's social reforms."
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       "Pyramids:",
       "Nyuserre Ini constructed three pyramids for himself and his queens.",
       "He completed pyramids for his father (Neferirkare Kakai), mother (Queen Khentkaus II), and brother (Neferefre), all situated in the Abusir necropolis.",
@@ -1915,12 +1916,12 @@
       "Completed the valley temple of Menkaure in Giza, marking a renewed focus on the Giza necropolis.",
       "Significance: These architectural endeavors reinforced his legitimacy and demonstrated his commitment to upholding religious traditions."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Sun Worship: Nyuserre Ini constructed the Shesepibre, the largest surviving sun temple dedicated to Ra.",
       "Funerary Cult: Following his death, Nyuserre Ini was honored with a state-sponsored funerary cult that persisted through the Twelfth Dynasty of the Middle Kingdom.",
       "Popular Cult: A popular cult emerged, venerating him under his birth name, 'Iny.' This informal veneration, likened to that of a saint, positioned Nyuserre as an intercessor between worshippers and the gods."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Nomarchs: The role of nomarchs (provincial governors) evolved; they were now stationed in the provinces they governed rather than residing at the pharaoh's court. This shift strengthened regional administration and improved state control.",
       "Administrative Stability: Nyuserre's reign saw advancements in administration and governance, contributing to a stable and prosperous period."
     ],
@@ -1949,7 +1950,7 @@
       "Despite the limited number of surviving artifacts from his reign, Menkauhor is notable for his contributions to Egyptian architecture, trade, and religious practices.",
       "His rule marked the continuation of the Fifth Dynasty's tradition of sun worship and showcased his administrative and religious initiatives."
     ],
-    "personal details": [
+    "personal_details": [
       "Name: Menkauhor Kaiu",
       "Other Names: Menkheres",
       "Dynasty: Fifth Dynasty",
@@ -1969,18 +1970,18 @@
       "His familial lineage remains uncertain, but he may have been a son of Nyuserre Ini or connected to Khentykauhor, another figure of the dynasty.",
       "Egyptologists speculate that Khentykauhor could have taken the throne name Menkauhor upon ascending to power."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "The original text does not mention any military campaigns or activities during Menkauhor's reign."
     ],
-    "economic policies": [
+    "economic_policies": [
       "Menkauhor continued the Fifth Dynasty's focus on trade and resource acquisition.",
       "He organized an expedition to the turquoise and copper mines at Wadi Maghareh in the Sinai Peninsula, as confirmed by a rock inscription found at the site.",
       "A gold cylinder seal bearing his name, purportedly discovered in Anatolia, suggests possible trade links beyond Egypt's borders, though the authenticity of this artifact is disputed."
     ],
-    "social reforms": [
+    "social_reforms": [
       "The original text does not mention any specific social reforms during Menkauhor's reign."
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       "The Sun Temple \"Akhet-Ra\": Menkauhor commissioned the construction of a sun temple dedicated to the god Ra, named Akhet-Ra, meaning \"The Horizon of Ra.\"",
       "He was the last pharaoh of the Fifth Dynasty to build a sun temple, a practice that had started with Userkaf.",
       "Although the temple has yet to be located, its existence is confirmed through inscriptions in the tombs of priests who served there.",
@@ -1989,12 +1990,12 @@
       "The pyramid, originally named Netjer-isut-Menkauhor (\"The Divine Places of Menkauhor\"), is modest in size, reflecting his short reign.",
       "Excavations revealed a burial chamber with a basalt sarcophagus, confirming that it was completed during his lifetime."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Menkauhor's reign emphasized religious practices centered on Ra, the sun god.",
       "His decision to build a sun temple highlights his commitment to maintaining the Fifth Dynasty's tradition of Ra worship.",
       "The decline of sun temple construction after Menkauhor reflects the shifting religious focus from Ra to Osiris during subsequent reigns."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Menkauhor ruled Egypt during a period of relative stability and prosperity in the Old Kingdom.",
       "His administrative policies likely reinforced the economic and agricultural systems supporting royal building projects and temple offerings.",
       "He presided over a centralized state with strong religious and administrative systems, ensuring the continuity of the Old Kingdom's legacy."
@@ -2023,7 +2024,7 @@
       "His reign marked the transition from the 5th to the 6th Dynasty and was characterized by efforts to consolidate power, maintain stability, and promote cultural and religious developments.",
       "Teti's rule is notable for its architectural achievements, religious reforms, and the decentralization of power among regional governors, which contributed to the eventual decline of the Old Kingdom."
     ],
-    "personal details": [
+    "personal_details": [
       "Birth Name: Teti (Ancient Egyptian: Ttj).",
       "Throne Name: Sehotep-tawi, meaning \"Contenting the Two Lands.\".",
       "Horus Name: Sehotep-tawi, emphasizing his role as a unifier of Egypt.",
@@ -2040,17 +2041,17 @@
       "His marriage to Iput I, possibly a descendant of the 5th Dynasty, helped secure his legitimacy.",
       "Teti's reign marked the beginning of the 6th Dynasty, though his exact lineage remains unclear."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "The original text does not provide detailed information about military campaigns during Teti's reign. However, there is evidence of continued trade and diplomatic relations:",
       "Nubian Expeditions: Inscriptions at Tomas in Lower Nubia indicate that Teti's agents visited the region, likely for trade or diplomatic purposes."
     ],
-    "economic policies": [
+    "economic_policies": [
       "The original text does not explicitly mention economic policies during Teti's reign. However, it highlights trade relations with neighboring regions, including Nubia, suggesting a focus on maintaining economic stability through trade and diplomacy."
     ],
-    "social reforms": [
+    "social_reforms": [
       "The original text does not mention any specific social reforms during Teti's reign."
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       "Pyramid Complex at Saqqara: Teti's pyramid at Saqqara followed the model established during the 5th Dynasty, with a valley temple, causeway, and mortuary temple.",
       "The pyramid was named \"Teti's Places Are Enduring.\".",
       "It featured Pyramid Texts on the walls of the burial chamber, similar to those in Unas's pyramid.",
@@ -2058,12 +2059,12 @@
       "Temples & Shrines: Teti built or restored temples dedicated to Ptah in Memphis, reflecting his religious policies.",
       "His reign saw the construction of smaller shrines and monuments, though few have survived."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Teti promoted the worship of Ptah, the chief god of Memphis, reflecting his close ties to the Memphite priesthood.",
       "This shift in religious focus marked a departure from the 5th Dynasty's emphasis on the sun god Re of Heliopolis.",
       "Teti's reign also saw the promotion of the cult of Hathor at Dendera, marking a further shift in religious focus."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Centralization of Power: Teti worked to strengthen the central government, though the power of nomarchs (regional governors) continued to grow.",
       "He appointed loyal officials to key positions, including Sabu Thety as the sole High Priest of Ptah at Memphis, consolidating religious authority.",
       "Decentralization of Wealth and Power: High officials during Teti's reign built grand funerary monuments, such as the mastaba of Vizier Mereruka, which contained 33 richly carved rooms.",
@@ -2098,7 +2099,7 @@
       "Pepi II's rule was characterized by increasing decentralization of power, economic challenges, and the weakening of central authority.",
       "Despite these challenges, he maintained Egypt's foreign relations, continued monumental construction, and left a significant legacy, though his reign ultimately contributed to the collapse of the Old Kingdom and the onset of the First Intermediate Period."
     ],
-    "personal details": [
+    "personal_details": [
       "Birth Name: Pepi II (Ancient Egyptian: Ppj).",
       "Throne Name: Neferkare (Ancient Egyptian: Nfr-kk-Rd), meaning \"Beautiful is the Ka of Re.\"",
       "Dynasty: 6th Dynasty of the Old Kingdom of Egypt (c. 2345-2181 BCE).",
@@ -2124,7 +2125,7 @@
       "His mother, Ankhesenpepi II, and her brother, Djau, served as regents during his early reign.",
       "A rock inscription in Sinai mentions Ankhesenpepi II officiating at the pyramid of Pepi II, indicating her active role in governance."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Pepi II maintained Egypt's foreign policy, though with increasing challenges:",
       "Nubia: Maintained control over Nubia, though expeditions faced resistance.",
       "Western Desert: Established caravan routes to oases like Dakhla and Kharga, facilitating trade.",
@@ -2132,7 +2133,7 @@
       "Led campaigns against hostile regions in Lower Nubia and Irthet, securing prisoners and livestock.",
       "An expedition to Punt ended in disaster when Asiatic Bedouins attacked and killed the naval officer Enenkht and his men. Piop-nakht was sent to retrieve Enenkht's body."
     ],
-    "economic policies": [
+    "economic_policies": [
       "Economic Decline:",
       "Low Nile floods and climate change weakened agriculture, the backbone of Egypt's economy.",
       "The fiscal system weakened, as the central government lost control over taxation and resource distribution.",
@@ -2140,10 +2141,10 @@
       "Continued trade with Byblos and other regions, importing luxury goods such as ivory, ebony, incense, and animal skins.",
       "Nubian expeditions were led by officials like Harkhuf, who brought back exotic items, including a pygmy that delighted the young king."
     ],
-    "social reforms": [
+    "social_reforms": [
       "The original text does not mention any specific social reforms during Pepi II's reign."
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       "Pyramid Complex at Saqqara:",
       "Named \"Neferkare Is Established and Living.\"",
       "Originally stood at 78.5 meters, but poor construction materials led to significant deterioration.",
@@ -2154,10 +2155,10 @@
       "Built or restored temples across Egypt, though many were later lost or rebuilt.",
       "His mortuary temple depicted ceremonial acts, such as spearing a hippopotamus, symbolizing the triumph over chaos."
     ],
-    "religious practices": [
+    "religious_practices": [
       "The original text does not provide specific details about religious practices during Pepi II's reign, though his pyramid complex and mortuary temple suggest a continuation of traditional religious rituals and beliefs."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Decentralization:",
       "Nomarchs (regional governors) gained significant power, leading to semi-independent local rulers.",
       "Offices became hereditary, allowing families to hold regional power for generations.",
@@ -2199,7 +2200,7 @@
       "His reign marked a period of political, cultural, and architectural revival, characterized by military campaigns, administrative reforms, and monumental construction.",
       "Mentuhotep II's legacy as a restorer of ma'at (order and balance) and his contributions to Egyptian civilization make him one of the most significant pharaohs in Egyptian history."
     ],
-    "personal details": [
+    "personal_details": [
       "Birth Name: Mentuhotep II (Ancient Egyptian: Mn-tw-htp), meaning \"Mentu is satisfied.\"",
       "Throne Name: Nebhepetre (Ancient Egyptian: Nb-hpt-R), meaning \"The Lord of the rudder is Ra.\"",
       "Later Title: Sematawy (Ancient Egyptian: Sm3-t3.w(j)), meaning \"He who unifies the Two Lands,\" adopted after reunifying Egypt.",
@@ -2218,7 +2219,7 @@
       "His early reign (first 14 years) was relatively peaceful, focusing on consolidating power in the south.",
       "In his 14th regnal year, he launched a military campaign against the Herakleopolitan rulers of Lower Egypt, culminating in the reunification of Egypt around his 39th regnal year."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Mentuhotep II is celebrated as the unifier of Egypt, ending the First Intermediate Period and founding the Middle Kingdom.",
       "Conflict with Herakleopolis:",
       "The Herakleopolitan kings of the 10th Dynasty desecrated the sacred necropolis of Abydos, prompting Mentuhotep II to launch a military campaign.",
@@ -2232,14 +2233,14 @@
       "Nubia: Mentuhotep II launched campaigns into Nubia in his 29th and 31st regnal years, reasserting Egyptian control and securing access to gold mines.",
       "Canaan: Evidence suggests military actions or trade contacts with Canaan, as indicated by inscriptions at Gabal El Uweinat."
     ],
-    "economic policies": [
+    "economic_policies": [
       "Trade Expansion: Reestablished trade routes with Nubia and the Near East, securing access to gold, copper, and other resources.",
       "Mining Expeditions: Sent expeditions to Sinai for turquoise and Wadi Hammamat for stone."
     ],
-    "social reforms": [
+    "social_reforms": [
       "The original text does not mention any specific social reforms during Mentuhotep II's reign."
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       "Mentuhotep II was a prolific builder, leaving a lasting legacy of monumental architecture:",
       "Mortuary Temple at Deir el-Bahari:",
       "Located on the west bank of the Nile near Thebes, this temple was one of the most ambitious projects of its time.",
@@ -2250,12 +2251,12 @@
       "Built or restored temples at El-Kab, Tod, Dendera, Abydos, and Deir el-Ballas.",
       "His architectural projects set new standards for Middle Kingdom temple design."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Mentuhotep II promoted religious practices that reinforced his divine status:",
       "Worship of Osiris: Emphasized the Osirian aspects of kingship, linking the pharaoh's afterlife with the god of the underworld.",
       "Temple Rituals: His mortuary temple depicted him as an active participant in rituals, blurring the line between divine and mortal."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Mentuhotep II implemented significant reforms to centralize power and stabilize Egypt after reunification:",
       "Centralization of Power:",
       "Reduced the autonomy of nomarchs (regional governors) by creating new administrative positions, such as the Governors of Upper and Lower Egypt.",
@@ -2294,7 +2295,7 @@
       "His reign is remembered for its architectural achievements, literary contributions, and the establishment of a centralized government.",
       "Despite his assassination, Amenemhat I's legacy laid the foundation for the success of the 12th Dynasty."
     ],
-    "personal details": [
+    "personal_details": [
       "Birth Name: Amenemhat I, also spelled Ammenemes I.",
       "Royal Name: Sehotepibre (transliteration: imn-m-ht), meaning \"Amun is in Front.\"",
       "Dynasty: 12th Dynasty of the Middle Kingdom of Egypt (c. 2055-1650 BCE).",
@@ -2310,7 +2311,7 @@
       " Some sources suggest he usurped the throne, while others propose a peaceful transition or even a co-regency with Mentuhotep IV.",
       " He moved the capital from Thebes to Itjtawy (near modern Lisht), a strategic location that allowed him to exert control over both Upper and Lower Egypt."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Amenemhat I's reign was marked by military campaigns to secure Egypt's borders and expand its influence:",
       "Nubian Campaigns:",
       " Launched expeditions into Nubia to secure gold mines and trade routes.",
@@ -2323,16 +2324,16 @@
       "Trade & Diplomacy:",
       " Expanded trade with the Near East, particularly with Byblos and the Levant, for timber and other resources."
     ],
-    "economic policies": [
+    "economic_policies": [
       " Establishment of Itjtawy: The new capital served as an economic hub, facilitating trade and governance.",
       " Trade Expansion: Secured trade routes to Nubia, the Levant, and the Red Sea, increasing Egypt's wealth.",
       " Agricultural Development: Promoted irrigation projects to improve agricultural output.",
       " Faiyum Development: Focused on reclaiming and utilizing the lands of Faiyum, marking the beginning of significant agricultural and economic development in the region."
     ],
-    "social reforms": [
+    "social_reforms": [
       "The original text does not mention any specific social reforms during Amenemhat I's reign."
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       "Amenemhat I revived Old Kingdom architectural traditions while introducing innovations:",
       "Pyramid at Lisht:",
       " Modeled after Old Kingdom pyramids but with unique construction techniques.",
@@ -2346,11 +2347,11 @@
       "Pyramid Construction:",
       " The pyramid at Lisht was built using repurposed stones from older temples and tombs, including those of the Fourth and Fifth Dynasty rulers."
     ],
-    "religious practices": [
+    "religious_practices": [
       " Reinforced state-sponsored religious practices, particularly the worship of Amun.",
       " Promoted the king's cult, aligning him with divine authority."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Amenemhat I implemented significant reforms to consolidate power and stabilize Egypt after the chaotic First Intermediate Period:",
       "Centralization of Power:",
       " Reduced the autonomy of provincial governors (nomarchs) and appointed royal officials to oversee regions.",
@@ -2492,7 +2493,7 @@
       "Unlike his predecessors, Senusret II's rule was largely peaceful, emphasizing infrastructure projects and trade over military conquest.",
       "His contributions to agriculture, architecture, and culture left a lasting legacy that benefited Egypt for generations."
     ],
-    "personal details": [
+    "personal_details": [
       "Birth Name: Senusret II, meaning \"Man of Usret.\"",
       "Throne Name: Khakheperre, meaning \"The Ka of Re comes into being.\"",
       "Dynasty: 12th Dynasty of the Middle Kingdom of Egypt (c. 1991-1802 BCE).",
@@ -2505,22 +2506,22 @@
       "Senusret II may have served as co-regent with his father, Amenemhat II, for a period of 3-5 years, though this is debated among scholars.",
       "His reign marked a continuation of the stability and prosperity established by his predecessors, with a focus on domestic development rather than military conquest."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Unlike his predecessors, Senusret II's reign was largely peaceful, with no recorded major military campaigns:",
       "Nubian Policy: Inspected and rebuilt fortresses in Lower Nubia, including the fort at Aniba, to secure trade routes and gold mines.",
       "Diplomatic Relations: Maintained peaceful relations with Syria and Palestine, as evidenced by tomb paintings at Beni Hasan depicting Asiatic traders."
     ],
-    "economic policies": [
+    "economic_policies": [
       "Senusret II's reign was marked by significant economic development, particularly in the Faiyum region:",
       "Faiyum Irrigation Project: Constructed a dike at El-Lahun and a network of drainage canals to regulate the water level of Lake Moeris.",
       "Faiyum Irrigation Project: Reclaimed marshlands, increasing the amount of cultivable land and boosting agricultural output.",
       "Faiyum Irrigation Project: This project laid the foundation for further development under his successors, particularly Amenemhat III.",
       "Mining & Quarrying: Sent expeditions to extract valuable resources, including diorite, copper, and amethyst, from Nubia and the Sinai Peninsula."
     ],
-    "social reforms": [
+    "social_reforms": [
       "The original text does not mention any specific social reforms during Senusret II's reign."
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       "Senusret II was a prolific builder, leaving a lasting legacy of architectural innovation:",
       "Pyramid at El-Lahun: Constructed using a framework of limestone radial arms filled with mudbrick, a departure from earlier pyramid construction techniques.",
       "Pyramid at El-Lahun: Featured a unique drainage system to prevent water damage, with stone-filled trenches surrounding the structure.",
@@ -2530,11 +2531,11 @@
       "Temples & Shrines: Built or restored temples dedicated to Sobek, the crocodile god, particularly in the Faiyum region.",
       "Temples & Shrines: Constructed a small pyramid and eight mastabas near his pyramid, possibly as symbolic cenotaphs."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Promoted the worship of Sobek, particularly in the Faiyum region, aligning religious practices with economic development.",
       "Reinforced the king's divine authority through temple construction and religious rituals."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Senusret II's reign was characterized by peaceful governance and a focus on internal development:",
       "Centralization of Power: Maintained good relations with powerful nomarchs (provincial governors), ensuring political stability.",
       "Centralization of Power: Focused on infrastructure projects, particularly in the Faiyum region, to strengthen Egypt's economy."
@@ -2563,7 +2564,7 @@
       "His reign was characterized by economic prosperity, military conquests, and significant cultural achievements.",
       "Senusret III's legacy as a warrior-king, reformer, and divine ruler solidified his place as one of Egypt's greatest pharaohs."
     ],
-    "personal details": [
+    "personal_details": [
       "Birth Name: Senusret III (Middle Egyptian: zn-wsr.t), meaning \"Man of the Goddess Wosret.\"",
       "Dynasty: 12th Dynasty of the Middle Kingdom of Egypt (c. 2040-1782 BCE).",
       "Reign: c. 1878-1860 BCE.",
@@ -2574,7 +2575,7 @@
       "Senusret III succeeded his father, Senusret II, and ruled under his birth name, which was unusual for pharaohs.",
       "His father had built strong relations with the nomarchs (hereditary district governors), but Senusret III sought to centralize power and diminish their influence, which had grown significantly since the First Intermediate Period."
     ],
-    "military campaigns": [
+    "military_campaigns": [
       "Senusret III is renowned for his military prowess, particularly his campaigns in Nubia, which significantly impacted Egypt's territorial expansion and resource acquisition.",
       "Nubian Campaigns:",
       "First Campaign (c. 1872 BCE): Marked the beginning of Senusret III's aggressive military strategy in Nubia, aimed at securing trade routes and gold mines.",
@@ -2589,26 +2590,26 @@
       "His military successes contributed to his legendary status, leading to his deification during his lifetime.",
       "His achievements in Nubia were later romanticized in historical accounts, such as those by Herodotus, who portrayed him as the great conqueror Sesostris."
     ],
-    "economic policies": [
+    "economic_policies": [
       "Trade Expansion: Senusret III's military successes opened vital trade routes, ensuring access to gold, ivory, and other resources, which fueled Egypt's economic growth.",
       "Canal Construction: Cleared a navigable canal through the First Cataract of the Nile, facilitating transport between Egypt and Nubia. This initiative bolstered economic stability and strengthened diplomatic ties."
     ],
-    "social reforms": [
+    "social_reforms": [
       "Administrative Restructuring: To restore ma'at (harmony and balance), Senusret III restructured Egypt's administrative divisions, reducing the number of nomes and diminishing the power of nomarchs.",
       "Centralization of Power: Divided the country into three large districts governed by a council appointed by the king. This reform led to a stronger central government and the development of a middle class, as lower-level administrators found new opportunities in governance."
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       "Senusret III's reign was marked by significant architectural contributions:",
       "Pyramid Complex at Dahshur: Notable for its engineering and grandeur, surrounded by burial sites for his queens and daughters, indicating a focus on both royal and familial legacies.",
       "Funerary Complex at Abydos: Symbolically aligned with Osiris, the god of the afterlife, this complex became a significant religious center, reflecting his devotion to the divine.",
       "Architectural Innovations: Set new standards in Egyptian construction techniques, showcasing the wealth and power of the state."
     ],
-    "religious practices": [
+    "religious_practices": [
       "Deification: Senusret III was one of the few pharaohs to be deified during his lifetime. His military successes and leadership earned him reverence as a living god, particularly in Nubia, where he was worshipped extensively.",
       "Cult Worship: His cult thrived at Semna and other locations, where he was honored for his role in protecting Egypt's borders and maintaining order.",
       "Hymns and Worship: The 'Cycle of Songs in Honor of Senusret III,' preserved in the Illahun papyri, celebrated him as a conqueror, protector, and champion of prosperity, solidifying his role as a divine ruler."
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       "Centralization of Power: Reduced the autonomy of nomarchs and centralized authority under the crown.",
       "Administrative Divisions: Divided Egypt into three large districts governed by councils appointed by the king, ensuring tighter control over the regions.",
       "Economic Stability: His reforms and military campaigns ensured economic prosperity and resource acquisition, strengthening Egypt's position as a regional power."

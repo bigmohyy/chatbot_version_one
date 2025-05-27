@@ -1,0 +1,76 @@
+{
+  "summary": {
+    "total_questions": 1,
+    "successful": 1,
+    "failed": 0,
+    "success_rate": 100.0,
+    "error_types": {},
+    "processing_timestamp": "2025-05-26 18:17:44"
+  },
+  "results": [
+    {
+      "question_id": 1,
+      "question": "What was Nyuserre Ini's contribution to the Giza necropolis?",
+      "tokens": [
+        "Nyuserre",
+        "Ini",
+        "contribution",
+        "Giza",
+        "necropoli"
+      ],
+      "ner_output": [
+        [
+          "Nyuserre",
+          "B-PHARAOH"
+        ],
+        [
+          "Ini",
+          "I-PHARAOH"
+        ],
+        [
+          "contribution",
+          "B-ARCHITECTURAL_ACHIEVEMENTS"
+        ],
+        [
+          "Giza",
+          "I-ARCHITECTURAL_ACHIEVEMENTS"
+        ],
+        [
+          "necropoli",
+          "I-ARCHITECTURAL_ACHIEVEMENTS"
+        ]
+      ],
+      "labeled_query": [
+        [
+          "nyuserre ini",
+          "PHARAOH"
+        ],
+        [
+          "contribution giza necropoli",
+          "ARCHITECTURAL_ACHIEVEMENTS"
+        ]
+      ],
+      "retrieval_results": [
+        {
+          "combined_score": 0.8770768022348732,
+          "bm25_score": 3.632672367304935,
+          "faiss_distance": 0.6941801309585571,
+          "pharaoh": "Nyuserre Ini",
+          "section": "architectural_achievements",
+          "text": "Nyuserre Ini constructed three pyramids for himself and his queens."
+        },
+        {
+          "combined_score": 0.5406303181560952,
+          "bm25_score": 2.07736653339893,
+          "faiss_distance": 1.1378040313720703,
+          "pharaoh": "Nyuserre Ini",
+          "section": "architectural_achievements",
+          "text": "Completed the valley temple of Menkaure in Giza, marking a renewed focus on the Giza necropolis."
+        }
+      ],
+      "status": "success",
+      "error_message": null,
+      "processing_time": 0.1159
+    }
+  ]
+}

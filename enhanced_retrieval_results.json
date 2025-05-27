@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "total_questions": 1,
+    "successful": 1,
+    "failed": 0,
+    "success_rate": 100.0,
+    "error_types": {},
+    "processing_timestamp": "2025-05-26 20:07:30"
+  },
+  "results": [
+    {
+      "question_id": 1,
+      "question": "What was Nyuserre Ini's contribution to the Giza necropolis?",
+      "tokens": [
+        "Nyuserre",
+        "Ini",
+        "contribution",
+        "Giza",
+        "necropoli"
+      ],
+      "ner_output": [
+        [
+          "Nyuserre",
+          "B-PHARAOH"
+        ],
+        [
+          "Ini",
+          "I-PHARAOH"
+        ],
+        [
+          "contribution",
+          "B-ARCHITECTURAL_ACHIEVEMENTS"
+        ],
+        [
+          "Giza",
+          "I-ARCHITECTURAL_ACHIEVEMENTS"
+        ],
+        [
+          "necropoli",
+          "I-ARCHITECTURAL_ACHIEVEMENTS"
+        ]
+      ],
+      "labeled_query": [
+        [
+          "Nyuserre Ini",
+          "PHARAOH"
+        ],
+        [
+          "contribution Giza necropoli",
+          "ARCHITECTURAL_ACHIEVEMENTS"
+        ]
+      ],
+      "retrieval_results": [
+        {
+          "combined_score": 0.8580229945598291,
+          "weighted_score": 0.8580229945598291,
+          "bm25_score": 13.3303100902864,
+          "faiss_distance": 0.8984578847885132,
+          "source_weight": 1.0,
+          "is_qa_derived": false,
+          "pharaoh": "Menkauhor Kaiu",
+          "section": "personal_details",
+          "source_type": "knowledge_base",
+          "content_type": "passage",
+          "text": "Predecessor: Nyuserre Ini"
+        },
+        {
+          "combined_score": 0.8568118823436568,
+          "weighted_score": 0.8568118823436568,
+          "bm25_score": 13.3303100902864,
+          "faiss_distance": 0.9131203293800354,
+          "source_weight": 1.0,
+          "is_qa_derived": false,
+          "pharaoh": "Nyuserre Ini",
+          "section": "personal_details",
+          "source_type": "knowledge_base",
+          "content_type": "passage",
+          "text": "Name: Nyuserre Ini"
+        },
+        {
+          "combined_score": 0.7776411596014448,
+          "weighted_score": 0.7776411596014448,
+          "bm25_score": 11.668828855720985,
+          "faiss_distance": 0.8194090127944946,
+          "source_weight": 1.0,
+          "is_qa_derived": false,
+          "pharaoh": "Nyuserre Ini",
+          "section": "death",
+          "source_type": "knowledge_base",
+          "content_type": "passage",
+          "text": "Nyuserre Ini died in 2422 BCE."
+        }
+      ],
+      "status": "success",
+      "error_message": null,
+      "processing_time": 0.1123
+    }
+  ]
+}

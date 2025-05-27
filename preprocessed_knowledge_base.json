@@ -56896,7 +56896,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Name: Djoser (also written as Zoser).",
         "tokens": [
@@ -56933,7 +56933,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -56987,7 +56987,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57019,7 +57019,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57063,7 +57063,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57107,7 +57107,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57151,7 +57151,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57207,7 +57207,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57249,7 +57249,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57272,7 +57272,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57290,7 +57290,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57316,7 +57316,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57342,7 +57342,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57368,7 +57368,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -57397,11 +57397,11 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Djoser led several military campaigns to the Sinai Peninsula, securing valuable turquoise and copper mines.",
         "tokens": [
@@ -57461,7 +57461,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -57538,7 +57538,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -57603,11 +57603,11 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "Djoser's reign marked a period of prosperity, supported by his military campaigns to secure resources like turquoise and copper from the Sinai Peninsula.",
         "tokens": [
@@ -57693,7 +57693,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -57769,11 +57769,11 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "Djoser's reign saw advancements in state administration, which likely improved social organization and governance.",
         "tokens": [
@@ -57832,7 +57832,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       },
       {
@@ -57930,7 +57930,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
@@ -58493,7 +58493,7 @@
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Djoser's Horus name, Netjerikhet, meaning \"divine of body\", reflects his divine status.",
         "tokens": [
@@ -58554,7 +58554,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -58635,7 +58635,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -58718,11 +58718,11 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Djoser's reign marked significant advancements in state administration, likely improving governance and resource management.",
         "tokens": [
@@ -58781,7 +58781,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -58861,7 +58861,7 @@
         ],
         "metadata": {
           "pharaoh": "Djoser",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -63517,7 +63517,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Name: Khufu (Greek: Cheops).",
         "tokens": [
@@ -63550,7 +63550,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63595,7 +63595,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63627,7 +63627,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63671,7 +63671,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63737,7 +63737,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63770,7 +63770,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63803,7 +63803,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63829,7 +63829,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63858,7 +63858,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63909,7 +63909,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -63954,11 +63954,11 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "The original text does not mention any specific military campaigns conducted by Khufu.",
         "tokens": [
@@ -64010,11 +64010,11 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "The original text does not provide details about Khufu's economic policies.",
         "tokens": [
@@ -64062,11 +64062,11 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "The original text does not provide details about Khufu's social reforms.",
         "tokens": [
@@ -64114,7 +64114,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
@@ -64514,7 +64514,7 @@
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Khufu's full name, Khnum-Khufu, references the god Khnum, the ram-headed creator deity.",
         "tokens": [
@@ -64569,7 +64569,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -64626,11 +64626,11 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Records indicate that Hemiunu, Khufu's nephew, played a crucial role in overseeing the construction of the Great Pyramid.",
         "tokens": [
@@ -64703,7 +64703,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -64762,7 +64762,7 @@
         ],
         "metadata": {
           "pharaoh": "Khufu",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -66195,7 +66195,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Name: Khafre",
         "tokens": [
@@ -66214,7 +66214,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66238,7 +66238,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66274,7 +66274,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66316,7 +66316,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66342,7 +66342,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66368,7 +66368,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66414,7 +66414,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66445,7 +66445,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66476,7 +66476,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66494,7 +66494,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66518,7 +66518,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66545,7 +66545,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66563,7 +66563,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66585,7 +66585,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66607,7 +66607,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66623,7 +66623,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66642,7 +66642,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66660,7 +66660,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66731,7 +66731,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66762,7 +66762,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66853,7 +66853,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66927,7 +66927,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -66980,11 +66980,11 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Khafre's military campaigns.",
         "tokens": [
@@ -67049,11 +67049,11 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Khafre's economic policies.",
         "tokens": [
@@ -67118,11 +67118,11 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Khafre's social reforms.",
         "tokens": [
@@ -67187,7 +67187,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
@@ -67979,7 +67979,7 @@
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Khafre's religious practices, except for references to the goddesses Hathor and Bubastis in inscriptions near the Valley Temple.",
         "tokens": [
@@ -68091,11 +68091,11 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Khafre's administration or governance.",
         "tokens": [
@@ -68163,7 +68163,7 @@
         ],
         "metadata": {
           "pharaoh": "Khafre",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -69312,7 +69312,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Name: Menkaure",
         "tokens": [
@@ -69331,7 +69331,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69360,7 +69360,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69396,7 +69396,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69438,7 +69438,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69464,7 +69464,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69502,7 +69502,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69549,7 +69549,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69586,7 +69586,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69607,7 +69607,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69631,7 +69631,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69705,7 +69705,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69772,7 +69772,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69889,7 +69889,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -69946,7 +69946,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -70050,7 +70050,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -70098,7 +70098,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -70178,7 +70178,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -70249,7 +70249,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -70332,11 +70332,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Menkaure's military campaigns.",
         "tokens": [
@@ -70401,11 +70401,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Menkaure's economic policies.",
         "tokens": [
@@ -70470,11 +70470,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Menkaure's social reforms.",
         "tokens": [
@@ -70539,7 +70539,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
@@ -70965,7 +70965,7 @@
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Menkaure's religious practices, except for the name of his pyramid, Netjer-er-Menkaure (\"Menkaure is Divine\"), which emphasizes his deified status.",
         "tokens": [
@@ -71091,11 +71091,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Siblings and Court Officials: Menkaure's administration was strengthened by his half-brothers, who held key positions: Nebemakhet, Duaenre, Nikaure, and Iunmin (served as viziers, the highest-ranking administrative officials).",
         "tokens": [
@@ -71207,7 +71207,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -71273,7 +71273,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -71348,7 +71348,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -71416,7 +71416,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkaure",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -72232,7 +72232,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Name: Userkaf",
         "tokens": [
@@ -72251,7 +72251,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72285,7 +72285,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72315,7 +72315,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72357,7 +72357,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72393,7 +72393,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72419,7 +72419,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72466,7 +72466,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72519,7 +72519,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72540,7 +72540,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72602,7 +72602,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -72653,7 +72653,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
@@ -72855,7 +72855,7 @@
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Userkaf's military campaigns.",
         "tokens": [
@@ -72920,11 +72920,11 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Userkaf's economic policies.",
         "tokens": [
@@ -72989,11 +72989,11 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Userkaf's social reforms.",
         "tokens": [
@@ -73058,7 +73058,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
@@ -74209,7 +74209,7 @@
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Sun Worship",
         "tokens": [
@@ -74226,7 +74226,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -74268,7 +74268,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -74349,7 +74349,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -74428,11 +74428,11 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Userkaf's administration or governance.",
         "tokens": [
@@ -74500,7 +74500,7 @@
         ],
         "metadata": {
           "pharaoh": "Userkaf",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -79210,7 +79210,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Name: Nyuserre Ini",
         "tokens": [
@@ -79232,7 +79232,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79285,7 +79285,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79315,7 +79315,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79357,7 +79357,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79386,7 +79386,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79410,7 +79410,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79439,7 +79439,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79466,7 +79466,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79490,7 +79490,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79508,7 +79508,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79532,7 +79532,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79559,7 +79559,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -79583,7 +79583,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
@@ -79870,7 +79870,7 @@
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Nyuserre Ini's military campaigns.",
         "tokens": [
@@ -79938,11 +79938,11 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "International Trade: Egypt maintained trade relations with Byblos on the Levantine coast.",
         "tokens": [
@@ -79993,7 +79993,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -80049,7 +80049,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -80131,11 +80131,11 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "Not Mentioned in Original Text: The text does not provide specific details about Nyuserre Ini's social reforms.",
         "tokens": [
@@ -80203,11 +80203,11 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       {
         "original_text": "Pyramids:",
         "tokens": [
@@ -80223,7 +80223,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -80267,7 +80267,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -80363,7 +80363,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -80384,7 +80384,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -80446,7 +80446,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -80492,7 +80492,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -80513,7 +80513,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -80578,7 +80578,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -80640,11 +80640,11 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Sun Worship: Nyuserre Ini constructed the Shesepibre, the largest surviving sun temple dedicated to Ra.",
         "tokens": [
@@ -80706,7 +80706,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -80796,7 +80796,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -80920,11 +80920,11 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Nomarchs: The role of nomarchs (provincial governors) evolved; they were now stationed in the provinces they governed rather than residing at the pharaoh's court. This shift strengthened regional administration and improved state control.",
         "tokens": [
@@ -81048,7 +81048,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -81120,7 +81120,7 @@
         ],
         "metadata": {
           "pharaoh": "Nyuserre Ini",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -82195,7 +82195,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Name: Menkauhor Kaiu",
         "tokens": [
@@ -82217,7 +82217,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82241,7 +82241,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82265,7 +82265,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82295,7 +82295,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82331,7 +82331,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82355,7 +82355,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82395,7 +82395,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82419,7 +82419,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82443,7 +82443,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82461,7 +82461,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82506,7 +82506,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82575,7 +82575,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82644,7 +82644,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82708,7 +82708,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82732,7 +82732,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82800,7 +82800,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82891,7 +82891,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -82951,11 +82951,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "The original text does not mention any military campaigns or activities during Menkauhor's reign.",
         "tokens": [
@@ -83012,11 +83012,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "Menkauhor continued the Fifth Dynasty's focus on trade and resource acquisition.",
         "tokens": [
@@ -83064,7 +83064,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -83162,7 +83162,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -83263,11 +83263,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "The original text does not mention any specific social reforms during Menkauhor's reign.",
         "tokens": [
@@ -83321,11 +83321,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       {
         "original_text": "The Sun Temple \"Akhet-Ra\": Menkauhor commissioned the construction of a sun temple dedicated to the god Ra, named Akhet-Ra, meaning \"The Horizon of Ra.\"",
         "tokens": [
@@ -83422,7 +83422,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -83502,7 +83502,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -83585,7 +83585,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -83680,7 +83680,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -83751,7 +83751,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -83833,7 +83833,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -83901,11 +83901,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Menkauhor's reign emphasized religious practices centered on Ra, the sun god.",
         "tokens": [
@@ -83955,7 +83955,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -84029,7 +84029,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -84104,11 +84104,11 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Menkauhor ruled Egypt during a period of relative stability and prosperity in the Old Kingdom.",
         "tokens": [
@@ -84166,7 +84166,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -84232,7 +84232,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -84311,7 +84311,7 @@
         ],
         "metadata": {
           "pharaoh": "Menkauhor Kaiu",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -85465,7 +85465,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Birth Name: Teti (Ancient Egyptian: Ttj).",
         "tokens": [
@@ -85504,7 +85504,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -85551,7 +85551,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -85602,7 +85602,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -85657,7 +85657,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -85709,7 +85709,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -85784,7 +85784,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -85822,7 +85822,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -85886,7 +85886,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -85933,7 +85933,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -85982,7 +85982,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -86016,7 +86016,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -86101,7 +86101,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -86169,7 +86169,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -86236,7 +86236,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -86300,11 +86300,11 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "The original text does not provide detailed information about military campaigns during Teti's reign. However, there is evidence of continued trade and diplomatic relations:",
         "tokens": [
@@ -86395,7 +86395,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -86479,11 +86479,11 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "The original text does not explicitly mention economic policies during Teti's reign. However, it highlights trade relations with neighboring regions, including Nubia, suggesting a focus on maintaining economic stability through trade and diplomacy.",
         "tokens": [
@@ -86605,11 +86605,11 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "The original text does not mention any specific social reforms during Teti's reign.",
         "tokens": [
@@ -86663,11 +86663,11 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       {
         "original_text": "Pyramid Complex at Saqqara: Teti's pyramid at Saqqara followed the model established during the 5th Dynasty, with a valley temple, causeway, and mortuary temple.",
         "tokens": [
@@ -86762,7 +86762,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -86809,7 +86809,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -86879,7 +86879,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -86948,7 +86948,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -87017,7 +87017,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -87076,11 +87076,11 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Teti promoted the worship of Ptah, the chief god of Memphis, reflecting his close ties to the Memphite priesthood.",
         "tokens": [
@@ -87154,7 +87154,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -87231,7 +87231,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -87310,11 +87310,11 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Centralization of Power: Teti worked to strengthen the central government, though the power of nomarchs (regional governors) continued to grow.",
         "tokens": [
@@ -87395,7 +87395,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -87480,7 +87480,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -87584,7 +87584,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -87682,7 +87682,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -89243,7 +89243,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Birth Name: Pepi II (Ancient Egyptian: Ppj).",
         "tokens": [
@@ -89285,7 +89285,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -89352,7 +89352,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -89407,7 +89407,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -89459,7 +89459,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
@@ -90208,7 +90208,7 @@
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Pepi II maintained Egypt's foreign policy, though with increasing challenges:",
         "tokens": [
@@ -90255,7 +90255,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -90301,7 +90301,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -90359,7 +90359,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -90381,7 +90381,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -90440,7 +90440,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -90539,11 +90539,11 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "Economic Decline:",
         "tokens": [
@@ -90562,7 +90562,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -90620,7 +90620,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -90682,7 +90682,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -90705,7 +90705,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -90782,7 +90782,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -90864,11 +90864,11 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "The original text does not mention any specific social reforms during Pepi II's reign.",
         "tokens": [
@@ -90925,11 +90925,11 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       {
         "original_text": "Pyramid Complex at Saqqara:",
         "tokens": [
@@ -90954,7 +90954,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -90991,7 +90991,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -91046,7 +91046,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -91091,7 +91091,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -91163,7 +91163,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -91267,7 +91267,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -91290,7 +91290,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -91346,7 +91346,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -91413,11 +91413,11 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "The original text does not provide specific details about religious practices during Pepi II's reign, though his pyramid complex and mortuary temple suggest a continuation of traditional religious rituals and beliefs.",
         "tokens": [
@@ -91527,11 +91527,11 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Decentralization:",
         "tokens": [
@@ -91547,7 +91547,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -91600,7 +91600,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -91650,7 +91650,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -91668,7 +91668,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -91733,7 +91733,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -91806,7 +91806,7 @@
         ],
         "metadata": {
           "pharaoh": "Pepi II",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -93427,7 +93427,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Birth Name: Mentuhotep II (Ancient Egyptian: Mn-tw-htp), meaning \"Mentu is satisfied.\"",
         "tokens": [
@@ -93486,7 +93486,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -93556,7 +93556,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -93643,7 +93643,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -93698,7 +93698,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -93750,7 +93750,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -93799,7 +93799,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -93851,7 +93851,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -93869,7 +93869,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -93924,7 +93924,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -93985,7 +93985,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -94054,7 +94054,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -94072,7 +94072,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -94101,7 +94101,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -94156,7 +94156,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -94227,7 +94227,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -94295,7 +94295,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -94398,11 +94398,11 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Mentuhotep II is celebrated as the unifier of Egypt, ending the First Intermediate Period and founding the Middle Kingdom.",
         "tokens": [
@@ -94473,7 +94473,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -94497,7 +94497,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -94577,7 +94577,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -94639,7 +94639,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -94718,7 +94718,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -94742,7 +94742,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -94811,7 +94811,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -94875,7 +94875,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -94940,7 +94940,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -94967,7 +94967,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -95055,7 +95055,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -95128,11 +95128,11 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "Trade Expansion: Reestablished trade routes with Nubia and the Near East, securing access to gold, copper, and other resources.",
         "tokens": [
@@ -95210,7 +95210,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -95266,11 +95266,11 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "The original text does not mention any specific social reforms during Mentuhotep II's reign.",
         "tokens": [
@@ -95327,11 +95327,11 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       {
         "original_text": "Mentuhotep II was a prolific builder, leaving a lasting legacy of monumental architecture:",
         "tokens": [
@@ -95385,7 +95385,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -95414,7 +95414,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -95496,7 +95496,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -95571,7 +95571,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -95635,7 +95635,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -95680,7 +95680,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -95701,7 +95701,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -95758,7 +95758,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -95806,11 +95806,11 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Mentuhotep II promoted religious practices that reinforced his divine status:",
         "tokens": [
@@ -95853,7 +95853,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -95931,7 +95931,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -96010,11 +96010,11 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Mentuhotep II implemented significant reforms to centralize power and stabilize Egypt after reunification:",
         "tokens": [
@@ -96066,7 +96066,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -96090,7 +96090,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -96174,7 +96174,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -96230,7 +96230,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -96246,7 +96246,7 @@
         "non_stop_lemmas": [],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -96299,7 +96299,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -96373,7 +96373,7 @@
         ],
         "metadata": {
           "pharaoh": "Mentuhotep II (Nebhepetre)",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -97567,7 +97567,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Birth Name: Amenemhat I, also spelled Ammenemes I.",
         "tokens": [
@@ -97608,7 +97608,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -97666,7 +97666,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -97721,7 +97721,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -97748,7 +97748,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -97766,7 +97766,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -97797,7 +97797,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -97857,7 +97857,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -97912,7 +97912,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -97930,7 +97930,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -97967,7 +97967,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -98025,7 +98025,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -98113,7 +98113,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -98189,7 +98189,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -98288,11 +98288,11 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Amenemhat I's reign was marked by military campaigns to secure Egypt's borders and expand its influence:",
         "tokens": [
@@ -98357,7 +98357,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98378,7 +98378,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98426,7 +98426,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98484,7 +98484,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98505,7 +98505,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98556,7 +98556,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98600,7 +98600,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98621,7 +98621,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98666,7 +98666,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98689,7 +98689,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -98759,11 +98759,11 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": " Establishment of Itjtawy: The new capital served as an economic hub, facilitating trade and governance.",
         "tokens": [
@@ -98825,7 +98825,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -98898,7 +98898,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -98942,7 +98942,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -99030,11 +99030,11 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "The original text does not mention any specific social reforms during Amenemhat I's reign.",
         "tokens": [
@@ -99091,11 +99091,11 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       {
         "original_text": "Amenemhat I revived Old Kingdom architectural traditions while introducing innovations:",
         "tokens": [
@@ -99138,7 +99138,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99162,7 +99162,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99207,7 +99207,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99279,7 +99279,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99331,7 +99331,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99355,7 +99355,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99418,7 +99418,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99439,7 +99439,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99501,7 +99501,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99572,7 +99572,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99593,7 +99593,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -99679,11 +99679,11 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": " Reinforced state-sponsored religious practices, particularly the worship of Amun.",
         "tokens": [
@@ -99724,7 +99724,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -99770,11 +99770,11 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Amenemhat I implemented significant reforms to consolidate power and stabilize Egypt after the chaotic First Intermediate Period:",
         "tokens": [
@@ -99837,7 +99837,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -99861,7 +99861,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -99922,7 +99922,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -99963,7 +99963,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -99984,7 +99984,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100020,7 +100020,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100041,7 +100041,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100144,7 +100144,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100256,7 +100256,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100280,7 +100280,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100337,7 +100337,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100382,7 +100382,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100403,7 +100403,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100481,7 +100481,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -100546,7 +100546,7 @@
         ],
         "metadata": {
           "pharaoh": "Amenemhat I",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -105844,7 +105844,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Birth Name: Senusret II, meaning \"Man of Usret.\"",
         "tokens": [
@@ -105889,7 +105889,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -105945,7 +105945,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -106000,7 +106000,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -106052,7 +106052,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -106086,7 +106086,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -106124,7 +106124,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -106182,7 +106182,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -106248,7 +106248,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -106300,7 +106300,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -106391,7 +106391,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -106480,11 +106480,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Unlike his predecessors, Senusret II's reign was largely peaceful, with no recorded major military campaigns:",
         "tokens": [
@@ -106548,7 +106548,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -106632,7 +106632,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -106711,11 +106711,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "Senusret II's reign was marked by significant economic development, particularly in the Faiyum region:",
         "tokens": [
@@ -106774,7 +106774,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -106856,7 +106856,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -106920,7 +106920,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -106990,7 +106990,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -107074,11 +107074,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "The original text does not mention any specific social reforms during Senusret II's reign.",
         "tokens": [
@@ -107135,11 +107135,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       {
         "original_text": "Senusret II was a prolific builder, leaving a lasting legacy of architectural innovation:",
         "tokens": [
@@ -107193,7 +107193,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -107274,7 +107274,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -107345,7 +107345,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -107434,7 +107434,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -107501,7 +107501,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -107591,7 +107591,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -107665,7 +107665,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -107734,11 +107734,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Promoted the worship of Sobek, particularly in the Faiyum region, aligning religious practices with economic development.",
         "tokens": [
@@ -107803,7 +107803,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -107853,11 +107853,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Senusret II's reign was characterized by peaceful governance and a focus on internal development:",
         "tokens": [
@@ -107914,7 +107914,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -107979,7 +107979,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -108050,7 +108050,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret II",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],
@@ -109411,7 +109411,7 @@
         }
       }
     ],
-    "personal details": [
+    "personal_details": [
       {
         "original_text": "Birth Name: Senusret III (Middle Egyptian: zn-wsr.t), meaning \"Man of the Goddess Wosret.\"",
         "tokens": [
@@ -109476,7 +109476,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -109531,7 +109531,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -109558,7 +109558,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -109576,7 +109576,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -109605,7 +109605,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -109637,7 +109637,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -109708,7 +109708,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -109783,7 +109783,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "personal details"
+          "section": "personal_details"
         }
       },
       {
@@ -109901,11 +109901,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "personal details"
+          "section": "personal_details"
         }
       }
     ],
-    "military campaigns": [
+    "military_campaigns": [
       {
         "original_text": "Senusret III is renowned for his military prowess, particularly his campaigns in Nubia, which significantly impacted Egypt's territorial expansion and resource acquisition.",
         "tokens": [
@@ -109990,7 +109990,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110011,7 +110011,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110106,7 +110106,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110228,7 +110228,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110314,7 +110314,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110335,7 +110335,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110419,7 +110419,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110440,7 +110440,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110507,7 +110507,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110581,7 +110581,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110602,7 +110602,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110664,7 +110664,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       },
       {
@@ -110752,11 +110752,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "military campaigns"
+          "section": "military_campaigns"
         }
       }
     ],
-    "economic policies": [
+    "economic_policies": [
       {
         "original_text": "Trade Expansion: Senusret III's military successes opened vital trade routes, ensuring access to gold, ivory, and other resources, which fueled Egypt's economic growth.",
         "tokens": [
@@ -110852,7 +110852,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       },
       {
@@ -110956,11 +110956,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "economic policies"
+          "section": "economic_policies"
         }
       }
     ],
-    "social reforms": [
+    "social_reforms": [
       {
         "original_text": "Administrative Restructuring: To restore ma'at (harmony and balance), Senusret III restructured Egypt's administrative divisions, reducing the number of nomes and diminishing the power of nomarchs.",
         "tokens": [
@@ -111059,7 +111059,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       },
       {
@@ -111201,11 +111201,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "social reforms"
+          "section": "social_reforms"
         }
       }
     ],
-    "architectural achievements": [
+    "architectural_achievements": [
       {
         "original_text": "Senusret III's reign was marked by significant architectural contributions:",
         "tokens": [
@@ -111247,7 +111247,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -111352,7 +111352,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -111453,7 +111453,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       },
       {
@@ -111523,11 +111523,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "architectural achievements"
+          "section": "architectural_achievements"
         }
       }
     ],
-    "religious practices": [
+    "religious_practices": [
       {
         "original_text": "Deification: Senusret III was one of the few pharaohs to be deified during his lifetime. His military successes and leadership earned him reverence as a living god, particularly in Nubia, where he was worshipped extensively.",
         "tokens": [
@@ -111652,7 +111652,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -111745,7 +111745,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       },
       {
@@ -111875,11 +111875,11 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "religious practices"
+          "section": "religious_practices"
         }
       }
     ],
-    "administration and governance": [
+    "administration_and_governance": [
       {
         "original_text": "Centralization of Power: Reduced the autonomy of nomarchs and centralized authority under the crown.",
         "tokens": [
@@ -111936,7 +111936,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -112017,7 +112017,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       },
       {
@@ -112098,7 +112098,7 @@
         ],
         "metadata": {
           "pharaoh": "Senusret III",
-          "section": "administration and governance"
+          "section": "administration_and_governance"
         }
       }
     ],

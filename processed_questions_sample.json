@@ -1,0 +1,187 @@
+[{
+    "original": "What was Nyuserre Ini's contribution to the Giza necropolis?",
+    "tokens": [
+      "What",
+      "was",
+      "Nyuserre",
+      "Ini",
+      "'s",
+      "contribution",
+      "to",
+      "the",
+      "Giza",
+      "necropolis",
+      "?"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARCHITECTURAL_ACHIEVEMENTS",
+      "I-ARCHITECTURAL_ACHIEVEMENTS",
+      "O"
+    ],
+    "token_bio_pairs": [
+      [
+        "What",
+        "O"
+      ],
+      [
+        "was",
+        "O"
+      ],
+      [
+        "Nyuserre",
+        "B-PHARAOH"
+      ],
+      [
+        "Ini",
+        "I-PHARAOH"
+      ],
+      [
+        "'s",
+        "O"
+      ],
+      [
+        "contribution",
+        "O"
+      ],
+      [
+        "to",
+        "O"
+      ],
+      [
+        "the",
+        "O"
+      ],
+      [
+        "Giza",
+        "B-ARCHITECTURAL_ACHIEVEMENTS"
+      ],
+      [
+        "necropolis",
+        "I-ARCHITECTURAL_ACHIEVEMENTS"
+      ],
+      [
+        "?",
+        "O"
+      ]
+    ],
+    "lemmas": [
+      "what",
+      "be",
+      "Nyuserre",
+      "Ini",
+      "'s",
+      "contribution",
+      "to",
+      "the",
+      "Giza",
+      "necropoli",
+      "?"
+    ],
+    "pos_tags": [
+      "PRON",
+      "AUX",
+      "PROPN",
+      "PROPN",
+      "PART",
+      "NOUN",
+      "ADP",
+      "DET",
+      "PROPN",
+      "NOUN",
+      "PUNCT"
+    ],
+    "entities": [
+      [
+        "Nyuserre Ini's",
+        "PERSON"
+      ],
+      [
+        "Giza",
+        "PERSON"
+      ]
+    ],
+    "noun_chunks": [
+      "What",
+      "Nyuserre Ini's contribution",
+      "the Giza necropolis"
+    ],
+    "non_stop_tokens": [
+      "Nyuserre",
+      "Ini",
+      "contribution",
+      "Giza",
+      "necropolis",
+      "?"
+    ],
+    "non_stop_lemmas": [
+      "Nyuserre",
+      "Ini",
+      "contribution",
+      "Giza",
+      "necropoli",
+      "?"
+    ],
+    "non_stop_bio_tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "B-ARCHITECTURAL_ACHIEVEMENTS",
+      "I-ARCHITECTURAL_ACHIEVEMENTS",
+      "O"
+    ],
+    "non_stop_token_bio_lemma": [
+      [
+        "Nyuserre",
+        "B-PHARAOH",
+        "Nyuserre"
+      ],
+      [
+        "Ini",
+        "I-PHARAOH",
+        "Ini"
+      ],
+      [
+        "contribution",
+        "O",
+        "contribution"
+      ],
+      [
+        "Giza",
+        "B-ARCHITECTURAL_ACHIEVEMENTS",
+        "Giza"
+      ],
+      [
+        "necropolis",
+        "I-ARCHITECTURAL_ACHIEVEMENTS",
+        "necropoli"
+      ],
+      [
+        "?",
+        "O",
+        "?"
+      ]
+    ],
+    "original_entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Nyuserre Ini",
+        "start": 10,
+        "end": 22
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "Giza necropolis",
+        "start": 36,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  }]

@@ -1,10 +1,11 @@
 import nltk
+nltk.download('punkt_tab')
 from nltk.stem import WordNetLemmatizer
 from nltk.corpus import stopwords
 from nltk import pos_tag, word_tokenize
 import spacy
 import json
-import pickle
+
 
 
 nlp = spacy.load("en_core_web_sm")

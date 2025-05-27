@@ -1,0 +1,5 @@
+pharaoh_t5_with_context/
+pharaoh_t5_without_context/
+fassttext_model_runOne.model
+fassttext_model_runOne.model.wv.vectors_ngrams.npy
+
