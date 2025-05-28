@@ -1,6 +1,6 @@
 {
   "amenemhet iii": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "amenemhet iii, also known as imn-m-ht (meaning 'amun is in front'), was a significant pharaoh of the 12th dynasty of ancient egypt, ruling from approximately 1860 bce to 1814 bce.",
         "tokens": [
@@ -113,7 +113,7 @@
         ],
         "metadata": {
           "pharaoh": "amenemhet iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -206,7 +206,7 @@
         ],
         "metadata": {
           "pharaoh": "amenemhet iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -284,7 +284,7 @@
         ],
         "metadata": {
           "pharaoh": "amenemhet iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -395,11 +395,9 @@
         ],
         "metadata": {
           "pharaoh": "amenemhet iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "birth name: amenemhet iii (imn-m-ht), meaning 'amun is in front.'",
         "tokens": [
@@ -3097,7 +3095,7 @@
     ]
   },
   "senusret iv": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "senusret iv seneferibre was an ancient egyptian king from thebes, ruling during the late second intermediate period.",
         "tokens": [
@@ -3162,7 +3160,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret iv",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -3210,7 +3208,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret iv",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -3272,7 +3270,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret iv",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -3352,7 +3350,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret iv",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -3427,11 +3425,9 @@
         ],
         "metadata": {
           "pharaoh": "senusret iv",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "birth name: senusret iv seneferibre.",
         "tokens": [
@@ -4597,7 +4593,7 @@
     ]
   },
   "sobekhotep v": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "sobekhotep v was a pharaoh of the 13th dynasty during the second intermediate period of ancient egypt.",
         "tokens": [
@@ -4660,7 +4656,7 @@
         ],
         "metadata": {
           "pharaoh": "sobekhotep v",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -4754,7 +4750,7 @@
         ],
         "metadata": {
           "pharaoh": "sobekhotep v",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -4842,7 +4838,7 @@
         ],
         "metadata": {
           "pharaoh": "sobekhotep v",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -4936,11 +4932,9 @@
         ],
         "metadata": {
           "pharaoh": "sobekhotep v",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 13th dynasty of the second intermediate period.",
         "tokens": [
@@ -6238,7 +6232,7 @@
     ]
   },
   "hor awibre": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "hor awibre, also known as hor i, was an ancient egyptian pharaoh of the 13th dynasty during the second intermediate period.",
         "tokens": [
@@ -6317,7 +6311,7 @@
         ],
         "metadata": {
           "pharaoh": "hor awibre",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -6392,7 +6386,7 @@
         ],
         "metadata": {
           "pharaoh": "hor awibre",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -6491,7 +6485,7 @@
         ],
         "metadata": {
           "pharaoh": "hor awibre",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -6569,11 +6563,9 @@
         ],
         "metadata": {
           "pharaoh": "hor awibre",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "name: known as hor i.",
         "tokens": [
@@ -8199,7 +8191,7 @@
     ]
   },
   "ahmose i": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "ahmose i was the king of ancient egypt, reigning from approximately 1539 to 1525 bce.",
         "tokens": [
@@ -8259,7 +8251,7 @@
         ],
         "metadata": {
           "pharaoh": "ahmose i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -8325,7 +8317,7 @@
         ],
         "metadata": {
           "pharaoh": "ahmose i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -8456,7 +8448,7 @@
         ],
         "metadata": {
           "pharaoh": "ahmose i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -8555,11 +8547,9 @@
         ],
         "metadata": {
           "pharaoh": "ahmose i",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of the new kingdom.",
         "tokens": [
@@ -10824,7 +10814,7 @@
     ]
   },
   "hatshepsut": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "hatshepsut's reign as pharaoh (c. 1479-1458 bce) is one of the most remarkable in ancient egyptian history.",
         "tokens": [
@@ -10891,7 +10881,7 @@
         ],
         "metadata": {
           "pharaoh": "hatshepsut",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -10977,7 +10967,7 @@
         ],
         "metadata": {
           "pharaoh": "hatshepsut",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -11053,7 +11043,7 @@
         ],
         "metadata": {
           "pharaoh": "hatshepsut",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -11115,11 +11105,9 @@
         ],
         "metadata": {
           "pharaoh": "hatshepsut",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of the new kingdom.",
         "tokens": [
@@ -13411,7 +13399,7 @@
     ]
   },
   "thutmose iii": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "thutmose iii (died c. 1425 bce) is often referred to as the 'napoleon of egypt' due to his extensive military campaigns and strategic prowess.",
         "tokens": [
@@ -13500,7 +13488,7 @@
         ],
         "metadata": {
           "pharaoh": "thutmose iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -13581,7 +13569,7 @@
         ],
         "metadata": {
           "pharaoh": "thutmose iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -13705,11 +13693,9 @@
         ],
         "metadata": {
           "pharaoh": "thutmose iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of the new kingdom.",
         "tokens": [
@@ -16387,7 +16373,7 @@
     ]
   },
   "amenhotep ii": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "amenhotep ii was the king of ancient egypt, reigning from around 1425 bce to 1400 bce.",
         "tokens": [
@@ -16450,7 +16436,7 @@
         ],
         "metadata": {
           "pharaoh": "amenhotep ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -16515,7 +16501,7 @@
         ],
         "metadata": {
           "pharaoh": "amenhotep ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -16603,7 +16589,7 @@
         ],
         "metadata": {
           "pharaoh": "amenhotep ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -16698,11 +16684,9 @@
         ],
         "metadata": {
           "pharaoh": "amenhotep ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of the new kingdom.",
         "tokens": [
@@ -19210,7 +19194,7 @@
     ]
   },
   "amenhotep iii": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "amenhotep iii, one of ancient egypt's most illustrious pharaohs, reigned from approximately 1390 to 1353 bce.",
         "tokens": [
@@ -19276,7 +19260,7 @@
         ],
         "metadata": {
           "pharaoh": "amenhotep iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -19360,7 +19344,7 @@
         ],
         "metadata": {
           "pharaoh": "amenhotep iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -19461,7 +19445,7 @@
         ],
         "metadata": {
           "pharaoh": "amenhotep iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -19522,11 +19506,9 @@
         ],
         "metadata": {
           "pharaoh": "amenhotep iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of the new kingdom.",
         "tokens": [
@@ -22095,7 +22077,7 @@
     ]
   },
   "seti i": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "seti i (flourished 13th century bce) was an ancient egyptian king of the 19th dynasty, reigning from approximately 1290 to 1279 bce.",
         "tokens": [
@@ -22180,7 +22162,7 @@
         ],
         "metadata": {
           "pharaoh": "seti i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -22302,7 +22284,7 @@
         ],
         "metadata": {
           "pharaoh": "seti i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -22392,7 +22374,7 @@
         ],
         "metadata": {
           "pharaoh": "seti i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -22467,11 +22449,9 @@
         ],
         "metadata": {
           "pharaoh": "seti i",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 19th dynasty of the new kingdom (c. 1292-c. 1191 bce).",
         "tokens": [
@@ -25702,7 +25682,7 @@
     ]
   },
   "akhenaten (amenhotep iv)": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "akhenaten, originally named amenhotep iv, was an egyptian pharaoh of the 18th dynasty who ruled from approximately 1353-1336 bc or 1351-1334 bc.",
         "tokens": [
@@ -25783,7 +25763,7 @@
         ],
         "metadata": {
           "pharaoh": "akhenaten (amenhotep iv)",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -25899,7 +25879,7 @@
         ],
         "metadata": {
           "pharaoh": "akhenaten (amenhotep iv)",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -25982,11 +25962,9 @@
         ],
         "metadata": {
           "pharaoh": "akhenaten (amenhotep iv)",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of egypt.",
         "tokens": [
@@ -28854,7 +28832,7 @@
     ]
   },
   "tutankhamun": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "tutankhamun, also known as king tut, was an egyptian pharaoh of the 18th dynasty who reigned from approximately 1332-1323 bc.",
         "tokens": [
@@ -28930,7 +28908,7 @@
         ],
         "metadata": {
           "pharaoh": "tutankhamun",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -29003,7 +28981,7 @@
         ],
         "metadata": {
           "pharaoh": "tutankhamun",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -29125,7 +29103,7 @@
         ],
         "metadata": {
           "pharaoh": "tutankhamun",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -29177,7 +29155,7 @@
         ],
         "metadata": {
           "pharaoh": "tutankhamun",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -29296,11 +29274,9 @@
         ],
         "metadata": {
           "pharaoh": "tutankhamun",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of egypt.",
         "tokens": [
@@ -32749,7 +32725,7 @@
     ]
   },
   "horemheb": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "horemheb, also spelled horemhab or haremhab (ancient egyptian: hr-m-hb, meaning 'horus is in jubilation'), was the last pharaoh of the 18th dynasty of egypt, ruling from approximately 1319 bc to 1292 bc.",
         "tokens": [
@@ -32872,7 +32848,7 @@
         ],
         "metadata": {
           "pharaoh": "horemheb",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -32954,7 +32930,7 @@
         ],
         "metadata": {
           "pharaoh": "horemheb",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -33068,7 +33044,7 @@
         ],
         "metadata": {
           "pharaoh": "horemheb",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -33129,7 +33105,7 @@
         ],
         "metadata": {
           "pharaoh": "horemheb",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -33215,7 +33191,7 @@
         ],
         "metadata": {
           "pharaoh": "horemheb",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -33306,11 +33282,9 @@
         ],
         "metadata": {
           "pharaoh": "horemheb",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of egypt.",
         "tokens": [
@@ -36215,7 +36189,7 @@
     ]
   },
   "nefertiti": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "nefertiti (c. 1370-c. 1330 bc) was a queen of the 18th dynasty of ancient egypt and the great royal wife of pharaoh akhenaten.",
         "tokens": [
@@ -36299,7 +36273,7 @@
         ],
         "metadata": {
           "pharaoh": "nefertiti",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -36413,7 +36387,7 @@
         ],
         "metadata": {
           "pharaoh": "nefertiti",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -36469,7 +36443,7 @@
         ],
         "metadata": {
           "pharaoh": "nefertiti",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -36559,7 +36533,7 @@
         ],
         "metadata": {
           "pharaoh": "nefertiti",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -36642,11 +36616,9 @@
         ],
         "metadata": {
           "pharaoh": "nefertiti",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of egypt.",
         "tokens": [
@@ -39794,7 +39766,7 @@
     ]
   },
   "mutnofret": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "mutnofret, also spelled mutneferet or mutnefert (meaning 'mut is beautiful'), was a queen during the 18th dynasty of egypt.",
         "tokens": [
@@ -39873,7 +39845,7 @@
         ],
         "metadata": {
           "pharaoh": "mutnofret",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -39941,7 +39913,7 @@
         ],
         "metadata": {
           "pharaoh": "mutnofret",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -40075,7 +40047,7 @@
         ],
         "metadata": {
           "pharaoh": "mutnofret",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -40167,11 +40139,9 @@
         ],
         "metadata": {
           "pharaoh": "mutnofret",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 18th dynasty of egypt.",
         "tokens": [
@@ -41980,7 +41950,7 @@
     ]
   },
   "sekhmet": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "sekhmet is one of the most important goddesses in the egyptian pantheon, known as the daughter of the sun god ra and the vengeful manifestation of his power, often referred to as the eye of ra.",
         "tokens": [
@@ -42104,7 +42074,7 @@
         ],
         "metadata": {
           "pharaoh": "sekhmet",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -42155,7 +42125,7 @@
         ],
         "metadata": {
           "pharaoh": "sekhmet",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -42217,7 +42187,7 @@
         ],
         "metadata": {
           "pharaoh": "sekhmet",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -42291,7 +42261,7 @@
         ],
         "metadata": {
           "pharaoh": "sekhmet",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -42363,11 +42333,9 @@
         ],
         "metadata": {
           "pharaoh": "sekhmet",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "role: goddess of war, destruction, plagues, and healing.",
         "tokens": [
@@ -44328,7 +44296,7 @@
     ]
   },
   "ramesses ii": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "ramesses ii (c. 1303-1213 bc), commonly known as ramesses the great, was the third pharaoh of the 19th dynasty of egypt.",
         "tokens": [
@@ -44409,7 +44377,7 @@
         ],
         "metadata": {
           "pharaoh": "ramesses ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -44490,7 +44458,7 @@
         ],
         "metadata": {
           "pharaoh": "ramesses ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -44601,7 +44569,7 @@
         ],
         "metadata": {
           "pharaoh": "ramesses ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -44688,7 +44656,7 @@
         ],
         "metadata": {
           "pharaoh": "ramesses ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -44758,11 +44726,9 @@
         ],
         "metadata": {
           "pharaoh": "ramesses ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 19th dynasty of egypt.",
         "tokens": [
@@ -47873,7 +47839,7 @@
     ]
   },
   "merneptah": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "merneptah (reigned july/august 1213-2 may 1203 bce) was the fourth pharaoh of the 19th dynasty of ancient egypt.",
         "tokens": [
@@ -47942,7 +47908,7 @@
         ],
         "metadata": {
           "pharaoh": "merneptah",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -48032,7 +47998,7 @@
         ],
         "metadata": {
           "pharaoh": "merneptah",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -48103,7 +48069,7 @@
         ],
         "metadata": {
           "pharaoh": "merneptah",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -48206,11 +48172,9 @@
         ],
         "metadata": {
           "pharaoh": "merneptah",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 19th dynasty of egypt.",
         "tokens": [
@@ -50794,7 +50758,7 @@
     ]
   },
   "seti ii": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "seti ii (or sethos ii) was the fifth pharaoh of the 19th dynasty of egypt, reigning from c. 1203 bc to 1197 bc.",
         "tokens": [
@@ -50881,7 +50845,7 @@
         ],
         "metadata": {
           "pharaoh": "seti ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -50953,7 +50917,7 @@
         ],
         "metadata": {
           "pharaoh": "seti ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -51046,7 +51010,7 @@
         ],
         "metadata": {
           "pharaoh": "seti ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -51102,7 +51066,7 @@
         ],
         "metadata": {
           "pharaoh": "seti ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -51213,11 +51177,9 @@
         ],
         "metadata": {
           "pharaoh": "seti ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 19th dynasty of egypt.",
         "tokens": [
@@ -54085,7 +54047,7 @@
     ]
   },
   "narmer": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "king narmer, also known as menes, is regarded as the first pharaoh of a unified egypt.",
         "tokens": [
@@ -54149,7 +54111,7 @@
         ],
         "metadata": {
           "pharaoh": "narmer",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -54236,7 +54198,7 @@
         ],
         "metadata": {
           "pharaoh": "narmer",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -54304,7 +54266,7 @@
         ],
         "metadata": {
           "pharaoh": "narmer",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -54351,7 +54313,7 @@
         ],
         "metadata": {
           "pharaoh": "narmer",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -54399,7 +54361,7 @@
         ],
         "metadata": {
           "pharaoh": "narmer",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -54469,11 +54431,9 @@
         ],
         "metadata": {
           "pharaoh": "narmer",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "name: also referred to as menes or meni.",
         "tokens": [
@@ -56505,7 +56465,7 @@
     ]
   },
   "djoser": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "djoser, also known as netjerikhet, was an ancient egyptian pharaoh of the 3rd dynasty during the old kingdom.",
         "tokens": [
@@ -56576,7 +56536,7 @@
         ],
         "metadata": {
           "pharaoh": "djoser",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -56680,11 +56640,9 @@
         ],
         "metadata": {
           "pharaoh": "djoser",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "other names: netjerikhet (horus name, meaning \"divine of body\").",
         "tokens": [
@@ -59373,7 +59331,7 @@
     ]
   },
   "snefru": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "snefru (flourished 26th century bce) was the first king of ancient egypt's 4th dynasty (c. 2543-c. 2436 bce).",
         "tokens": [
@@ -59447,7 +59405,7 @@
         ],
         "metadata": {
           "pharaoh": "snefru",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -59538,7 +59496,7 @@
         ],
         "metadata": {
           "pharaoh": "snefru",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -59592,7 +59550,7 @@
         ],
         "metadata": {
           "pharaoh": "snefru",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -59695,11 +59653,9 @@
         ],
         "metadata": {
           "pharaoh": "snefru",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "dynasty: 4th dynasty of egypt",
         "tokens": [
@@ -62982,7 +62938,7 @@
     ]
   },
   "khufu": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "khufu, also known by his greek name cheops, was the second pharaoh of the fourth dynasty of egypt, reigning during the 25th century bce.",
         "tokens": [
@@ -63072,7 +63028,7 @@
         ],
         "metadata": {
           "pharaoh": "khufu",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -63138,7 +63094,7 @@
         ],
         "metadata": {
           "pharaoh": "khufu",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -63241,11 +63197,9 @@
         ],
         "metadata": {
           "pharaoh": "khufu",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "full name: khnum-khufu (meaning \"protected by khnum\").",
         "tokens": [
@@ -65591,7 +65545,7 @@
     ]
   },
   "khafre": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "khafre, also known as chephren in greek sources, was an ancient pharaoh who reigned during the fourth dynasty of the old kingdom, around 2532 bce.",
         "tokens": [
@@ -65685,7 +65639,7 @@
         ],
         "metadata": {
           "pharaoh": "khafre",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -65751,7 +65705,7 @@
         ],
         "metadata": {
           "pharaoh": "khafre",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -65884,11 +65838,9 @@
         ],
         "metadata": {
           "pharaoh": "khafre",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "other names: chephren",
         "tokens": [
@@ -68744,7 +68696,7 @@
     ]
   },
   "menkaure": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "pharaoh menkaure, also known as menkaura, was one of the most notable rulers of ancient egypt's fourth dynasty during the old kingdom.",
         "tokens": [
@@ -68828,7 +68780,7 @@
         ],
         "metadata": {
           "pharaoh": "menkaure",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -68907,7 +68859,7 @@
         ],
         "metadata": {
           "pharaoh": "menkaure",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -68980,11 +68932,9 @@
         ],
         "metadata": {
           "pharaoh": "menkaure",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "other names: mykerinos, menkheres",
         "tokens": [
@@ -71664,7 +71614,7 @@
     ]
   },
   "userkaf": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "userkaf, the founder of egypt's fifth dynasty, reigned for approximately seven years around 2498-2491 bc.",
         "tokens": [
@@ -71727,7 +71677,7 @@
         ],
         "metadata": {
           "pharaoh": "userkaf",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -71807,7 +71757,7 @@
         ],
         "metadata": {
           "pharaoh": "userkaf",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -71879,11 +71829,9 @@
         ],
         "metadata": {
           "pharaoh": "userkaf",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "other names: ouserkaf, weserkaf, woserkaf",
         "tokens": [
@@ -74892,7 +74840,7 @@
     ]
   },
   "neferefre": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "pharaoh neferefre, though not widely known outside egyptology, is considered one of the most documented rulers of the fifth dynasty due to the wealth of artifacts and texts discovered in his mortuary temple.",
         "tokens": [
@@ -75007,7 +74955,7 @@
         ],
         "metadata": {
           "pharaoh": "neferefre",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -75082,7 +75030,7 @@
         ],
         "metadata": {
           "pharaoh": "neferefre",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -75165,11 +75113,9 @@
         ],
         "metadata": {
           "pharaoh": "neferefre",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "other names: raneferef, ranefer, neferre",
         "tokens": [
@@ -78477,7 +78423,7 @@
     ]
   },
   "nyuserre ini": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "nyuserre ini, also known as niuserre ini or neuserre ini, was a prominent pharaoh of ancient egypt's fifth dynasty during the old kingdom period.",
         "tokens": [
@@ -78568,7 +78514,7 @@
         ],
         "metadata": {
           "pharaoh": "nyuserre ini",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -78655,7 +78601,7 @@
         ],
         "metadata": {
           "pharaoh": "nyuserre ini",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -78749,7 +78695,7 @@
         ],
         "metadata": {
           "pharaoh": "nyuserre ini",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -78813,11 +78759,9 @@
         ],
         "metadata": {
           "pharaoh": "nyuserre ini",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "other names: niuserre ini, neuserre ini, nyuserra, newoserre any, rathoris",
         "tokens": [
@@ -81446,7 +81390,7 @@
     ]
   },
   "menkauhor kaiu": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "menkauhor kaiu, also known as mencheres in greek, was a pharaoh of egypt's fifth dynasty, ruling around 2422-2414 bc.",
         "tokens": [
@@ -81523,7 +81467,7 @@
         ],
         "metadata": {
           "pharaoh": "menkauhor kaiu",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -81607,7 +81551,7 @@
         ],
         "metadata": {
           "pharaoh": "menkauhor kaiu",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -81697,7 +81641,7 @@
         ],
         "metadata": {
           "pharaoh": "menkauhor kaiu",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -81774,11 +81718,9 @@
         ],
         "metadata": {
           "pharaoh": "menkauhor kaiu",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "other names: menkheres",
         "tokens": [
@@ -84695,7 +84637,7 @@
     ]
   },
   "teti": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "teti, also known as othoes or thoes, was the first pharaoh of the 6th dynasty of the old kingdom of egypt, reigning around 2345-2333 bce (or 2323-2291 bce, depending on sources).",
         "tokens": [
@@ -84810,7 +84752,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -84913,7 +84855,7 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -85020,11 +84962,9 @@
         ],
         "metadata": {
           "pharaoh": "teti",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "birth name: teti (ancient egyptian: ttj).",
         "tokens": [
@@ -88387,7 +88327,7 @@
     ]
   },
   "pepi ii": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "pepi ii, also known as neferkare, was a pharaoh of the 6th dynasty of the old kingdom of egypt, reigning from c. 2278-2184 bce (or c. 2284-2214 bce, depending on sources).",
         "tokens": [
@@ -88501,7 +88441,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -88591,7 +88531,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -88666,7 +88606,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -88798,11 +88738,9 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "birth name: pepi ii (ancient egyptian: ppj).",
         "tokens": [
@@ -89020,9 +88958,7 @@
           "pharaoh": "pepi ii",
           "section": "personal_details"
         }
-      }
-    ],
-    "family": [
+      },
       {
         "original_text": "father: traditionally thought to be pepi i, but recent evidence suggests merenre i as his father.",
         "tokens": [
@@ -89087,7 +89023,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89139,7 +89075,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89157,7 +89093,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89203,7 +89139,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89231,7 +89167,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89266,7 +89202,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89315,7 +89251,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89350,7 +89286,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89422,7 +89358,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89440,7 +89376,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89469,7 +89405,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89510,7 +89446,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       },
       {
@@ -89541,7 +89477,7 @@
         ],
         "metadata": {
           "pharaoh": "pepi ii",
-          "section": "family"
+          "section": "personal_details"
         }
       }
     ],
@@ -92609,8 +92545,8 @@
       }
     ]
   },
-  "mentuhotep ii (nebhepetre)": {
-    "introduction": [
+  "mentuhotep ii": {
+    "personal_details": [
       {
         "original_text": "mentuhotep ii, also known as nebhepetre, was a pharaoh of the 11th dynasty during the middle kingdom of egypt, reigning from c. 2061-2010 bce (or c. 2055-2004 bce, depending on sources).",
         "tokens": [
@@ -92723,8 +92659,8 @@
           "source"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
-          "section": "introduction"
+          "pharaoh": "mentuhotep ii",
+          "section": "personal_details"
         }
       },
       {
@@ -92793,8 +92729,8 @@
           "kingdom"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
-          "section": "introduction"
+          "pharaoh": "mentuhotep ii",
+          "section": "personal_details"
         }
       },
       {
@@ -92878,8 +92814,8 @@
           "construction"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
-          "section": "introduction"
+          "pharaoh": "mentuhotep ii",
+          "section": "personal_details"
         }
       },
       {
@@ -92981,12 +92917,10 @@
           "history"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
-          "section": "introduction"
+          "pharaoh": "mentuhotep ii",
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "birth name: mentuhotep ii (ancient egyptian: mn-tw-htp), meaning \"mentu is satisfied.\"",
         "tokens": [
@@ -93044,7 +92978,7 @@
           "satisfied"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93114,7 +93048,7 @@
           "ra"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93201,7 +93135,7 @@
           "egypt"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93256,7 +93190,7 @@
           "bce"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93308,7 +93242,7 @@
           "source"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93357,7 +93291,7 @@
           "dynasty"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93409,7 +93343,7 @@
           "mother"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93427,7 +93361,7 @@
           "wife"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93482,7 +93416,7 @@
           "iii"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93543,7 +93477,7 @@
           "daughter"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93612,7 +93546,7 @@
           "temple"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93630,7 +93564,7 @@
           "child"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93659,7 +93593,7 @@
           "successor"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93714,7 +93648,7 @@
           "wife"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93785,7 +93719,7 @@
           "abydos"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93853,7 +93787,7 @@
           "south"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       },
@@ -93956,7 +93890,7 @@
           "year"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "personal_details"
         }
       }
@@ -94031,7 +93965,7 @@
           "kingdom"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94055,7 +93989,7 @@
           "herakleopolis"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94135,7 +94069,7 @@
           "campaign"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94197,7 +94131,7 @@
           "delta"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94276,7 +94210,7 @@
           "conflict"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94300,7 +94234,7 @@
           "egypt"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94369,7 +94303,7 @@
           "egypt"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94433,7 +94367,7 @@
           "achievement"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94498,7 +94432,7 @@
           "kingdom"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94525,7 +94459,7 @@
           "egypt"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94613,7 +94547,7 @@
           "mine"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       },
@@ -94686,7 +94620,7 @@
           "uweinat"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "military_campaigns"
         }
       }
@@ -94768,7 +94702,7 @@
           "resource"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "economic_policies"
         }
       },
@@ -94824,7 +94758,7 @@
           "stone"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "economic_policies"
         }
       }
@@ -94885,7 +94819,7 @@
           "reign"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "social_reforms"
         }
       }
@@ -94943,7 +94877,7 @@
           "architecture"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "architectural_achievements"
         }
       },
@@ -94972,7 +94906,7 @@
           "deir"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "architectural_achievements"
         }
       },
@@ -95054,7 +94988,7 @@
           "time"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "architectural_achievements"
         }
       },
@@ -95129,7 +95063,7 @@
           "tradition"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "architectural_achievements"
         }
       },
@@ -95193,7 +95127,7 @@
           "osiris"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "architectural_achievements"
         }
       },
@@ -95238,7 +95172,7 @@
           "deir"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "architectural_achievements"
         }
       },
@@ -95259,7 +95193,7 @@
           "temple"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "architectural_achievements"
         }
       },
@@ -95316,7 +95250,7 @@
           "deir"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "architectural_achievements"
         }
       },
@@ -95364,7 +95298,7 @@
           "design"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "architectural_achievements"
         }
       }
@@ -95411,7 +95345,7 @@
           "status"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "religious_practices"
         }
       },
@@ -95489,7 +95423,7 @@
           "underworld"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "religious_practices"
         }
       },
@@ -95568,7 +95502,7 @@
           "mortal"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "religious_practices"
         }
       }
@@ -95624,7 +95558,7 @@
           "reunification"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "administration_and_governance"
         }
       },
@@ -95648,7 +95582,7 @@
           "power"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "administration_and_governance"
         }
       },
@@ -95732,7 +95666,7 @@
           "egypt"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "administration_and_governance"
         }
       },
@@ -95788,7 +95722,7 @@
           "province"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "administration_and_governance"
         }
       },
@@ -95804,7 +95738,7 @@
         ],
         "non_stop_lemmas": [],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "administration_and_governance"
         }
       },
@@ -95857,7 +95791,7 @@
           "osiris"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "administration_and_governance"
         }
       },
@@ -95931,7 +95865,7 @@
           "ruler"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "administration_and_governance"
         }
       }
@@ -95957,7 +95891,7 @@
           "civilization"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "legacy"
         }
       },
@@ -96027,7 +95961,7 @@
           "kingdom"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "legacy"
         }
       },
@@ -96093,7 +96027,7 @@
           "design"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "legacy"
         }
       },
@@ -96114,7 +96048,7 @@
           "recognition"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "legacy"
         }
       },
@@ -96200,7 +96134,7 @@
           "egypt"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "legacy"
         }
       },
@@ -96221,7 +96155,7 @@
           "event"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "legacy"
         }
       },
@@ -96287,7 +96221,7 @@
           "history"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "legacy"
         }
       }
@@ -96346,7 +96280,7 @@
           "iii"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "death"
         }
       },
@@ -96400,7 +96334,7 @@
           "kingdom"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "death"
         }
       }
@@ -96423,7 +96357,7 @@
           "length"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "contradictions and clarifications"
         }
       },
@@ -96520,7 +96454,7 @@
           "shorter"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "contradictions and clarifications"
         }
       },
@@ -96541,7 +96475,7 @@
           "ancestry"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "contradictions and clarifications"
         }
       },
@@ -96637,7 +96571,7 @@
           "debate"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "contradictions and clarifications"
         }
       },
@@ -96655,7 +96589,7 @@
           "coregency"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "contradictions and clarifications"
         }
       },
@@ -96739,14 +96673,14 @@
           "month"
         ],
         "metadata": {
-          "pharaoh": "mentuhotep ii (nebhepetre)",
+          "pharaoh": "mentuhotep ii",
           "section": "contradictions and clarifications"
         }
       }
     ]
   },
   "amenemhat i": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "amenemhat i, also known as ammenemes i, was the founder of the 12th dynasty of the middle kingdom of egypt, reigning from c. 1991-1962 bce.",
         "tokens": [
@@ -96838,7 +96772,7 @@
         ],
         "metadata": {
           "pharaoh": "amenemhat i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -96921,7 +96855,7 @@
         ],
         "metadata": {
           "pharaoh": "amenemhat i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -96985,7 +96919,7 @@
         ],
         "metadata": {
           "pharaoh": "amenemhat i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -97055,7 +96989,7 @@
         ],
         "metadata": {
           "pharaoh": "amenemhat i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -97122,11 +97056,9 @@
         ],
         "metadata": {
           "pharaoh": "amenemhat i",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "birth name: amenemhat i, also spelled ammenemes i.",
         "tokens": [
@@ -101130,7 +101062,7 @@
     ]
   },
   "senusret i": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "senusret i, also known as sesostris i or senwosret i, was a pharaoh of the 12th dynasty during the middle kingdom of egypt, reigning from c. 1971-1926 bce (or 1972-1928 bce, depending on sources).",
         "tokens": [
@@ -101254,7 +101186,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -101343,7 +101275,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -101425,7 +101357,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret i",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -101498,11 +101430,9 @@
         ],
         "metadata": {
           "pharaoh": "senusret i",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "birth name: senusret i, also anglicized as sesostris i or senwosret i.",
         "tokens": [
@@ -105062,7 +104992,7 @@
     ]
   },
   "senusret ii": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "senusret ii, also known as sesostris ii, was a pharaoh of the 12th dynasty during the middle kingdom of egypt, reigning from c. 1897-1878 bce (or c. 1845-1837 bce, depending on sources).",
         "tokens": [
@@ -105179,7 +105109,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -105260,7 +105190,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -105332,7 +105262,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -105399,11 +105329,9 @@
         ],
         "metadata": {
           "pharaoh": "senusret ii",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "birth name: senusret ii, meaning \"man of usret.\"",
         "tokens": [
@@ -108625,7 +108553,7 @@
     ]
   },
   "senusret iii": {
-    "introduction": [
+    "personal_details": [
       {
         "original_text": "senusret iii, also known as senwosret iii or sesostris iii, was the 5th king of the 12th dynasty of the middle kingdom of egypt, reigning from c. 1878-1860 bce.",
         "tokens": [
@@ -108729,7 +108657,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -108830,7 +108758,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -108888,7 +108816,7 @@
         ],
         "metadata": {
           "pharaoh": "senusret iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
       },
       {
@@ -108966,11 +108894,9 @@
         ],
         "metadata": {
           "pharaoh": "senusret iii",
-          "section": "introduction"
+          "section": "personal_details"
         }
-      }
-    ],
-    "personal_details": [
+      },
       {
         "original_text": "birth name: senusret iii (middle egyptian: zn-wsr.t), meaning \"man of the goddess wosret.\"",
         "tokens": [

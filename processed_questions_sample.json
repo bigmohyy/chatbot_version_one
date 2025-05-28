@@ -1,26 +1,24 @@
-[{
-    "original": "What was Nyuserre Ini's contribution to the Giza necropolis?",
+ [ {
+    "original": "describe the step pyramid's height and base dimensions.",
     "tokens": [
-      "What",
-      "was",
-      "Nyuserre",
-      "Ini",
-      "'s",
-      "contribution",
-      "to",
+      "describe",
       "the",
-      "Giza",
-      "necropolis",
-      "?"
+      "step",
+      "pyramid",
+      "'s",
+      "height",
+      "and",
+      "base",
+      "dimensions",
+      "."
     ],
     "bio_tags": [
       "O",
       "O",
-      "B-PHARAOH",
-      "I-PHARAOH",
+      "B-ARCHITECTURAL_ACHIEVEMENTS",
+      "I-ARCHITECTURAL_ACHIEVEMENTS",
       "O",
-      "O",
-      "O",
+      "B-ARCHITECTURAL_ACHIEVEMENTS",
       "O",
       "B-ARCHITECTURAL_ACHIEVEMENTS",
       "I-ARCHITECTURAL_ACHIEVEMENTS",
@@ -28,31 +26,7 @@
     ],
     "token_bio_pairs": [
       [
-        "What",
-        "O"
-      ],
-      [
-        "was",
-        "O"
-      ],
-      [
-        "Nyuserre",
-        "B-PHARAOH"
-      ],
-      [
-        "Ini",
-        "I-PHARAOH"
-      ],
-      [
-        "'s",
-        "O"
-      ],
-      [
-        "contribution",
-        "O"
-      ],
-      [
-        "to",
+        "describe",
         "O"
       ],
       [
@@ -60,127 +34,156 @@
         "O"
       ],
       [
-        "Giza",
+        "step",
         "B-ARCHITECTURAL_ACHIEVEMENTS"
       ],
       [
-        "necropolis",
+        "pyramid",
         "I-ARCHITECTURAL_ACHIEVEMENTS"
       ],
       [
-        "?",
+        "'s",
+        "O"
+      ],
+      [
+        "height",
+        "B-ARCHITECTURAL_ACHIEVEMENTS"
+      ],
+      [
+        "and",
+        "O"
+      ],
+      [
+        "base",
+        "B-ARCHITECTURAL_ACHIEVEMENTS"
+      ],
+      [
+        "dimensions",
+        "I-ARCHITECTURAL_ACHIEVEMENTS"
+      ],
+      [
+        ".",
         "O"
       ]
     ],
     "lemmas": [
-      "what",
-      "be",
-      "Nyuserre",
-      "Ini",
-      "'s",
-      "contribution",
-      "to",
+      "describe",
       "the",
-      "Giza",
-      "necropoli",
-      "?"
+      "step",
+      "pyramid",
+      "'s",
+      "height",
+      "and",
+      "base",
+      "dimension",
+      "."
     ],
     "pos_tags": [
-      "PRON",
-      "AUX",
-      "PROPN",
-      "PROPN",
+      "VERB",
+      "DET",
+      "NOUN",
+      "NOUN",
       "PART",
       "NOUN",
-      "ADP",
-      "DET",
-      "PROPN",
+      "CCONJ",
+      "NOUN",
       "NOUN",
       "PUNCT"
     ],
-    "entities": [
-      [
-        "Nyuserre Ini's",
-        "PERSON"
-      ],
-      [
-        "Giza",
-        "PERSON"
-      ]
-    ],
+    "entities": [],
     "noun_chunks": [
-      "What",
-      "Nyuserre Ini's contribution",
-      "the Giza necropolis"
+      "the step pyramid's height and base dimensions"
     ],
     "non_stop_tokens": [
-      "Nyuserre",
-      "Ini",
-      "contribution",
-      "Giza",
-      "necropolis",
-      "?"
+      "describe",
+      "step",
+      "pyramid",
+      "height",
+      "base",
+      "dimensions",
+      "."
     ],
     "non_stop_lemmas": [
-      "Nyuserre",
-      "Ini",
-      "contribution",
-      "Giza",
-      "necropoli",
-      "?"
+      "describe",
+      "step",
+      "pyramid",
+      "height",
+      "base",
+      "dimension",
+      "."
     ],
     "non_stop_bio_tags": [
-      "B-PHARAOH",
-      "I-PHARAOH",
       "O",
+      "B-ARCHITECTURAL_ACHIEVEMENTS",
+      "I-ARCHITECTURAL_ACHIEVEMENTS",
+      "B-ARCHITECTURAL_ACHIEVEMENTS",
       "B-ARCHITECTURAL_ACHIEVEMENTS",
       "I-ARCHITECTURAL_ACHIEVEMENTS",
       "O"
     ],
     "non_stop_token_bio_lemma": [
       [
-        "Nyuserre",
-        "B-PHARAOH",
-        "Nyuserre"
-      ],
-      [
-        "Ini",
-        "I-PHARAOH",
-        "Ini"
-      ],
-      [
-        "contribution",
+        "describe",
         "O",
-        "contribution"
+        "describe"
       ],
       [
-        "Giza",
+        "step",
         "B-ARCHITECTURAL_ACHIEVEMENTS",
-        "Giza"
+        "step"
       ],
       [
-        "necropolis",
+        "pyramid",
         "I-ARCHITECTURAL_ACHIEVEMENTS",
-        "necropoli"
+        "pyramid"
       ],
       [
-        "?",
+        "height",
+        "B-ARCHITECTURAL_ACHIEVEMENTS",
+        "height"
+      ],
+      [
+        "base",
+        "B-ARCHITECTURAL_ACHIEVEMENTS",
+        "base"
+      ],
+      [
+        "dimensions",
+        "I-ARCHITECTURAL_ACHIEVEMENTS",
+        "dimension"
+      ],
+      [
+        ".",
         "O",
-        "?"
+        "."
       ]
     ],
     "original_entities": [
       {
         "entity": "PHARAOH",
-        "value": "Nyuserre Ini",
-        "start": 10,
-        "end": 22
+        "value": "Djoser",
+        "start": 0,
+        "end": 0
       },
       {
         "entity": "ARCHITECTURAL_ACHIEVEMENTS",
-        "value": "Giza necropolis",
-        "start": 36,
-        "end": 51,
+        "value": "Step Pyramid",
+        "start": 12,
+        "end": 24,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "height",
+        "start": 27,
+        "end": 33,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "base dimensions",
+        "start": 38,
+        "end": 53,
         "parent": "PHARAOH"
       }
     ]

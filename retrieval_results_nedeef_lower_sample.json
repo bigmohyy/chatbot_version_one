@@ -1,0 +1,267 @@
+{
+  "summary": {
+    "total_questions": 4,
+    "successful": 4,
+    "failed": 0,
+    "success_rate": 100.0,
+    "error_types": {},
+    "processing_timestamp": "2025-05-28 12:48:00"
+  },
+  "results": [
+    {
+      "question_id": 1,
+      "question": "who was seti i?",
+      "tokens": [
+        "seti"
+      ],
+      "ner_output": [
+        [
+          "seti",
+          "B-PHARAOH"
+        ]
+      ],
+      "labeled_query": [
+        [
+          "seti",
+          "PHARAOH"
+        ]
+      ],
+      "retrieval_results": [
+        {
+          "combined_score": 0.8751020484842496,
+          "bm25_score": 1.0669003586046946,
+          "faiss_distance": 0.7132866382598877,
+          "pharaoh": "seti i",
+          "section": "architectural_achievements",
+          "text": "seti i was a prolific builder, responsible for several monumental construction projects:"
+        },
+        {
+          "combined_score": 0.832347896555224,
+          "bm25_score": 1.0019334896774805,
+          "faiss_distance": 0.7145496010780334,
+          "pharaoh": "seti i",
+          "section": "personal_details",
+          "text": "seti i ascended to the throne after the death of his father, ramses i."
+        },
+        {
+          "combined_score": 0.7152202843584167,
+          "bm25_score": 0.8056897158559937,
+          "faiss_distance": 0.6076979041099548,
+          "pharaoh": "seti i",
+          "section": "personal_details",
+          "text": "seti i (flourished 13th century bce) was an ancient egyptian king of the 19th dynasty, reigning from approximately 1290 to 1279 bce."
+        }
+      ],
+      "status": "success",
+      "error_message": null,
+      "processing_time": 0.1662
+    },
+    {
+      "question_id": 2,
+      "question": "why is seti i considered the real founder of ramesside greatness?",
+      "tokens": [
+        "seti",
+        "consider",
+        "real",
+        "founder",
+        "ramesside",
+        "greatness"
+      ],
+      "ner_output": [
+        [
+          "seti",
+          "B-PHARAOH"
+        ],
+        [
+          "consider",
+          "O"
+        ],
+        [
+          "real",
+          "O"
+        ],
+        [
+          "founder",
+          "B-LEGACY"
+        ],
+        [
+          "ramesside",
+          "I-LEGACY"
+        ],
+        [
+          "greatness",
+          "O"
+        ]
+      ],
+      "labeled_query": [
+        [
+          "seti",
+          "PHARAOH"
+        ],
+        [
+          "founder ramesside",
+          "LEGACY"
+        ]
+      ],
+      "retrieval_results": [
+        {
+          "combined_score": 0.8330782516803057,
+          "bm25_score": 0.168309126589125,
+          "faiss_distance": 1.2543127536773682,
+          "pharaoh": "seti i",
+          "section": "legacy",
+          "text": "military achievements: seti i's campaigns restored egyptian dominance in the levant, libya, and nubia, securing valuable resources and trade routes."
+        },
+        {
+          "combined_score": 0.8172550243853237,
+          "bm25_score": 0.1614665195228252,
+          "faiss_distance": 1.0588343143463135,
+          "pharaoh": "seti i",
+          "section": "legacy",
+          "text": "cultural revival: seti i's reign marked a revival of ancient traditions and religious practices, contributing to the prosperity of the new kingdom."
+        },
+        {
+          "combined_score": 0.7809866476636608,
+          "bm25_score": 0.14932491178847176,
+          "faiss_distance": 0.8756768703460693,
+          "pharaoh": "seti i",
+          "section": "legacy",
+          "text": "modern recognition: seti i is regarded as one of the greatest kings of the 19th dynasty, with his tomb (kv 17) and mummy being significant archaeological discoveries."
+        }
+      ],
+      "status": "success",
+      "error_message": null,
+      "processing_time": 0.0703
+    },
+    {
+      "question_id": 3,
+      "question": "what was the primary focus of seti i's reign?",
+      "tokens": [
+        "primary",
+        "focus",
+        "seti",
+        "reign"
+      ],
+      "ner_output": [
+        [
+          "primary",
+          "O"
+        ],
+        [
+          "focus",
+          "O"
+        ],
+        [
+          "seti",
+          "B-PHARAOH"
+        ],
+        [
+          "reign",
+          "O"
+        ]
+      ],
+      "labeled_query": [
+        [
+          "seti",
+          "PHARAOH"
+        ]
+      ],
+      "retrieval_results": [
+        {
+          "combined_score": 0.7310961010586352,
+          "bm25_score": 2.249079456005947,
+          "faiss_distance": 0.6186481714248657,
+          "pharaoh": "seti i",
+          "section": "legacy",
+          "text": "cultural revival: seti i's reign marked a revival of ancient traditions and religious practices, contributing to the prosperity of the new kingdom."
+        },
+        {
+          "combined_score": 0.7225243910784507,
+          "bm25_score": 2.195330876335066,
+          "faiss_distance": 0.5805225968360901,
+          "pharaoh": "seti i",
+          "section": "personal_details",
+          "text": "seti i's reign was marked by military campaigns to reclaim lost territories, extensive building projects, and a revival of egyptian culture and religion."
+        },
+        {
+          "combined_score": 0.4263465710034898,
+          "bm25_score": 1.0019334896774805,
+          "faiss_distance": 0.6373777985572815,
+          "pharaoh": "seti i",
+          "section": "personal_details",
+          "text": "seti i ascended to the throne after the death of his father, ramses i."
+        }
+      ],
+      "status": "success",
+      "error_message": null,
+      "processing_time": 2.7833
+    },
+    {
+      "question_id": 4,
+      "question": "what dynasty did djoser belong to, and what was his role within it?",
+      "tokens": [
+        "dynasty",
+        "djoser",
+        "belong",
+        "role"
+      ],
+      "ner_output": [
+        [
+          "dynasty",
+          "B-PERSONAL_DETAILS"
+        ],
+        [
+          "djoser",
+          "B-PHARAOH"
+        ],
+        [
+          "belong",
+          "O"
+        ],
+        [
+          "role",
+          "O"
+        ]
+      ],
+      "labeled_query": [
+        [
+          "dynasty",
+          "PERSONAL_DETAILS"
+        ],
+        [
+          "djoser",
+          "PHARAOH"
+        ]
+      ],
+      "retrieval_results": [
+        {
+          "combined_score": 0.6138934757485219,
+          "bm25_score": 2.2171144586466554,
+          "faiss_distance": 0.5163923501968384,
+          "pharaoh": "djoser",
+          "section": "personal_details",
+          "text": "djoser, also known as netjerikhet, was an ancient egyptian pharaoh of the 3rd dynasty during the old kingdom."
+        },
+        {
+          "combined_score": 0.5461877525694914,
+          "bm25_score": 2.051601505999235,
+          "faiss_distance": 0.861136794090271,
+          "pharaoh": "djoser",
+          "section": "personal_details",
+          "text": "dynasty: 3rd dynasty of egypt."
+        },
+        {
+          "combined_score": 0.47638267850119553,
+          "bm25_score": 1.7275696799566533,
+          "faiss_distance": 0.9711768627166748,
+          "pharaoh": "djoser",
+          "section": "personal_details",
+          "text": "order in dynasty: 1st pharaoh of the 3rd dynasty."
+        }
+      ],
+      "status": "success",
+      "error_message": null,
+      "processing_time": 0.7338
+    }
+  ]
+}

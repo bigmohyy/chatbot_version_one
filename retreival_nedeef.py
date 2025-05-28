@@ -59,12 +59,17 @@ def get_pharaoh_from_query(query):
     if query and isinstance(query[0], tuple):
         for entity, entity_type in query:
             if entity_type == "PHARAOH":
-                return entity.title()
+                if entity.title() in {"seti","Seti", "ahmose","Ahmose","amenemhat","Amenemhat","senusret","Senusret","ramses","Ramses","ramesses","Ramesses"}:
+                     return entity.title()+" i"
+                else:
+                    return entity.title()
+                
     # Handle labeled strings (e.g., ['pharaoh:djoser'])
     if isinstance(query, list) and all(isinstance(q, str) for q in query):
         for entity in query:
             if entity.startswith("pharaoh:"):
                 return entity.split(":", 1)[1].title()
+            
     # Handle raw NER tuples (e.g., [('Djoser', 'B-PHARAOH')])
     pharaoh_tokens = []
     for token, tag in query:
@@ -74,7 +79,7 @@ def get_pharaoh_from_query(query):
             pharaoh_tokens.append(token)
 
     if pharaoh_tokens and len(pharaoh_tokens) == 1:
-        if pharaoh_tokens[0].lower() in {"seti", "ahmose","amenemhat","senusret","ramses","ramesses"}:
+        if pharaoh_tokens[0].lower() in {"seti","Seti", "ahmose","amenemhat","senusret","ramses","ramesses"}:
             pharaoh_tokens[0] += " i"
 
     return " ".join(pharaoh_tokens).title() if pharaoh_tokens else None
@@ -185,10 +190,10 @@ def expand_query(tokens, kb_dictionary, kb_word_embeddings, sentence_model):
     print("input to expand query",tokens)
     for token in tokens:
         token_lower = token.lower()
-        print("input to map synonym",token_lower)
+        # print("input to map synonym",token_lower)
         # Map token to closest dictionary word if not in kb_dictionary
         mapped_token = map_synonym_to_dictionary(token_lower, kb_dictionary, kb_word_embeddings, sentence_model)
-        print("mapped token",mapped_token)
+        # print("mapped token",mapped_token)
         expanded.append(mapped_token)
         # Add domain-specific synonyms for key terms
         domain_synonyms = {
@@ -222,24 +227,20 @@ def retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embed
     }
     
     # Extract entities and section from labeled query
-    pharaoh_name=0
-    print("query",query)
-    for token in query:
-        text,tag   =token
-        if tag=="B-PHARAOH":
-            pharaoh_name = text.lower()
-            break
-
 
 
 
     labeled_query = convert_ner_to_labeled_query(query)
+    print("labeled query",labeled_query)
     entities = []
     section_filter = None
     for entity, entity_type in labeled_query:
-        entities.append(entity.lower())
         if entity_type == "PHARAOH":
-            entities.append(entity.lower())  # Double-weight pharaoh
+            if get_pharaoh_from_query(labeled_query)!= None:
+                entities.append(get_pharaoh_from_query(labeled_query).lower())
+                entities.append(get_pharaoh_from_query(labeled_query).lower()) # Double-weight pharaoh
+        else:
+            entities.append(entity.lower())
         if entity_type in section_mapping:
             section_filter = section_mapping[entity_type]
 
@@ -248,39 +249,18 @@ def retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embed
     print(f"Section Filter: {section_filter}\n")
 
     
-            
-    
-    # Expand query with synonym mapping
-    # cleaned_question_tokens = [token for token in question_tokens if token.isalnum()]
-    suffixes = {'i', 'ii', 'iii','iv','I','II','III','IV'}
-
-    cleaned_question_tokens = []
-    skip_next = False
-
-    for idx, token in enumerate(question_tokens):
-        if skip_next:
-            skip_next = False
-            continue
-        token_lower = token.lower()
-        if token_lower==pharaoh_name:
-            if idx + 1 < len(question_tokens):
-                next_token = question_tokens[idx + 1].lower()
-                if next_token in suffixes:
-                    skip_next = True  
-            continue
-
-        if token.isalnum():
-            cleaned_question_tokens.append(token)
-
+    cleaned_question_tokens = [token for token in question_tokens if token.isalnum()]
     print("cleaned question tokens",cleaned_question_tokens)
     print("entites",entities)
-    combined_query = [word for word in cleaned_question_tokens if word not in entities] + \
-                  [word for word in entities if word not in cleaned_question_tokens]
+    combined_query = entities+[word for word in cleaned_question_tokens if word not in entities]
+    print("reem",combined_query)
     combined_query = expand_query(combined_query, kb_dictionary, kb_word_embeddings, sentence_model)
     print("Ana hena gowa bm25 #2")
     print(f"Combined Query: {combined_query}\n")
     
     pharaoh = get_pharaoh_from_query(labeled_query)
+    if pharaoh:
+        pharaoh=pharaoh.lower()
     print("Detected Pharaoh:", pharaoh)
     
     if pharaoh and pharaoh in knowledge_base:
@@ -360,6 +340,11 @@ def retrieve_faiss(question, query, top_k=3, candidate_metadata=None):
             entities.append(token.lower())
         elif tag.startswith("B-"):
             entities.append(token.lower())
+
+    if pharaoh_tokens and len(pharaoh_tokens) == 1:
+        if pharaoh_tokens[0].lower() in {"seti", "ahmose","amenemhat","senusret","ramses","ramesses"}:
+            pharaoh_tokens[0] += " i"
+
     if pharaoh_tokens:
         entities.append(" ".join(pharaoh_tokens))  # Add full pharaoh name
     print("Ana hena gowa faiss")
@@ -742,6 +727,6 @@ def save_retrieval_results(dataset_path, output_path):
 
 # Run the test
 if __name__ == "__main__":
-    dataset_path = "processed_questions_lower.json"
-    output_path = "retrieval_results_nedeef_lower2.json"
+    dataset_path = "processed_questions.json"
+    output_path = "retrieval_results_nedeef_lower.json"
     save_retrieval_results(dataset_path, output_path)
