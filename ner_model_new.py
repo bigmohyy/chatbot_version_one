@@ -1,5 +1,4 @@
 import json
-import os
 import numpy as np
 import torch
 import torch.nn as nn
@@ -9,13 +8,11 @@ from seqeval.metrics import f1_score, classification_report
 from gensim.models import FastText
 from sklearn.model_selection import train_test_split
 from collections import Counter
-import spacy
 from preprocessing_py import process_text_with_bio
-import pickle
 print("Libraries imported!")
 
 def load_questions():
-    with open("processed_questions_lower.json", "r") as f:
+    with open("./final_data/processed_questions_final.json", "r") as f:
         raw_data = json.load(f)
     dataset = [(item["non_stop_lemmas"], item["non_stop_bio_tags"]) for item in raw_data]
     X = [pair[0] for pair in dataset]  
@@ -55,7 +52,7 @@ def augment_data(X, y, model_type="entity"):
         return X, y
     
     # For entity model, focus on rare non-pharaoh tags
-    rare_tags = {'B-CONTRADICTIONS', 'B-DEATH', 'B-SOCIAL_REFORMS', 'B-LEGACY'}
+    rare_tags = { 'B-DEATH', 'B-LEGACY'}
     augmented_X = []
     augmented_y = []
     
@@ -203,12 +200,15 @@ def train_model(X, y, model_name, fasttext_model, embedding_dim=100, hidden_dim=
     
     # Create embedding matrix for this specific vocabulary
     embedding_matrix = create_embedding_matrix(word2idx, fasttext_model, embedding_dim)
-    
+
+
     X_idx, y_idx, max_len = convert_words_tags_to_indx(X, y, word2idx, tag2idx)
     X_padded, y_padded = input_output_pad(X_idx=X_idx, y_idx=y_idx, max_len=max_len, tag2idx=tag2idx)
     
     X_train, X_test, y_train, y_test = train_test_split(X_padded, y_padded, test_size=0.2, random_state=42)
     
+   
+
     # Calculate class weights
     tag_counts = Counter(tag for tags in y for tag in tags)
     total_tags = sum(tag_counts.values())
@@ -242,7 +242,7 @@ def train_model(X, y, model_name, fasttext_model, embedding_dim=100, hidden_dim=
     optimizer = torch.optim.Adam(model.parameters(), lr=0.0005, weight_decay=1e-5)
     
     # Training loop
-    num_epochs = 25
+    num_epochs = 30
     best_f1 = 0
     patience = 3
     no_improve = 0
@@ -283,7 +283,7 @@ def train_model(X, y, model_name, fasttext_model, embedding_dim=100, hidden_dim=
                 'tagset_size': len(tag2idx),
                 'embedding_dim': embedding_dim,
                 'hidden_dim': hidden_dim
-            }, f"best_{model_name}_model_lower.pt")
+            }, f"./final_data/best_{model_name}_model_final.pt")
             print(f"New best {model_name} model saved with F1: {best_f1:.4f}")
             no_improve = 0
         else:
@@ -292,7 +292,7 @@ def train_model(X, y, model_name, fasttext_model, embedding_dim=100, hidden_dim=
                 print("Early stopping triggered!")
                 break
     
-    return f"best_{model_name}_model_lower.pt", word2idx, tag2idx, idx2tag, max_len
+    return f"./final_data/best_{model_name}_model_final.pt", word2idx, tag2idx, idx2tag, max_len
 
 def predict_with_two_models(pharaoh_model_path, entity_model_path, non_stop_lemmas):
     """Use both models to predict tags"""

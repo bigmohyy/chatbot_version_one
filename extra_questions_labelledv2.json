@@ -1,0 +1,1432 @@
+[
+  {
+    "text": "Where did Djoser initially start an unfinished tomb?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "entity": "DEATH",
+        "value": "unfinished tomb",
+        "start": 17,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where was Djoser ultimately buried?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "DEATH",
+        "value": "ultimately buried",
+        "start": 16,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What is the name of Djoser's final resting place?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 20,
+        "end": 26
+      },
+      {
+        "entity": "DEATH",
+        "value": "final resting place",
+        "start": 28,
+        "end": 46,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Djoser's burial location differ from earlier practices?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "DEATH",
+        "value": "burial location",
+        "start": 17,
+        "end": 60,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "In which region of Egypt was the Step Pyramid built?",
+    "entities": [
+      {
+        "entity": "DEATH",
+        "value": "Step Pyramid built",
+        "start": 33,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "How did Djoser's Step Pyramid influence future burial practices?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "DEATH",
+        "value": "future burial practices",
+        "start": 17,
+        "end": 61,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does Djoser’s burial at Saqqara indicate about the shift in royal burial practices?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "entity": "DEATH",
+        "value": "burial at Saqqara indicate about the shift in royal burial practices",
+        "start": 17,
+        "end": 80,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+ 
+  {
+    "text": "What was the impact of Djoser’s burial site on future pyramid construction?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "DEATH",
+        "value": "burial site on future pyramid construction",
+        "start": 32,
+        "end": 70,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "What was the posthumous status of Userkaf’s funerary cult?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 31,
+        "end": 38
+      },
+      {
+        "entity": "LEGACY",
+        "value": "posthumous status",
+        "start": 9,
+        "end": 51,
+        "parent": "PHARAOH"
+      },{
+        "entity": "LEGACY",
+        "value": "funerary cult",
+        "start": 9,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How long did Userkaf’s funerary cult remain active?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "LEGACY",
+        "value": "funerary cult remain active",
+        "start": 21,
+        "end": 56,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What happened to Userkaf’s mortuary temple by the Middle Kingdom?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 18,
+        "end": 25
+      },
+      {
+        "entity": "LEGACY",
+        "value": "mortuary temple by the Middle Kingdom",
+        "start": 27,
+        "end": 69,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How were blocks from Userkaf’s mortuary temple reused?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 21,
+        "end": 28
+      },
+      {
+        "entity": "LEGACY",
+        "value": "mortuary temple reused",
+        "start": 10,
+        "end": 55,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh reused blocks from Userkaf’s mortuary temple?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 34,
+        "end": 41
+      },
+      {
+        "entity": "LEGACY",
+        "value": "mortuary temple",
+        "start": 24,
+        "end": 55,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the reuse of Userkaf’s temple blocks indicate about royal interest in Old Kingdom funerary cults?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 23,
+        "end": 30
+      },
+      {
+        "entity": "LEGACY",
+        "value": "temple blocks indicate about royal interest in Old Kingdom funerary cults",
+        "start": 13,
+        "end": 96,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Userkaf contribute to the establishment of the sun temple tradition?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "entity": "LEGACY",
+        "value": "contribute to the establishment of the sun temple tradition",
+        "start": 18,
+        "end": 70,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which deity’s worship did Userkaf promote?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 29,
+        "end": 36
+      },
+      {
+        "entity": "LEGACY",
+        "value": "deity’s worship",
+        "start": 6,
+        "end": 41,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What lasting effects did Userkaf’s promotion of Ra worship have on Egyptian society?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 25,
+        "end": 32
+      },
+      {
+        "entity": "LEGACY",
+        "value": "lasting effects promotion of Ra worship have on Egyptian society",
+        "start": 5,
+        "end": 83,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Userkaf’s contributions continue to impact Egypt even after his cult had faded?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "entity": "LEGACY",
+        "value": "contributions continue to impact Egypt even after his cult had faded",
+        "start": 18,
+        "end": 84,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "Who is traditionally considered Djoser’s predecessor according to some historical records?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 35,
+        "end": 41
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "traditionally considered Djoser’s predecessor",
+        "start": 7,
+        "end": 48,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which king do modern Egyptologists believe directly preceded Djoser?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 53,
+        "end": 59
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "modern Egyptologists believe directly preceded Djoser",
+        "start": 10,
+        "end": 59,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What evidence supports the claim that Djoser succeeded Khasekhemwy?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 36,
+        "end": 42
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "evidence supports the claim that Djoser succeeded Khasekhemwy",
+        "start": 5,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where were the burial seals mentioning Djoser found?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 35,
+        "end": 41
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "burial seals mentioning Djoser found",
+        "start": 14,
+        "end": 47,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why do some Egyptologists reject Nebka as Djoser’s immediate predecessor?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 39,
+        "end": 45
+      },
+      {
+        "entity": "CONTRADICTIONS",
+        "value": "some Egyptologists reject Nebka as Djoser’s immediate predecessor",
+        "start": 8,
+        "end": 67,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "What advancements in governance and resource management were seen during Djoser’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 59,
+        "end": 65
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "advancements in governance and resource management",
+        "start": 5,
+        "end": 49,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Djoser's vizier that oversaw major projects?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "vizier that oversaw major projects",
+        "start": 15,
+        "end": 46,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What major project did Imhotep oversee during Djoser’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 41,
+        "end": 47
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "major project did Imhotep oversee",
+        "start": 5,
+        "end": 36,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Djoser’s reign contribute to the improvement of state administration?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "improvement of state administration",
+        "start": 38,
+        "end": 72,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the oversight of major projects by Imhotep indicate about the administrative system during Djoser’s time?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 86,
+        "end": 92
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "oversight of major projects by Imhotep",
+        "start": 10,
+        "end": 45,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administrative system",
+        "start": 64,
+        "end": 85,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does Djoser's Horus name, Netjerikhet, mean?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "Horus name, Netjerikhet",
+        "start": 17,
+        "end": 38,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Nimaathap, and how was she honored during Djoser’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 48,
+        "end": 54
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "Nimaathap",
+        "start": 8,
+        "end": 17,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "honored during Djoser’s reign",
+        "start": 22,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What religious advancements occurred during Djoser’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 46,
+        "end": 52
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "religious advancements",
+        "start": 5,
+        "end": 27,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What purpose did the Step Pyramid complex serve during Djoser's reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 54,
+        "end": 60
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "Step Pyramid complex",
+        "start": 19,
+        "end": 38,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "purpose",
+        "start": 5,
+        "end": 12,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How does the Step Pyramid complex reflect the integration of religion and architecture?",
+    "entities": [
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "Step Pyramid complex",
+        "start": 13,
+        "end": 32
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "integration of religion and architecture",
+        "start": 48,
+        "end": 86
+      }
+    ]
+  }
+,
+  {
+    "text": "How did Djoser’s reign likely impact social organization?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser’s reign",
+        "start": 8,
+        "end": 21
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "impact social organization",
+        "start": 27,
+        "end": 52,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the veneration of Nimaathap indicate about the social importance of royal family members?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "veneration of Nimaathap",
+        "start": 12,
+        "end": 34
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social importance of royal family members",
+        "start": 45,
+        "end": 85,
+        "parent": "SOCIAL_REFORMS"
+      }
+    ]
+  },
+  {
+    "text": "During whose reign did Nimaathap’s cult persist?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "Nimaathap’s cult persist",
+        "start": 16,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "What evidence shows the social significance of royal family members during Djoser’s time?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser’s time",
+        "start": 70,
+        "end": 83
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social significance of royal family members",
+        "start": 20,
+        "end": 63,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "How did Snefru strengthen state administration during his reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "strengthen state administration",
+        "start": 19,
+        "end": 49,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was improved under Snefru’s rule to allow for large-scale pyramid construction?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 22,
+        "end": 28
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "large-scale pyramid construction",
+        "start": 32,
+        "end": 80,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Snefru ensure economic stability while mobilizing labor?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "mobilizing labor",
+        "start": 19,
+        "end": 64,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What impact did Snefru have on agricultural production during his reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 16,
+        "end": 22
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "impact on agricultural production",
+        "start": 26,
+        "end": 56,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Snefru’s social reforms support the workforce for his construction projects?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social reforms support the workforce",
+        "start": 19,
+        "end": 80,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+
+  {
+    "text": "What motivated Senusret III to restructure Egypt's administrative divisions?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 17,
+        "end": 29
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "restructure Egypt's administrative divisions",
+        "start": 30,
+        "end": 68,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Senusret III's restructuring of administrative divisions affect the number of nomes?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 9,
+        "end": 21
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "restructuring of administrative divisions",
+        "start": 22,
+        "end": 61,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "number of nomes",
+        "start": 68,
+        "end": 83,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What impact did the administrative restructuring have on the power of the nomarchs?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "administrative restructuring",
+        "start": 18,
+        "end": 45
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "power of the nomarchs",
+        "start": 50,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "text": "Into how many districts was Egypt divided during Senusret III’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 46,
+        "end": 58
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "divided into three large districts",
+        "start": 14,
+        "end": 45,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who appointed the council that governed each of the three districts?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "appointed the council",
+        "start": 4,
+        "end": 24
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "governed each of the three districts",
+        "start": 29,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "What was the role of the council appointed by the king in the new administrative structure?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "role of the council",
+        "start": 8,
+        "end": 27
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "new administrative structure",
+        "start": 51,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "text": "How did the centralization of power under Senusret III contribute to the strength of the central government?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 38,
+        "end": 50
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "centralization of power",
+        "start": 9,
+        "end": 31,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "strength of the central government",
+        "start": 62,
+        "end": 96,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What effect did the social reforms of Senusret III have on the development of the middle class?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 30,
+        "end": 42
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social reforms",
+        "start": 18,
+        "end": 32,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "development of the middle class",
+        "start": 52,
+        "end": 82,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What new opportunities did lower-level administrators find as a result of Senusret III's reforms?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 66,
+        "end": 78
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "new opportunities",
+        "start": 5,
+        "end": 22,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "lower-level administrators",
+        "start": 27,
+        "end": 52,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Senusret III’s social reforms contribute to the restoration of ma'at in Egypt?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 9,
+        "end": 21
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social reforms",
+        "start": 22,
+        "end": 36,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "restoration of ma'at",
+        "start": 50,
+        "end": 70,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "What shift in focus occurred during Akhenaten’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Akhenaten",
+        "start": 35,
+        "end": 44
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "shift in focus",
+        "start": 5,
+        "end": 19,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Akhenaten’s policies impact traditional institutions?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Akhenaten",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "policies impact traditional institutions",
+        "start": 18,
+        "end": 53,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the name of the new capital city during Akhenaten's reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Akhenaten",
+        "start": 48,
+        "end": 57
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "name of the new capital city",
+        "start": 8,
+        "end": 36,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How might the relocation of the capital to Akhetaten have affected administrative life?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "relocation of the capital to Akhetaten",
+        "start": 13,
+        "end": 48,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "affected administrative life",
+        "start": 54,
+        "end": 81,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "In what ways did Akhenaten’s changes likely influence social structures?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Akhenaten",
+        "start": 19,
+        "end": 28
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "changes likely influence social structures",
+        "start": 29,
+        "end": 66,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "Who played a crucial role in overseeing the construction of the Great Pyramid?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "overseeing the construction of the Great Pyramid",
+        "start": 36,
+        "end": 82
+      }
+    ]
+  },
+  {
+    "text": "What relation was Hemiunu to Khufu?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Khufu",
+        "start": 29,
+        "end": 34
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "Hemiunu",
+        "start": 5,
+        "end": 13,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What role did Hemiunu play during Khufu’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Khufu",
+        "start": 34,
+        "end": 39
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "role",
+        "start": 5,
+        "end": 9,
+        "parent": "PHARAOH"
+      },{
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "Hemiunu",
+        "start": 5,
+        "end": 9,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the text say about Khufu’s administrative structure?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Khufu",
+        "start": 29,
+        "end": 34
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administrative structure",
+        "start": 36,
+        "end": 59,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Does the text provide details on Khufu’s governance?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Khufu",
+        "start": 31,
+        "end": 36
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "governance",
+        "start": 40,
+        "end": 50,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "Who strengthened Menkaure’s administration during his reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 17,
+        "end": 25
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration",
+        "start": 27,
+        "end": 41,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What roles did Nebemakhet, Duaenre, Nikaure, and Iunmin hold in Menkaure’s administration?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 70,
+        "end": 78
+      },{
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "Nebemakhet, Duaenre, Nikaure, and Iunmin",
+        "start": 80,
+        "end": 94,
+        "parent": "PHARAOH"
+      }
+      ,
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration",
+        "start": 80,
+        "end": 94,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who were Menkaure’s half-brothers involved in his administration?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 9,
+        "end": 17
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration",
+        "start": 48,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What position did Sekhemkare likely hold after Menkaure’s death?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 50,
+        "end": 58
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "Sekhemkare",
+        "start": 80,
+        "end": 94,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "position",
+        "start": 5,
+        "end": 13,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the role of viziers in Menkaure’s administration?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 39,
+        "end": 47
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration",
+        "start": 49,
+        "end": 63,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "Where were nomarchs stationed during this period?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "nomarchs stationed",
+        "start": 6,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "How did the shift in the location of nomarchs impact regional administration?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "shift in the location of nomarchs",
+        "start": 12,
+        "end": 47
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "regional administration",
+        "start": 55,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "text": "What was one of the outcomes of Nyuserre Ini’s reign in terms of governance?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Nyuserre Ini",
+        "start": 31,
+        "end": 40
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "governance",
+        "start": 62,
+        "end": 72,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What role did nomarchs play in the administration of provinces?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "role of nomarchs",
+        "start": 10,
+        "end": 26
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration of provinces",
+        "start": 38,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "What period did the advancements in administration and governance contribute to?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "advancements in administration and governance",
+        "start": 20,
+        "end": 63
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "period",
+        "start": 5,
+        "end": 11
+      }
+    ]
+  }
+,
+  {
+    "text": "What did Menkauhor Kaiu’s administrative policies likely reinforce?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkauhor Kaiu",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administrative policies",
+        "start": 21,
+        "end": 44,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What types of systems supported royal building projects and temple offerings during Menkauhor Kaiu’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkauhor Kaiu",
+        "start": 76,
+        "end": 85
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "systems supported royal building projects and temple offerings",
+        "start": 15,
+        "end": 74,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What type of state did Menkauhor Kaiu preside over?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkauhor Kaiu",
+        "start": 27,
+        "end": 36
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "state",
+        "start": 15,
+        "end": 20,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What did Menkauhor Kaiu’s reign ensure for the Old Kingdom’s legacy?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkauhor",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "reign ensure",
+        "start": 22,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+]
+

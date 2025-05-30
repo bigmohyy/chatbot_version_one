@@ -15,7 +15,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
 
-with open("preprocessed_knowledge_base_lower.json", "r") as f:
+with open("./final_data/preprocessed_knowledge_base_final.json", "r") as f:
     knowledge_base = json.load(f)
 
 documents = []
@@ -190,10 +190,8 @@ def expand_query(tokens, kb_dictionary, kb_word_embeddings, sentence_model):
     print("input to expand query",tokens)
     for token in tokens:
         token_lower = token.lower()
-        # print("input to map synonym",token_lower)
-        # Map token to closest dictionary word if not in kb_dictionary
+      
         mapped_token = map_synonym_to_dictionary(token_lower, kb_dictionary, kb_word_embeddings, sentence_model)
-        # print("mapped token",mapped_token)
         expanded.append(mapped_token)
         # Add domain-specific synonyms for key terms
         domain_synonyms = {
@@ -203,7 +201,13 @@ def expand_query(tokens, kb_dictionary, kb_word_embeddings, sentence_model):
             "parent": ["father", "mother"],
             "dynasty": ["family", "lineage"],
             "battle": ["conflict", "war"],
-            "temple": ["shrine", "monument"]
+            "temple": ["shrine", "monument"],
+            "build":["construct","develop"],
+            "die":["died"],
+            "succeed":["successor"],
+            "precede":["predecessor"],
+
+            
         }
         if mapped_token in domain_synonyms:
             expanded.extend(domain_synonyms[mapped_token])
@@ -233,21 +237,45 @@ def retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embed
     labeled_query = convert_ner_to_labeled_query(query)
     print("labeled query",labeled_query)
     entities = []
-    section_filter = None
+    section_filter = []
     for entity, entity_type in labeled_query:
         if entity_type == "PHARAOH":
             if get_pharaoh_from_query(labeled_query)!= None:
-                entities.append(get_pharaoh_from_query(labeled_query).lower())
-                entities.append(get_pharaoh_from_query(labeled_query).lower()) # Double-weight pharaoh
+                entities.append(entity.lower())
+                entities.append(entity.lower()) # Double-weight pharaoh
         else:
             entities.append(entity.lower())
         if entity_type in section_mapping:
-            section_filter = section_mapping[entity_type]
+            print("section mapping",entity_type,section_mapping[entity_type])
+            section_filter.append(section_mapping[entity_type])
 
     print("Ana hena gowa bm25")
     print(f"Entities: {entities}")
     print(f"Section Filter: {section_filter}\n")
 
+    # pharaoh_name=0
+    # for token in query:
+    #     text,tag   =token
+    #     if tag=="B-PHARAOH":
+    #         pharaoh_name = text.lower()
+    #         break
+
+    # suffixes = { 'ii', 'iii','iv','II','III','IV'}
+    # cleaned_question_tokens = []
+    # skip_next = False
+    # for idx, token in enumerate(question_tokens):
+    #     if skip_next:
+    #         skip_next = False
+    #         continue
+    #     token_lower = token.lower()
+    #     if token_lower==pharaoh_name:
+    #         if idx + 1 < len(question_tokens):
+    #             next_token = question_tokens[idx + 1].lower()
+    #             if next_token in suffixes:
+    #                 skip_next = True  
+    #         continue
+    #     if token.isalnum():
+    #         cleaned_question_tokens.append(token)
     
     cleaned_question_tokens = [token for token in question_tokens if token.isalnum()]
     print("cleaned question tokens",cleaned_question_tokens)
@@ -261,8 +289,19 @@ def retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embed
     pharaoh = get_pharaoh_from_query(labeled_query)
     if pharaoh:
         pharaoh=pharaoh.lower()
+        if pharaoh =="ramesse ii":
+            pharaoh= "ramesses ii"
     print("Detected Pharaoh:", pharaoh)
     
+    if "ramesse ii" in combined_query:
+        for i, token in enumerate(combined_query):
+            if token.lower() == "ramesse ii":
+                combined_query[i] = "ramesses ii"
+            if token.lower() == "ramesse":
+                combined_query[i] = "ramesses"
+    
+    print("Combined Query after pharaoh replacement:", combined_query)
+
     if pharaoh and pharaoh in knowledge_base:
         print("la2to f knowledge base",pharaoh)
         filtered_docs = []
@@ -270,15 +309,15 @@ def retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embed
         filtered_indices = []
         for i, meta in enumerate(metadata):
             if meta["pharaoh"].lower().replace(" ", "") == pharaoh.lower().replace(" ", ""):
-                if section_filter and meta["section"] != section_filter:
+                if section_filter and meta["section"] not in section_filter:
+                    # print("sectionss",meta["section"])
                     continue
                 filtered_docs.append(documents[i])
                 filtered_meta.append(meta)
                 filtered_indices.append(i)
-        
-        print(f"Filtered Documents ({len(filtered_docs)}):")
-        for doc, meta in zip(filtered_docs, filtered_meta):
-            print(f"Doc: {doc}, Text: {meta['original_text']}")
+        # print(f"Filtered Documents ({len(filtered_docs)}):")
+        # for doc, meta in zip(filtered_docs, filtered_meta):
+        #     print(f"Doc: {doc}, Text: {meta['original_text']}")
         
         if not filtered_docs:
             print(f"No documents found for pharaoh: {pharaoh} in section: {section_filter}")
@@ -331,7 +370,7 @@ embedding_dim = embeddings.shape[1]
 index = faiss.IndexFlatL2(embedding_dim)
 index.add(embeddings)
 
-def retrieve_faiss(question, query, top_k=3, candidate_metadata=None):
+def retrieve_faiss(question_tokens,question, query, top_k=5, candidate_metadata=None):
     entities = []
     pharaoh_tokens = []
     for token, tag in query:
@@ -350,7 +389,8 @@ def retrieve_faiss(question, query, top_k=3, candidate_metadata=None):
     print("Ana hena gowa faiss")
     print(f": {entities}\n")
     
-    enhanced_query = question + " " + " ".join(entities)
+    # enhanced_query = question + " " + " ".join(entities)
+    enhanced_query = question_tokens
     print("Ana hena gowa faiss #2")
     print(enhanced_query)
     
@@ -383,17 +423,13 @@ def retrieve_faiss(question, query, top_k=3, candidate_metadata=None):
     
     return results
 
-def retrieve_hybrid_approach1(question, question_tokens, query, kb_dictionary, kb_word_embeddings, sentence_model, top_k=3, bm25_threshold=0.1, bm25_weight=0.7, faiss_weight=0.3):
-    # Debug: Inspect knowledge base
-    pharaoh = get_pharaoh_from_query(convert_ner_to_labeled_query(query))
-    print(f"Knowledge Base for {pharaoh} (military_campaigns):")
-    print(knowledge_base.get(pharaoh, {}).get("military_campaigns", []))
-    
+def retrieve_hybrid_approach1(question, question_tokens, query, kb_dictionary, kb_word_embeddings, sentence_model, top_k=5, bm25_threshold=0.1, bm25_weight=0.7, faiss_weight=0.3):
+
     bm25_results = retrieve_bm25_approach1(question_tokens, query, kb_dictionary, kb_word_embeddings, sentence_model, top_k=10)
     
     if not bm25_results or all(res["score"] <= 0 for res in bm25_results):
         print("No valid BM25 candidates, using FAISS")
-        faiss_results = retrieve_faiss(question, query, top_k=top_k, candidate_metadata=None)
+        faiss_results = retrieve_faiss(question_tokens,question, query, top_k=top_k, candidate_metadata=None)
         results = [{
             "combined_score": faiss_weight * (1 - (res["distance"] / (res["distance"] + 1))),
             "bm25_score": 0.0,
@@ -422,8 +458,9 @@ def retrieve_hybrid_approach1(question, question_tokens, query, kb_dictionary, k
         return results
     
     candidate_metadata = [bm25_results[i]["metadata"] for i in bm25_indices]
-    faiss_results = retrieve_faiss(question, query, top_k=min(top_k, len(candidate_metadata)), candidate_metadata=candidate_metadata)
-    
+    print("Candidate Metadata:", candidate_metadata)
+    faiss_results = retrieve_faiss(question_tokens,question, query, top_k=min(top_k, len(candidate_metadata)), candidate_metadata=candidate_metadata)
+    print("FAISS Results:", faiss_results)
     results = []
     max_bm25 = max(res["score"] for res in bm25_results if res["score"] > 0) if any(res["score"] > 0 for res in bm25_results) else 1
     for faiss_res in faiss_results:
@@ -431,10 +468,12 @@ def retrieve_hybrid_approach1(question, question_tokens, query, kb_dictionary, k
         orig_idx = bm25_indices[faiss_idx]
         bm25_score = bm25_results[orig_idx]["score"]
         bm25_norm = bm25_score / max_bm25 if bm25_score > 0 else 0.0
+        print("bm25 score",bm25_score, bm25_norm )
         faiss_norm = 1 - (faiss_res["distance"] / (faiss_res["distance"] + 1))
-        # Add section relevance bonus for military_campaigns
+        print("faiss norm",faiss_norm)
         section_bonus = 0.1 if faiss_res["metadata"]["section"] == "military_campaigns" else 0.0
         combined_score = bm25_weight * bm25_norm + faiss_weight * faiss_norm + section_bonus
+        # combined_score=bm25_weight*bm25_norm
         results.append({
             "combined_score": combined_score,
             "bm25_score": bm25_score,
@@ -458,7 +497,7 @@ def process_new_question_with_ner(question):
     if not cleaned_question_tokens:
         print("No valid tokens after cleaning. Returning empty results.")
     else:
-        query =  predict_with_two_models("best_pharaoh_model_lower.pt","best_entity_model_lower.pt",cleaned_question_tokens)
+        query =  predict_with_two_models("./final_data/best_pharaoh_model_final.pt","./final_data/best_entity_model_final.pt",cleaned_question_tokens)
         print("NER Output:", query)
         labeled_query = convert_ner_to_labeled_query(query)
         print("Labeled Query:", labeled_query)
@@ -580,7 +619,7 @@ def save_retrieval_results(dataset_path, output_path):
             
             # Get NER tags
             print(f"  Step 2: Running NER model...")
-            query = predict_with_two_models("best_pharaoh_model_lower.pt", "best_entity_model_lower.pt", cleaned_question_tokens)
+            query = predict_with_two_models("./final_data/best_pharaoh_model_final.pt", "./final_data/best_entity_model_final.pt", cleaned_question_tokens)
             
             # Convert NER output to serializable format
             ner_output_serializable = [[str(token), str(tag)] for token, tag in query]
@@ -727,6 +766,6 @@ def save_retrieval_results(dataset_path, output_path):
 
 # Run the test
 if __name__ == "__main__":
-    dataset_path = "processed_questions.json"
-    output_path = "retrieval_results_nedeef_lower.json"
+    dataset_path = "./final_data/processed_questions_final.json"
+    output_path = "./final_data/retrieval_results_final.json"
     save_retrieval_results(dataset_path, output_path)

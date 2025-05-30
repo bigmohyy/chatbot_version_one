@@ -1,0 +1,12346 @@
+[
+  {
+    "tokens": [
+      "sekhmet",
+      "statue",
+      "suggest",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "outcome",
+      "battle",
+      "kadesh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "\"",
+      "akh",
+      "-",
+      "menu",
+      "\"",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "modern",
+      "historian",
+      "learn",
+      "limited",
+      "record",
+      "sobekhotep",
+      "v",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "famous",
+      "temple",
+      "build",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "reinforce",
+      "divine",
+      "authority",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "modern",
+      "menkauhor",
+      "kaiu",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "rival",
+      "take",
+      "control",
+      "thebe",
+      "nubia",
+      "seti",
+      "ii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "daughter",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "succeed",
+      "amenemhat",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "item",
+      "find",
+      "partly",
+      "gild",
+      "coffin",
+      "king",
+      "hor",
+      "awibre",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "child",
+      "ramesse",
+      "ii",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "famous",
+      "child",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "depict",
+      "male",
+      "later",
+      "artwork",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "type",
+      "conflict",
+      "characterize",
+      "seti",
+      "ii",
+      "reign",
+      "external",
+      "military",
+      "campaign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "iii",
+      "policy",
+      "foster",
+      "economic",
+      "growth",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "imagery",
+      "find",
+      "thutmose",
+      "iii",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "great",
+      "pyramid",
+      "reveal",
+      "ancient",
+      "egyptian",
+      "society",
+      "khufu",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "purpose",
+      "link",
+      "mentuhotep",
+      "ii",
+      "afterlife",
+      "osiris",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "learn",
+      "construction",
+      "technique",
+      "great",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhet",
+      "iii",
+      "reign",
+      "reflect",
+      "power",
+      "dynamic",
+      "ancient",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "state",
+      "pepi",
+      "ii",
+      "pyramid",
+      "complex",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tutankhamun",
+      "new",
+      "religious",
+      "shift",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "political",
+      "reunification",
+      "strategy",
+      "contribute",
+      "last",
+      "legacy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "geographical",
+      "implication",
+      "snefru",
+      "military",
+      "expansion",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "insight",
+      "snefru",
+      "funerary",
+      "complex",
+      "provide",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "contribute",
+      "egypt",
+      "architectural",
+      "heritage",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "purpose",
+      "red",
+      "chapel",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "religious",
+      "policy",
+      "reinforce",
+      "political",
+      "authority",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "relationship",
+      "egypt",
+      "nubia",
+      "change",
+      "time",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "reason",
+      "propose",
+      "nefertiti",
+      "disappearance",
+      "old",
+      "theory",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "social",
+      "reform",
+      "merneptah",
+      "introduce",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "ensure",
+      "loyalty",
+      "vassal",
+      "state",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "god",
+      "senusret",
+      "primarily",
+      "promote",
+      "thebe",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "historical",
+      "event",
+      "associate",
+      "seti",
+      "ii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mastaba",
+      ",",
+      "relate",
+      "step",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "nefertiti",
+      "reign",
+      "(",
+      "rule",
+      "pharaoh",
+      ")",
+      "aim",
+      "restore",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dimension",
+      "userkaf",
+      "sun",
+      "temple",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhet",
+      "iii",
+      "manage",
+      "resource",
+      "allocation",
+      "large",
+      "construction",
+      "project",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "legacy",
+      "amenhotep",
+      "ii",
+      "leave",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "poor",
+      "quality",
+      "pepi",
+      "ii",
+      "pyramid",
+      "reveal",
+      "economic",
+      "state",
+      "egypt",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "implication",
+      "senusret",
+      "naming",
+      "titulary",
+      "royal",
+      "ideology",
+      "middle",
+      "kingdom",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "long",
+      "amenhotep",
+      "iii",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "strengthen",
+      "egypt",
+      "diplomatic",
+      "relation",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "suggest",
+      "teti",
+      "reign",
+      "mark",
+      "decentralization",
+      "power",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "deity",
+      "religious",
+      "focus",
+      "shift",
+      "menkauhor",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "defeat",
+      "second",
+      "year",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "amarna",
+      "period",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "suggest",
+      "pepi",
+      "ii",
+      "father",
+      "merenre",
+      "pepi",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "teti",
+      "belong",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "reign",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "align",
+      "god",
+      "legitimize",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "legacy",
+      "continue",
+      "26th",
+      "dynasty",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "explicitly",
+      "mention",
+      "ramesse",
+      "ii",
+      "economic",
+      "policy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "iv",
+      "chronological",
+      "position",
+      "describe",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "lasting",
+      "impact",
+      "amenemhet",
+      "iii",
+      "reign",
+      "egyptian",
+      "engineering",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "nile",
+      "river",
+      "play",
+      "narmer",
+      "unification",
+      "effort",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "nefertiti",
+      "reign",
+      "(",
+      "rule",
+      "pharaoh",
+      ")",
+      "involve",
+      "term",
+      "governance",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sabu",
+      "thety",
+      ",",
+      "role",
+      "play",
+      "teti",
+      "administration",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "god",
+      "worship",
+      "senusret",
+      "particularly",
+      "promote",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "maintain",
+      "control",
+      "libya",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "describe",
+      "step",
+      "pyramid",
+      "height",
+      "base",
+      "dimension",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "classical",
+      "source",
+      "agree",
+      "turin",
+      "canon",
+      "record",
+      "menkauhor",
+      "kaiu",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tall",
+      "userkaf",
+      "pyramid",
+      "originally",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "examine",
+      "significance",
+      "red",
+      "pyramid",
+      "burial",
+      "site",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "text",
+      "illustrate",
+      "importance",
+      "sobek",
+      "sobekhotep",
+      "v",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "scholar",
+      "reject",
+      "idea",
+      "co",
+      "-",
+      "regency",
+      "12th",
+      "dynasty",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "debate",
+      "exist",
+      "mutnofret",
+      "influence",
+      "royal",
+      "family",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "artistic",
+      "style",
+      "emerge",
+      "senusret",
+      "iii",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "different",
+      "narrative",
+      "amenemhat",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkauhor",
+      "kaiu",
+      "predecessor",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "throne",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "trade",
+      "route",
+      "ahmose",
+      "restore",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pepi",
+      "ii",
+      "wife",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "ancient",
+      "egyptian",
+      "history",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "depict",
+      "thutmose",
+      "iii",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "fortress",
+      "play",
+      "senusret",
+      "nubian",
+      "strategy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "long",
+      "thutmose",
+      "iii",
+      "rule",
+      "sole",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "horemheb",
+      "social",
+      "structure",
+      "return",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "valuable",
+      "resource",
+      "ahmose",
+      "secure",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "use",
+      "art",
+      "support",
+      "religious",
+      "claim",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "non",
+      "-",
+      "royal",
+      "official",
+      "gain",
+      "significant",
+      "power",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "impact",
+      "campaign",
+      "trade",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "material",
+      "commonly",
+      "amenhotep",
+      "iii",
+      "statue",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "debate",
+      "tutankhamun",
+      "parentage",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "djoser",
+      "horus",
+      ",",
+      "netjerikhet",
+      ",",
+      "mean",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "colossus",
+      "thutmose",
+      "ii",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significant",
+      "foreign",
+      "policy",
+      "achievement",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "temple",
+      "construction",
+      "narmer",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "ii",
+      "economic",
+      "policy",
+      "stabilize",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "economic",
+      "strategy",
+      "shape",
+      "middle",
+      "kingdom",
+      "identity",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "horemheb",
+      "appoint",
+      "paramesse",
+      "successor",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "worker",
+      "'",
+      "village",
+      "kahun",
+      "contribute",
+      "understanding",
+      "daily",
+      "life",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "shesepibre",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "say",
+      "religious",
+      "practice",
+      "associate",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "trade",
+      "nubia",
+      "affect",
+      "egypt",
+      "economy",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "maintain",
+      "control",
+      "egypt",
+      "administration",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hor",
+      "awibre",
+      "tomb",
+      "locate",
+      "adjacent",
+      "pyramid",
+      "king",
+      "amenemhat",
+      "iii",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "bent",
+      "red",
+      "pyramid",
+      "consider",
+      "significant",
+      "advancement",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pepi",
+      "ii",
+      "architectural",
+      "achievement",
+      "compare",
+      "early",
+      "pharaohs",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "amenhotep",
+      "ii",
+      "athleticism",
+      "play",
+      "image",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "believe",
+      "nefertiti",
+      "father",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "engage",
+      "military",
+      "conquest",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "neferefre",
+      "father",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significant",
+      "hypostyle",
+      "hall",
+      "neferefre",
+      "mortuary",
+      "temple",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pyramid",
+      "build",
+      "khafre",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "design",
+      "step",
+      "pyramid",
+      ",",
+      "role",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "order",
+      "pharaoh",
+      "khafre",
+      "fourth",
+      "dynasty",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "caravan",
+      "route",
+      "establish",
+      "pepi",
+      "ii",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "construction",
+      "great",
+      "pyramid",
+      "reveal",
+      "khufu",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "temple",
+      "abydo",
+      "important",
+      "religiously",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "narmer",
+      "policy",
+      "impact",
+      "agricultural",
+      "practice",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "treaty",
+      "sign",
+      "year",
+      "21",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "one",
+      "theory",
+      "tutankhamun",
+      "cause",
+      "death",
+      "involve",
+      "leg",
+      "fracture",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "pyramid",
+      "complex",
+      "saqqara",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkauhor",
+      "sun",
+      "temple",
+      "reflect",
+      "religious",
+      "priority",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "title",
+      "suggest",
+      "mutnofret",
+      "royal",
+      "descent",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "one",
+      "theory",
+      "material",
+      "neferefre",
+      "sun",
+      "temple",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tutankhamun",
+      "commission",
+      "cult",
+      "amun",
+      "ptah",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "governance",
+      "compare",
+      "father",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "metal",
+      "mining",
+      "operation",
+      "seti",
+      "ii",
+      "expand",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkaure",
+      "pyramid",
+      ",",
+      "\"",
+      "netjer",
+      "-",
+      "er",
+      "-",
+      "menkaure",
+      ",",
+      "\"",
+      "mean",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "old",
+      "neferefre",
+      "die",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "reign",
+      "contribute",
+      "decline",
+      "old",
+      "kingdom",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "originally",
+      "bury",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "long",
+      "siege",
+      "avaris",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "father",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "implement",
+      "major",
+      "irrigation",
+      "project",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pepi",
+      "ii",
+      "administration",
+      "tell",
+      "balance",
+      "power",
+      "ancient",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "famous",
+      "obelisk",
+      "thutmose",
+      "iii",
+      "erect",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "pyramid",
+      "text",
+      "teti",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "step",
+      "pyramid",
+      "consider",
+      "colossal",
+      "stone",
+      "building",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "reign",
+      "contribute",
+      "egypt",
+      "prosperity",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "difficult",
+      "determine",
+      "exact",
+      "date",
+      "sobekhotep",
+      "v",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "djoser",
+      "reign",
+      "prepare",
+      "grandeur",
+      "later",
+      "period",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "iii",
+      "reign",
+      "redefine",
+      "role",
+      "pharaoh",
+      "middle",
+      "kingdom",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "purpose",
+      "senusret",
+      "iii",
+      "canal",
+      "first",
+      "cataract",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "cultural",
+      "impact",
+      "ramesse",
+      "ii",
+      "legacy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "promotion",
+      "sobek",
+      "worship",
+      "align",
+      "policy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "health",
+      "issue",
+      "ramesse",
+      "ii",
+      "suffer",
+      "later",
+      "year",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "remain",
+      "mortuary",
+      "temple",
+      "today",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "term",
+      "\"",
+      "funerary",
+      "cult",
+      "\"",
+      "refer",
+      "context",
+      "khufu",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "great",
+      "pyramid",
+      "consider",
+      "one",
+      "seven",
+      "wonder",
+      "ancient",
+      "world",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "long",
+      "sobekhotep",
+      "v",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "worship",
+      "prominent",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "strategy",
+      "ahmose",
+      "use",
+      "defeat",
+      "hykso",
+      "avaris",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pepi",
+      "ii",
+      "administration",
+      "manage",
+      "foreign",
+      "relation",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "engage",
+      "military",
+      "campaign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "senusret",
+      "military",
+      "campaign",
+      "near",
+      "east",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "trade",
+      "important",
+      "hatshepsut",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "irrigation",
+      "project",
+      "faiyum",
+      "influence",
+      "later",
+      "ruler",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkauhor",
+      "kaiu",
+      "reign",
+      "duration",
+      "debate",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "key",
+      "reason",
+      "move",
+      "capital",
+      "memphis",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "emphasize",
+      "role",
+      "restorer",
+      "ma'at",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "last",
+      "impact",
+      "amenhotep",
+      "iii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "variety",
+      "senusret",
+      "build",
+      "material",
+      "reveal",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "introduce",
+      "major",
+      "social",
+      "reform",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "ramesse",
+      "ii",
+      "belong",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "akhenaten",
+      "predecessor",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "impact",
+      "djoser",
+      "burial",
+      "site",
+      "future",
+      "pyramid",
+      "construction",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sun",
+      "temple",
+      "menkauhor",
+      "kaiu",
+      "build",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sobek",
+      "worship",
+      "particularly",
+      "suited",
+      "faiyum",
+      "geography",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "inscription",
+      "two",
+      "stelae",
+      "find",
+      "hor",
+      "awibre",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "solidify",
+      "egypt",
+      "status",
+      "dominant",
+      "power",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "new",
+      "capital",
+      "city",
+      "akhenaten",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "celebrate",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhet",
+      "iii",
+      "consider",
+      "one",
+      "great",
+      "middle",
+      "kingdom",
+      "pharaohs",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "genetic",
+      "condition",
+      "consider",
+      "possible",
+      "cause",
+      "tutankhamun",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "trade",
+      "levant",
+      "differ",
+      "nubian",
+      "trade",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkauhor",
+      "kaiu",
+      "funerary",
+      "cult",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "city",
+      "ahmose",
+      "reestablish",
+      "egypt",
+      "capital",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mummy",
+      "rediscovered",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "wife",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "happen",
+      "nyuserre",
+      "ini",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "key",
+      "achievement",
+      "snefru",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "ascension",
+      "smooth",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "long",
+      "mentuhotep",
+      "ii",
+      "reign",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "se",
+      "festival",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "happen",
+      "userkaf",
+      "mortuary",
+      "temple",
+      "middle",
+      "kingdom",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "likely",
+      "redistribute",
+      "support",
+      "priesthood",
+      "tutankhamun",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "relationship",
+      "pharaoh",
+      "divine",
+      "amenemhet",
+      "iii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "unique",
+      "hatshepsut",
+      "royal",
+      "title",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkaure",
+      "bear",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "major",
+      "economic",
+      "activity",
+      "link",
+      "sekhmet",
+      "worship",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "great",
+      "pyramid",
+      "giza",
+      "ancient",
+      "history",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhat",
+      "non",
+      "-",
+      "royal",
+      "background",
+      "influence",
+      "approach",
+      "religious",
+      "practice",
+      "administrative",
+      "governance",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "estimate",
+      "date",
+      "narmer",
+      "death",
+      ",",
+      "record",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhat",
+      "build",
+      "temple",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "reign",
+      "influence",
+      "art",
+      "culture",
+      "ancient",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "limestone",
+      "step",
+      "pyramid",
+      "finely",
+      "polished",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "major",
+      "event",
+      "amenhotep",
+      "iii",
+      "reign",
+      "reaffirm",
+      "authority",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "shaft",
+      "tomb",
+      "dahshur",
+      "construct",
+      "hor",
+      "awibre",
+      "burial",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "horemheb",
+      "belong",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "recent",
+      "evidence",
+      "challenge",
+      "traditional",
+      "view",
+      "pepi",
+      "ii",
+      "father",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "association",
+      "osiris",
+      "influence",
+      "egyptian",
+      "religion",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "turin",
+      "canon",
+      "record",
+      "teti",
+      "reign",
+      "length",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "alignment",
+      "king",
+      "cult",
+      "divine",
+      "authority",
+      "benefit",
+      "state",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sobekhotep",
+      "v",
+      "contribute",
+      "cultural",
+      "landscape",
+      "time",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "focus",
+      "architectural",
+      "experimentation",
+      "begin",
+      "snefru",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pepi",
+      "ii",
+      "reign",
+      "mark",
+      "transition",
+      "first",
+      "intermediate",
+      "period",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "long",
+      "menkauhor",
+      "kaiu",
+      "rule",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "feature",
+      "distinguish",
+      "pyramid",
+      "hawara",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "explicitly",
+      "mention",
+      "sekhmet",
+      "economic",
+      "policy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "ascend",
+      "throne",
+      "young",
+      "age",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sobekhotep",
+      "v",
+      "worship",
+      "sobek",
+      "influence",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "claim",
+      "amenhotep",
+      "ii",
+      "athletic",
+      "ability",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "throne",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "settlement",
+      "senusret",
+      "ii",
+      "build",
+      "pyramid",
+      "worker",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "child",
+      "thutmose",
+      "iv",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "construction",
+      "project",
+      "ahmose",
+      "undertake",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mummy",
+      "move",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "type",
+      "construction",
+      "project",
+      "ahmose",
+      "undertake",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "benefit",
+      "navigable",
+      "canal",
+      "first",
+      "cataract",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "great",
+      "pyramid",
+      "reflect",
+      "economic",
+      "prosperity",
+      "khufu",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "kv",
+      "17",
+      "consider",
+      "special",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "pyramid",
+      "lisht",
+      "differ",
+      "father",
+      "amenemhat",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "function",
+      "amenemhet",
+      "iii",
+      "water",
+      "management",
+      "system",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "nature",
+      "amenemhat",
+      "military",
+      "achievement",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sobekhotep",
+      "v",
+      "legacy",
+      "characterize",
+      "context",
+      "ancient",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "expand",
+      "karnak",
+      "complex",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "agricultural",
+      "project",
+      "senusret",
+      "continue",
+      "father",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "legacy",
+      "senusret",
+      "iii",
+      "leave",
+      "term",
+      "religious",
+      "worship",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "secure",
+      "egypt",
+      "influence",
+      "asia",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mutnofret",
+      "spouse",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "economic",
+      "demand",
+      "merneptah",
+      "military",
+      "campaign",
+      "create",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhat",
+      "military",
+      "strategy",
+      "differ",
+      "late",
+      "first",
+      "intermediate",
+      "period",
+      "ruler",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "pepi",
+      "ii",
+      "belong",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "approach",
+      "trade",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "reign",
+      "influence",
+      "father",
+      ",",
+      "snefru",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "death",
+      "influence",
+      "succession",
+      "pepi",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "use",
+      "propaganda",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "reward",
+      "support",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "queen",
+      "kv14",
+      "build",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "famous",
+      "architectural",
+      "achievement",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "governance",
+      "reflect",
+      "broad",
+      "trend",
+      "old",
+      "kingdom",
+      "decline",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "consider",
+      "transitional",
+      "figure",
+      "egyptian",
+      "history",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhat",
+      "agricultural",
+      "development",
+      "faiyum",
+      "reflect",
+      "broad",
+      "economic",
+      "transformation",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "queen",
+      "khamerernebty",
+      "ii",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ancient",
+      "city",
+      "house",
+      "major",
+      "sekhmet",
+      "temple",
+      "call",
+      "taremu",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "great",
+      "pyramid",
+      "giza",
+      "reflect",
+      "khufu",
+      "legacy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "primary",
+      "material",
+      "mine",
+      "amenemhet",
+      "iii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "establish",
+      "botanical",
+      "garden",
+      "karnak",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "greek",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "long",
+      "build",
+      "great",
+      "pyramid",
+      "giza",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "great",
+      "sphinx",
+      "giza",
+      "locate",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "herakleopolitan",
+      "ruler",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "type",
+      "reform",
+      "amenhotep",
+      "ii",
+      "focus",
+      "instead",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "mutnofret",
+      "belong",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "unification",
+      "egypt",
+      "narmer",
+      "affect",
+      "local",
+      "governance",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "type",
+      "jewelry",
+      "discover",
+      "hor",
+      "awibre",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "diplomatic",
+      "relation",
+      "tutankhamun",
+      "reestablish",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "sekhmet",
+      "association",
+      "healing",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "celestial",
+      "element",
+      "feature",
+      "seti",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "advancement",
+      "construction",
+      "technique",
+      "occur",
+      "snefru",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "menkauhor",
+      "kaiu",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "snefru",
+      "conduct",
+      "raid",
+      "libyans",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "impact",
+      "amenhotep",
+      "ii",
+      "rule",
+      "late",
+      "egyptian",
+      "king",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "temple",
+      "feature",
+      "image",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "face",
+      "rebellion",
+      "nubia",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mutnofret",
+      "husband",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "reign",
+      "influence",
+      "future",
+      "pharaohs",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "cultural",
+      "expression",
+      "link",
+      "sobekhotep",
+      "v",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tall",
+      "survive",
+      "statue",
+      "khufu",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "one",
+      "confirm",
+      "child",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "naos",
+      "statue",
+      "find",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkaure",
+      "successor",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "characteristic",
+      "meidum",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "temple",
+      "ramesse",
+      "ii",
+      "build",
+      "restore",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "die",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "punt",
+      "expedition",
+      "record",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hor",
+      "awibre",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "speculate",
+      "menkauhor",
+      "kaiu",
+      "mother",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "outcome",
+      "mentuhotep",
+      "ii",
+      "campaign",
+      "herakleopolitan",
+      "ruler",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sekhmet",
+      "worship",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "depiction",
+      "narmer",
+      "battle",
+      "reflect",
+      "leadership",
+      "quality",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "primary",
+      "deity",
+      "worship",
+      "akhetaten",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "impact",
+      "snefru",
+      "building",
+      "project",
+      "workforce",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "believe",
+      "hor",
+      "awibre",
+      "daughter",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhat",
+      "trade",
+      "expansion",
+      "relate",
+      "military",
+      "strategy",
+      "levant",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "position",
+      "sekhemkare",
+      "likely",
+      "hold",
+      "menkaure",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "internal",
+      "conflict",
+      "impact",
+      "seti",
+      "ii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "conduct",
+      "campaign",
+      "nubia",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "turin",
+      "canon",
+      "propose",
+      "reign",
+      "length",
+      "senusret",
+      "ii",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "capital",
+      "senusret",
+      "develop",
+      "egypt",
+      "administrative",
+      "hub",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "ensure",
+      "stability",
+      "administration",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "role",
+      "temple",
+      "restoration",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "learn",
+      "ancient",
+      "egyptian",
+      "governance",
+      "khufu",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "merneptah",
+      "die",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "cultural",
+      "advancement",
+      "occur",
+      "djoser",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "manetho",
+      "suggest",
+      "khufu",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "impact",
+      "high",
+      "official",
+      "build",
+      "elaborate",
+      "tomb",
+      "teti",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "secure",
+      "egypt",
+      "border",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "material",
+      "likely",
+      "sekhmet",
+      "statue",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "succeed",
+      "merneptah",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "purpose",
+      "botanical",
+      "garden",
+      "karnak",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "early",
+      "threat",
+      "ramesse",
+      "ii",
+      "face",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "great",
+      "pyramid",
+      "reveal",
+      "khufu",
+      "vision",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "funerary",
+      "cult",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "teti",
+      "marriage",
+      "iput",
+      "play",
+      "rise",
+      "power",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "iii",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "accomplishment",
+      "long",
+      "-",
+      "term",
+      "impact",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "trade",
+      "ship",
+      "play",
+      "snefru",
+      "economy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "merneptah",
+      "stele",
+      "modern",
+      "time",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "block",
+      "construction",
+      "great",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "inclination",
+      "amenemhat",
+      "pyramid",
+      "lisht",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "resource",
+      "extract",
+      "senusret",
+      "ii",
+      "mining",
+      "expedition",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "historical",
+      "event",
+      "teti",
+      "reign",
+      "associate",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "commission",
+      "statue",
+      "sekhmet",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "balance",
+      "centralize",
+      "power",
+      "regional",
+      "governor",
+      "'",
+      "autonomy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "reinforce",
+      "king",
+      "divine",
+      "authority",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "akhenaten",
+      "presumably",
+      "bury",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "focus",
+      "temple",
+      "construction",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "djoser",
+      "reign",
+      "impact",
+      "social",
+      "structure",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "detail",
+      "ahmose",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "military",
+      "campaign",
+      "shape",
+      "legacy",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "teti",
+      "lineage",
+      "play",
+      "contradiction",
+      "surround",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pepi",
+      "ii",
+      "mother",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "ascend",
+      "throne",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "bear",
+      "prince",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "throne",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "mentuhotep",
+      "ii",
+      "title",
+      "sematawy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "uncertainty",
+      "snefru",
+      "lineage",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "succeed",
+      "amenemhet",
+      "iii",
+      ",",
+      "notable",
+      "successor",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkaure",
+      "daughter",
+      "?",
+      ",",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "unclear",
+      "mutnofret",
+      "role",
+      "royal",
+      "family",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "balance",
+      "military",
+      "campaign",
+      "domestic",
+      "stability",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "believe",
+      "tutankhamun",
+      "mother",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "suggest",
+      "mentuhotep",
+      "ii",
+      "campaign",
+      "canaan",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "feature",
+      "protect",
+      "senusret",
+      "ii",
+      "pyramid",
+      "water",
+      "damage",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tutankhamun",
+      "bury",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "effect",
+      "egypt",
+      "wealth",
+      "art",
+      "culture",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "merneptah",
+      "throne",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "royal",
+      "family",
+      "member",
+      "hold",
+      "administrative",
+      "position",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "iii",
+      "nubian",
+      "campaign",
+      "differ",
+      "early",
+      "12th",
+      "dynasty",
+      "policy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "specific",
+      "evidence",
+      "leg",
+      "fracture",
+      "find",
+      "tutankhamun",
+      "mummy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "child",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "religious",
+      "tradition",
+      "userkaf",
+      "establish",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "mutnofret",
+      "title",
+      "\"",
+      "king",
+      "daughter",
+      "\"",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "temple",
+      "ritual",
+      "play",
+      "mentuhotep",
+      "ii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "happen",
+      "hykso",
+      "avaris",
+      "fall",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "recognize",
+      "today",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "recognize",
+      "modern",
+      "history",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "nyuserre",
+      "ini",
+      "conflict",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "userkaf",
+      "pyramid",
+      "collapse",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "relationship",
+      "thutmose",
+      "iii",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "merneptah",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "reign",
+      "consider",
+      "golden",
+      "age",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "god",
+      "mortuary",
+      "temple",
+      "dedicate",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "debate",
+      "horemheb",
+      "succession",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "primary",
+      "deity",
+      "promote",
+      "amenemhat",
+      "religious",
+      "practice",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "djoser",
+      "belong",
+      ",",
+      "role",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "merneptah",
+      "consort",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "family",
+      "influence",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "deal",
+      "mitanni",
+      "kingdom",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hasty",
+      "embalming",
+      "teti",
+      "body",
+      "suggest",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "amon",
+      "priesthood",
+      "play",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "happen",
+      "userkaf",
+      "mortuary",
+      "temple",
+      "time",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "iv",
+      "mean",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "artifact",
+      "find",
+      "hor",
+      "awibre",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "religious",
+      "policy",
+      "reflect",
+      "political",
+      "strategy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "reign",
+      "benefit",
+      "construction",
+      "great",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "naming",
+      "daughter",
+      "mother",
+      "reveal",
+      "value",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "pyramid",
+      "complex",
+      "locate",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tutankhamun",
+      "wet",
+      "nurse",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sebek",
+      "-",
+      "khu",
+      "stele",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "promotion",
+      "amun",
+      "differ",
+      "father",
+      "religious",
+      "policy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "trade",
+      "policy",
+      "contribute",
+      "egypt",
+      "economic",
+      "stability",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "deity",
+      "akhenaten",
+      "promote",
+      "supreme",
+      "god",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "good",
+      "egypt",
+      "import",
+      "pepi",
+      "ii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "architectural",
+      "project",
+      "reflect",
+      "political",
+      "agenda",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhet",
+      "iii",
+      "architectural",
+      "project",
+      "reflect",
+      "advancement",
+      "engineering",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "diplomatic",
+      "strategy",
+      "amenhotep",
+      "ii",
+      "use",
+      "maintain",
+      "stability",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "merneptah",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "old",
+      "tutankhamun",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "archaeological",
+      "evidence",
+      "support",
+      "existence",
+      "senusret",
+      "iv",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "initiate",
+      "worship",
+      "aten",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "finance",
+      "military",
+      "campaign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sobekhotep",
+      "v",
+      "build",
+      "religious",
+      "structure",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhet",
+      "iii",
+      "trade",
+      "policy",
+      "influence",
+      "egypt",
+      "economy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "'",
+      "meni",
+      "'",
+      "imply",
+      "king",
+      "narmer",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhat",
+      "possible",
+      "nubian",
+      "ancestry",
+      "mother",
+      "influence",
+      "policy",
+      "nubia",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "khafre",
+      "father",
+      ",",
+      "khufu",
+      ",",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "health",
+      "condition",
+      "involve",
+      "bone",
+      "necrosis",
+      "tutankhamun",
+      "suffer",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "challenge",
+      "senusret",
+      "iii",
+      "face",
+      "nomarch",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "happen",
+      "offering",
+      "pepi",
+      "ii",
+      "statue",
+      "temple",
+      "osiris",
+      "abydo",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "decentralization",
+      "power",
+      "teti",
+      "reign",
+      "reveal",
+      "old",
+      "kingdom",
+      "decline",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "age",
+      "amenhotep",
+      "ii",
+      "likely",
+      "ascend",
+      "throne",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "city",
+      "-",
+      "state",
+      "canaan",
+      "seti",
+      "battle",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "conduct",
+      "military",
+      "campaign",
+      "nubia",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "long",
+      "khufu",
+      "reign",
+      "estimate",
+      "last",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "temple",
+      "akhenaten",
+      "commission",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "wife",
+      "influence",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "parent",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "ii",
+      "throne",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "wife",
+      "akhenaten",
+      "suggest",
+      "rule",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "two",
+      "khafre",
+      "son",
+      "."
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pharaoh",
+      "maintain",
+      "control",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "iii",
+      "reign",
+      "influence",
+      "subsequent",
+      "ruler",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "snefru",
+      "manage",
+      "labor",
+      "force",
+      "building",
+      "project",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "age",
+      "amenhotep",
+      "iii",
+      "king",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "permanently",
+      "control",
+      "kadesh",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "notable",
+      "statue",
+      "khufu",
+      "find",
+      "abydo",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "support",
+      "coregency",
+      "senusret",
+      "iii",
+      "amenemhat",
+      "iii",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "seti",
+      "belong",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "mansion",
+      "benben",
+      "karnak",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "applicable",
+      "sekhmet",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "position",
+      "menkaure",
+      "brother",
+      "hold",
+      "administration",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "narmer",
+      "reign",
+      "contribute",
+      "creation",
+      "national",
+      "identity",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "snefru",
+      "reign",
+      "affect",
+      "perception",
+      "pharaohs",
+      "egyptian",
+      "culture",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "district",
+      "egypt",
+      "divide",
+      "senusret",
+      "iii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "legal",
+      "reform",
+      "contribute",
+      "egypt",
+      "stability",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pharaoh",
+      "reign",
+      "seti",
+      "work",
+      "recover",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "great",
+      "pyramid",
+      "contribute",
+      "khufu",
+      "legacy",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pharaoh",
+      "seti",
+      "ii",
+      "respond",
+      "amenmesse",
+      "rebellion",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "strategy",
+      "hatshepsut",
+      "use",
+      "legitimize",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "support",
+      "amenemhet",
+      "iii",
+      "engagement",
+      "diplomatic",
+      "relation",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "consort",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "serve",
+      "regent",
+      "pepi",
+      "ii",
+      "early",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "religious",
+      "practice",
+      "seti",
+      "ii",
+      "continue",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "foreign",
+      "power",
+      "amenhotep",
+      "iii",
+      "establish",
+      "trade",
+      "relation",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "royal",
+      "tomb",
+      "amarna",
+      "complete",
+      "nefertiti",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "queen",
+      "rekhetre",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "pharaoh",
+      "belong",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "celebrate",
+      "long",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "valley",
+      "temple",
+      "menkaure",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "key",
+      "characteristic",
+      "thutmose",
+      "iii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "mutnofret",
+      "connection",
+      "goddess",
+      "mut",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "resource",
+      "senusret",
+      "iii",
+      "access",
+      "trade",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhet",
+      "iii",
+      "reign",
+      "influence",
+      "development",
+      "administrative",
+      "practice",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "djoser",
+      "reign",
+      "prepare",
+      "grandeur",
+      "later",
+      "period",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "challenge",
+      "seti",
+      "ii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "khufu",
+      "belong",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "merneptah",
+      "stele",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "tomb",
+      "contain",
+      "elaborate",
+      "treasure",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "action",
+      "seti",
+      "ii",
+      "defeat",
+      "rival",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "one",
+      "version",
+      "myth",
+      ",",
+      "happen",
+      "sekhmet",
+      "trick",
+      "beer",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "modern",
+      "significance",
+      "thutmose",
+      "iii",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hatshepsut",
+      "ensure",
+      "internal",
+      "stability",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "build",
+      "new",
+      "sanctuary",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "tutankhamun",
+      "tomb",
+      "discovery",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sun",
+      "god",
+      "imagery",
+      "important",
+      "thutmose",
+      "iii",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "important",
+      "artifact",
+      "find",
+      "hor",
+      "awibre",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "neferefre",
+      "mother",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "teti",
+      "pyramid",
+      "complex",
+      "saqqara",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "diplomacy",
+      "play",
+      "seti",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "naos",
+      ",",
+      "significant",
+      "hor",
+      "awibre",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "challenge",
+      "khufu",
+      "face",
+      "construct",
+      "great",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "military",
+      "expedition",
+      "sinai",
+      "peninsula",
+      "significant",
+      "djoser",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "likely",
+      "guide",
+      "tutankhamun",
+      "reign",
+      "young",
+      "age",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "deity",
+      "amenhotep",
+      "ii",
+      "primarily",
+      "dedicate",
+      "religious",
+      "work",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "reign",
+      "set",
+      "stage",
+      "old",
+      "kingdom",
+      "cultural",
+      "development",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "mummy",
+      "treat",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "architectural",
+      "component",
+      "include",
+      "amenemhat",
+      "pyramid",
+      "complex",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "external",
+      "threat",
+      "ruler",
+      "successfully",
+      "defend",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "snefru",
+      "military",
+      "strategy",
+      "contribute",
+      "construction",
+      "project",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "thebe",
+      "ahmose",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pepi",
+      "ii",
+      "military",
+      "campaign",
+      "reflect",
+      "challenge",
+      "maintain",
+      "egypt",
+      "foreign",
+      "policy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hor",
+      "awibre",
+      "burial",
+      "significant",
+      "despite",
+      "brief",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "art",
+      "play",
+      "ramesse",
+      "ii",
+      "monument",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkaure",
+      "father",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "recognize",
+      "modern",
+      "time",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "mother",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "title",
+      "nyuserre",
+      "ini",
+      "know",
+      "popular",
+      "cult",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "reference",
+      "deity",
+      "find",
+      "inscription",
+      "valley",
+      "temple",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "two",
+      "child",
+      "seti",
+      "ii",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mutnofret",
+      "relationship",
+      "ahmose",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "credit",
+      "create",
+      "iconic",
+      "bust",
+      "nefertiti",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khufu",
+      "reputation",
+      "describe",
+      "herodotus",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "ii",
+      "know",
+      "construct",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sekhmet",
+      "role",
+      "egyptian",
+      "mythology",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "challenge",
+      "pepi",
+      "ii",
+      "face",
+      "maintain",
+      "central",
+      "authority",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "economic",
+      "impact",
+      "amenemhet",
+      "iii",
+      "mining",
+      "operation",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "pyramid",
+      "text",
+      "pepi",
+      "ii",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "excavate",
+      "horemheb",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "understand",
+      "economy",
+      "snefru",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sobekhotep",
+      "v",
+      "conduct",
+      "military",
+      "campaign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "time",
+      "period",
+      "hatshepsut",
+      "rule",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "lasting",
+      "effect",
+      "userkaf",
+      "promotion",
+      "ra",
+      "worship",
+      "egyptian",
+      "society",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "religious",
+      "advancement",
+      "occur",
+      "djoser",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "cultural",
+      "theme",
+      "emerge",
+      "sobekhotep",
+      "v",
+      "contribution",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkauhor",
+      "kaiu",
+      "contribute",
+      "egypt",
+      "cultural",
+      "political",
+      "stability",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "religious",
+      "reform",
+      "impact",
+      "priesthood",
+      "memphis",
+      "heliopoli",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "one",
+      "amenhotep",
+      "iii",
+      "large",
+      "building",
+      "project",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "god",
+      "seti",
+      "ii",
+      "honor",
+      "religious",
+      "practice",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "deity",
+      "cult",
+      "tutankhamun",
+      "commission",
+      "new",
+      "statue",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "god",
+      "senusret",
+      "ii",
+      "promote",
+      "faiyum",
+      "region",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "mummy",
+      "find",
+      "intact",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "kingdom",
+      "700",
+      "+",
+      "sekhmet",
+      "statue",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "nubian",
+      "campaign",
+      "important",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "unclear",
+      "amenhotep",
+      "ii",
+      "co",
+      "-",
+      "regency",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "god",
+      "senusret",
+      "iii",
+      "funerary",
+      "complex",
+      "abydo",
+      "align",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sekhmet",
+      "myth",
+      "impact",
+      "religious",
+      "practice",
+      "cultural",
+      "one",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "archaeology",
+      "help",
+      "uncover",
+      "detail",
+      "senusret",
+      "iv",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "improve",
+      "snefru",
+      "rule",
+      "allow",
+      "large",
+      "-",
+      "scale",
+      "pyramid",
+      "construction",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tutankhamun",
+      "carry",
+      "military",
+      "campaign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "specific",
+      "monument",
+      "attribute",
+      "sobekhotep",
+      "v",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "long",
+      "neferefre",
+      "mortuary",
+      "cult",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "throne",
+      "meaning",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "jubilee",
+      "chapel",
+      "karnak",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "diplomatic",
+      "outcome",
+      "kadesh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pharaoh",
+      "legitimacy",
+      "reinforce",
+      "mutnofret",
+      "ancestry",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hor",
+      "awibre",
+      "recognize",
+      "modern",
+      "history",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "limit",
+      "nomarchs",
+      "'",
+      "autonomy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "way",
+      "sobekhotep",
+      "v",
+      "influence",
+      "architecture",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "deity",
+      "thutmose",
+      "iii",
+      "prominently",
+      "honor",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "commodity",
+      "exchange",
+      "amenhotep",
+      "iii",
+      "trade",
+      "network",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "ensure",
+      "loyalty",
+      "foreign",
+      "ruler",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "challenge",
+      "amenemhet",
+      "iii",
+      "face",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "trade",
+      "play",
+      "support",
+      "khufu",
+      "construction",
+      "project",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "location",
+      "house",
+      "akhenaten",
+      "temple",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pepi",
+      "ii",
+      "throne",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "legacy",
+      "preserve",
+      "today",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "stela",
+      "find",
+      "ramesseum",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "participant",
+      "imitate",
+      "sekhmet",
+      "myth",
+      "festival",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "discover",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "major",
+      "religious",
+      "reform",
+      "akhenaten",
+      "introduce",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "two",
+      "region",
+      "nyuserre",
+      "ini",
+      "mining",
+      "quarry",
+      "expedition",
+      "target",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tutankhamun",
+      "intend",
+      "royal",
+      "tomb",
+      "unfinishe",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "ensure",
+      "stability",
+      "conquered",
+      "territory",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "social",
+      "reform",
+      "seti",
+      "ii",
+      "introduce",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "architectural",
+      "project",
+      "reflect",
+      "domestic",
+      "-",
+      "focused",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "suggest",
+      "tension",
+      "senusret",
+      "co",
+      "-",
+      "regency",
+      "amenemhat",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "white",
+      "chapel",
+      "influence",
+      "later",
+      "middle",
+      "kingdom",
+      "architecture",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "maintain",
+      "relation",
+      "hittite",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "achieve",
+      "third",
+      "syrian",
+      "campaign",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "narmer",
+      "palette",
+      "context",
+      "ancient",
+      "art",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "approximate",
+      "age",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "information",
+      "text",
+      "khafre",
+      "die",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "limited",
+      "information",
+      "sobekhotep",
+      "v",
+      "affect",
+      "historical",
+      "interpretation",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "introduce",
+      "major",
+      "social",
+      "reform",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "start",
+      "karnak",
+      "hypostyle",
+      "hall",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "group",
+      "invader",
+      "defeat",
+      "merneptah",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "purpose",
+      "burial",
+      "shaft",
+      "step",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "explicitly",
+      "mention",
+      "mutnofret",
+      "social",
+      "reform",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "administrative",
+      "strategy",
+      "amenemhat",
+      "employ",
+      "transform",
+      "egypt",
+      "governance",
+      "model",
+      "first",
+      "intermediate",
+      "period",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "mortuary",
+      "temple",
+      "depiction",
+      "blur",
+      "line",
+      "divine",
+      "mortal",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "health",
+      "problem",
+      "pharaoh",
+      "suffer",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "choose",
+      "el",
+      "-",
+      "lahun",
+      "site",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "implication",
+      "narmer",
+      "depiction",
+      "royal",
+      "iconography",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tutankhamun",
+      "royal",
+      "court",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "queen",
+      "ahmose",
+      "lack",
+      "king",
+      "daughter",
+      "title",
+      "significant",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "teti",
+      "marriage",
+      "iput",
+      "help",
+      "secure",
+      "legitimacy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hor",
+      "awibre",
+      "burial",
+      "site",
+      "differ",
+      "traditional",
+      "royal",
+      "burial",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ay",
+      "nominate",
+      "successor",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "ii",
+      "consort",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "year",
+      "manetho",
+      "claim",
+      "khafre",
+      "rule",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "different",
+      "account",
+      "amenemhat",
+      "rise",
+      "power",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "temple",
+      "play",
+      "amenemhat",
+      "broad",
+      "political",
+      "communication",
+      "strategy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "merneptah",
+      "stele",
+      "describe",
+      "israel",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "parent",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "statue",
+      "find",
+      "wadjmose",
+      "chapel",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "thebe",
+      "play",
+      "senusret",
+      "iv",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "djoser",
+      "reign",
+      "likely",
+      "impact",
+      "social",
+      "organization",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "mother",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tale",
+      "king",
+      "neferkare",
+      "general",
+      "sasenet",
+      "imply",
+      "pepi",
+      "ii",
+      "personal",
+      "life",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "snefru",
+      "architectural",
+      "innovation",
+      "influence",
+      "later",
+      "construction",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "worship",
+      "amun",
+      "play",
+      "state",
+      "-",
+      "sponsor",
+      "religious",
+      "practice",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "religious",
+      "text",
+      "depict",
+      "kv",
+      "17",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "major",
+      "period",
+      "egyptian",
+      "history",
+      "begin",
+      "ahmose",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "suggest",
+      "senusret",
+      "iv",
+      "belong",
+      "late",
+      "13th",
+      "dynasty",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "suggest",
+      "khufu",
+      "wise",
+      "ruler",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "neferefre",
+      "pyramid",
+      "leave",
+      "unfinishe",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "design",
+      "neferefre",
+      "modify",
+      "pyramid",
+      "symbolize",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "discuss",
+      "importance",
+      "funerary",
+      "practice",
+      "snefru",
+      "time",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "use",
+      "art",
+      "strengthen",
+      "image",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "god",
+      "senusret",
+      "ii",
+      "promote",
+      "faiyum",
+      "region",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "historical",
+      "significance",
+      "ahmose",
+      "expulsion",
+      "hykso",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "recapture",
+      "memphis",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pyramid",
+      "text",
+      "teti",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "shift",
+      "focus",
+      "occur",
+      "akhenaten",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "describe",
+      "architectural",
+      "evolution",
+      "step",
+      "pyramid",
+      "initial",
+      "design",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "establish",
+      "new",
+      "religious",
+      "tradition",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "abu",
+      "simbel",
+      "temple",
+      ",",
+      "dedicate",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhat",
+      "economic",
+      "policy",
+      "impact",
+      "agricultural",
+      "development",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "father",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mutnofret",
+      "mean",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "vizi",
+      "play",
+      "manage",
+      "snefru",
+      "extensive",
+      "estate",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "temple",
+      "sanctuarie",
+      "important",
+      "amenhotep",
+      "ii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "succeed",
+      "senusret",
+      "pharaoh",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "amenhotep",
+      "ii",
+      "receive",
+      "gift",
+      "mitanni",
+      ",",
+      "babylon",
+      ",",
+      "hittite",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pepi",
+      "ii",
+      "reign",
+      "tell",
+      "relationship",
+      "economic",
+      "stability",
+      "political",
+      "power",
+      "ancient",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "come",
+      "power",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "economic",
+      "policy",
+      "stabilize",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "aspect",
+      "sekhmet",
+      "emphasize",
+      "museum",
+      "collection",
+      "today",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ramesse",
+      "ii",
+      "achieve",
+      "nubia",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "measure",
+      "horemheb",
+      "enact",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "suggest",
+      "khufu",
+      "advanced",
+      "engineering",
+      "knowledge",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "controversy",
+      "pepi",
+      "ii",
+      "father",
+      "identity",
+      "reveal",
+      "6th",
+      "dynasty",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "contradiction",
+      "exist",
+      "neferefre",
+      "successor",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "egyptian",
+      "art",
+      "feature",
+      "emphasize",
+      "akhenaten",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "focus",
+      "sobek",
+      "worship",
+      "faiyum",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "tomb",
+      "warrior",
+      "deir",
+      "el",
+      "-",
+      "bahari",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "characterize",
+      "political",
+      "climate",
+      "sobekhotep",
+      "v",
+      "time",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "religious",
+      "practice",
+      "merneptah",
+      "continue",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "succeed",
+      "mentuhotep",
+      "ii",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "horemheb",
+      "implement",
+      "stabilize",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "ahmose",
+      "expand",
+      "military",
+      "campaign",
+      "nubia",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "mentuhotep",
+      "ii",
+      "religious",
+      "practice",
+      "reflect",
+      "political",
+      "goal",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "snefru",
+      "child",
+      "play",
+      "legacy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "key",
+      "challenge",
+      "construct",
+      "labyrinth",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkaure",
+      "pyramid",
+      "compare",
+      "size",
+      "pyramid",
+      "giza",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "erect",
+      "two",
+      "red",
+      "granite",
+      "obelisk",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "type",
+      "settlement",
+      "senusret",
+      "ii",
+      "establish",
+      "pyramid",
+      "worker",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "mentuhotep",
+      "ii",
+      "mother",
+      ",",
+      "queen",
+      "iah",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "god",
+      "seti",
+      "ii",
+      "honor",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenemhet",
+      "iii",
+      "address",
+      "need",
+      "security",
+      "mining",
+      "operation",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "primary",
+      "purpose",
+      "mentuhotep",
+      "ii",
+      "trade",
+      "expansion",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkaure",
+      "connect",
+      "great",
+      "pyramid",
+      "giza",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "role",
+      "mining",
+      "turquoise",
+      "play",
+      "amenemhet",
+      "iii",
+      "economy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "abusir",
+      "papyri",
+      "reveal",
+      "userkaf",
+      "sun",
+      "temple",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "event",
+      "mark",
+      "end",
+      "mentuhotep",
+      "ii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "come",
+      "power",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "happen",
+      "hatshepsut",
+      "monument",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "amenhotep",
+      "ii",
+      "mortuary",
+      "temple",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sekhmet",
+      "sibling",
+      ",",
+      "form",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "economic",
+      "significance",
+      "mentuhotep",
+      "ii",
+      "mining",
+      "expedition",
+      "wadi",
+      "hammamat",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "integrate",
+      "religion",
+      "governance",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "se",
+      "festival",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "term",
+      "'",
+      "old",
+      "kingdom",
+      "'",
+      "refer",
+      "ancient",
+      "egyptian",
+      "history",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "succeed",
+      "djoser",
+      "death",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "iii",
+      "vassal",
+      "state",
+      "egyptian",
+      "control",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "unique",
+      "construction",
+      "technique",
+      "senusret",
+      "ii",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "uncertain",
+      "amenemhat",
+      "coregency",
+      "senusret",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "two",
+      "famous",
+      "son",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "khafre",
+      "significant",
+      "contribution",
+      "civilization",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "main",
+      "agricultural",
+      "benefit",
+      "faiyum",
+      "irrigation",
+      "project",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "action",
+      "senusret",
+      "father",
+      "assassination",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "water",
+      "management",
+      "system",
+      "impact",
+      "egypt",
+      "economy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "great",
+      "sphinx",
+      "depict",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "consider",
+      "key",
+      "figure",
+      "ramesside",
+      "history",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "archaeologist",
+      "find",
+      "inside",
+      "neferefre",
+      "tomb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "ii",
+      "domestic",
+      "focus",
+      "shape",
+      "middle",
+      "kingdom",
+      "legacy",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "architectural",
+      "feature",
+      "distinguish",
+      "mentuhotep",
+      "ii",
+      "mortuary",
+      "temple",
+      "old",
+      "kingdom",
+      "pyramid",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "dynasty",
+      "amenemhat",
+      "source",
+      "stone",
+      "pyramid",
+      "construction",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "neferhotep",
+      "relation",
+      "paneb",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hor",
+      "awibre",
+      "historically",
+      "significant",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "religious",
+      "structure",
+      "expand",
+      "devotion",
+      "amon",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "architectural",
+      "style",
+      "step",
+      "pyramid",
+      "set",
+      "precedent",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "horemheb",
+      "appoint",
+      "successor",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "uncertainty",
+      "sobekhotep",
+      "v",
+      "achievement",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "menkauhor",
+      "kaiu",
+      "bury",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "sobekhotep",
+      "v",
+      "reign",
+      "compare",
+      "prominent",
+      "pharaohs",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "royal",
+      "court",
+      "move",
+      "tutankhamun",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "theory",
+      "exist",
+      "nefertiti",
+      "burial",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "scholar",
+      "debate",
+      "ramesse",
+      "ii",
+      "red",
+      "hair",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "enemy",
+      "soldier",
+      "merneptah",
+      "claim",
+      "kill",
+      "libyan",
+      "campaign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "thutmose",
+      "iii",
+      "sole",
+      "ruler",
+      "egypt",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "two",
+      "oppose",
+      "role",
+      "sekhmet",
+      "play",
+      "egyptian",
+      "society",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "tutankhamun",
+      "original",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "amenhotep",
+      "ii",
+      "demonstrate",
+      "devotion",
+      "amun",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "historical",
+      "event",
+      "associate",
+      "sekhmet",
+      "worship",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "pharaoh",
+      "reign",
+      "feature",
+      "artistic",
+      "record",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "administration",
+      "change",
+      "senusret",
+      "iii",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "merneptah",
+      "construct",
+      "memphis",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "evidence",
+      "suggest",
+      "amenemhet",
+      "iii",
+      "promote",
+      "religious",
+      "practice",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "event",
+      "white",
+      "chapel",
+      "karnak",
+      "commemorate",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "battle",
+      "scene",
+      "seti",
+      "commission",
+      "karnak",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "itjtawy",
+      "development",
+      "crucial",
+      "senusret",
+      "governance",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "hor",
+      "awibre",
+      "burial",
+      "site",
+      "locate",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "seti",
+      "die",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "point",
+      "reign",
+      "senusret",
+      "co",
+      "-",
+      "regent",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "major",
+      "city",
+      "akhenaten",
+      "abandon",
+      "capital",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "explicitly",
+      "mention",
+      "ramesse",
+      "ii",
+      "economic",
+      "policy",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "significance",
+      "transition",
+      "amarna",
+      "period",
+      "traditional",
+      "practice",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "region",
+      "amenmesse",
+      "control",
+      "seti",
+      "ii",
+      "reign",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "discuss",
+      "role",
+      "vizier",
+      "snefru",
+      "administration",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-PHARAOH",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "senusret",
+      "iii",
+      "contribute",
+      "cultural",
+      "advancement",
+      "?"
+    ],
+    "tags": [
+      "B-PHARAOH",
+      "I-PHARAOH",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  }
+]

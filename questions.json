@@ -27,28 +27,10 @@
         "end": 36
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Herodotus's account",
         "start": 11,
         "end": 29,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "What does the Palermo Stone reveal about Narmer's position in the Egyptian monarchy?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Narmer",
-        "start": 47,
-        "end": 53
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "Palermo Stone",
-        "start": 14,
-        "end": 27,
         "parent": "PHARAOH"
       }
     ]
@@ -223,24 +205,6 @@
         "value": "transition in ancient history",
         "start": 32,
         "end": 60,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "How does the absence of contemporary archaeological evidence for Menes affect historical interpretations?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Menes",
-        "start": 63,
-        "end": 68
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "absence of contemporary archaeological evidence",
-        "start": 11,
-        "end": 56,
         "parent": "PHARAOH"
       }
     ]
@@ -558,7 +522,7 @@
       },
       {
         "entity": "SOCIAL_REFORMS",
-        "value": "roles of women in society",
+        "value": "society",
         "start": 35,
         "end": 60,
         "parent": "PHARAOH"
@@ -1057,8 +1021,8 @@
         "end": 36
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "evidence",
+        "entity": "PERSONAL_DETAILS",
+        "value": "Khasekhemwy",
         "start": 37,
         "end": 48,
         "parent": "PHARAOH"
@@ -1339,13 +1303,6 @@
         "start": 12,
         "end": 27,
         "parent": "PHARAOH"
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "uncertain",
-        "start": 12,
-        "end": 27,
-        "parent": "PHARAOH"
       }
     ]
   },
@@ -1474,7 +1431,7 @@
         "end": 66
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "DEATH",
         "value": "burial seals at Khasekhemwy's tomb",
         "start": 20,
         "end": 55,
@@ -2156,6 +2113,13 @@
         "start": 20,
         "end": 41,
         "parent": "PHARAOH"
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "family",
+        "start": 20,
+        "end": 41,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -2358,13 +2322,6 @@
       {
         "entity": "PERSONAL_DETAILS",
         "value": "lineage",
-        "start": 28,
-        "end": 36,
-        "parent": "PHARAOH"
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "uncertainty",
         "start": 28,
         "end": 36,
         "parent": "PHARAOH"
@@ -2863,7 +2820,7 @@
       },
       {
         "entity": "LEGACY",
-        "value": "portrayed in later historical texts",
+        "value": "historical texts",
         "start": 25,
         "end": 56,
         "parent": "PHARAOH"
@@ -2988,7 +2945,7 @@
         "end": 17
       },
       {
-        "entity": "SOCIAL_REFORMS",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "development of Egyptian art",
         "start": 28,
         "end": 54,
@@ -3738,12 +3695,6 @@
         "value": "advanced engineering knowledge",
         "start": 32,
         "end": 62
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "evidence",
-        "start": 5,
-        "end": 13
       }
     ]
   },
@@ -7841,8 +7792,8 @@
         "end": 49
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "Turin Canon",
+        "entity": "PERSONAL_DETAILS",
+        "value": "reign length",
         "start": 18,
         "end": 30,
         "parent": "PHARAOH"
@@ -7859,7 +7810,7 @@
         "end": 54
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "length of reign",
         "start": 35,
         "end": 50,
@@ -7877,7 +7828,7 @@
         "end": 50
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Manetho's account",
         "start": 14,
         "end": 30,
@@ -7895,7 +7846,7 @@
         "end": 28
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "lineage",
         "start": 29,
         "end": 36,
@@ -7919,7 +7870,7 @@
         "end": 31
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "legitimize claim to the throne",
         "start": 32,
         "end": 59,
@@ -8009,7 +7960,7 @@
         "end": 22
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "lineage",
         "start": 23,
         "end": 30,
@@ -8055,13 +8006,6 @@
         "value": "death",
         "start": 14,
         "end": 19,
-        "parent": "PHARAOH"
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "contradictions",
-        "start": 24,
-        "end": 38,
         "parent": "PHARAOH"
       }
     ]
@@ -8961,6 +8905,12 @@
         "end": 40
       },
       {
+        "entity": "ECONOMIC_POLICIES",
+        "value": "economic state",
+        "start": 22,
+        "end": 44
+      },
+      {
         "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "pyramid",
         "start": 41,
@@ -9635,8 +9585,8 @@
         "end": 40
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "controversy",
+        "entity": "PERSONAL_DETAILS",
+        "value": "reign length",
         "start": 11,
         "end": 22
       }
@@ -9652,8 +9602,8 @@
         "end": 41
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "traditionally thought",
+        "entity": "PERSONAL_DETAILS",
+        "value": "father",
         "start": 7,
         "end": 28
       }
@@ -9669,8 +9619,8 @@
         "end": 55
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "recent evidence",
+        "entity": "PERSONAL_DETAILS",
+        "value": "father",
         "start": 5,
         "end": 20
       }
@@ -9686,8 +9636,8 @@
         "end": 77
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "imply",
+        "entity": "PERSONAL_DETAILS",
+        "value": "Neferkare",
         "start": 62,
         "end": 67
       }
@@ -9703,8 +9653,8 @@
         "end": 45
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "controversy",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "pyramid construction",
         "start": 11,
         "end": 22
       }
@@ -9720,8 +9670,8 @@
         "end": 32
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "debate",
+        "entity": "PERSONAL_DETAILS",
+        "value": "father",
         "start": 11,
         "end": 17
       }
@@ -9737,8 +9687,8 @@
         "end": 34
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "debate",
+        "entity": "PERSONAL_DETAILS",
+        "value": "reign length impact our understanding of his rule",
         "start": 13,
         "end": 19
       }
@@ -9754,8 +9704,8 @@
         "end": 42
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "controversy",
+        "entity": "PERSONAL_DETAILS",
+        "value": "father's identity reveal about the 6th Dynasty",
         "start": 14,
         "end": 25
       }
@@ -10613,6 +10563,11 @@
         "value": "trade with Nubia",
         "start": 23,
         "end": 39
+      },{
+        "entity": "ECONOMIC_POLICIES",
+        "value": "economy",
+        "start": 23,
+        "end": 39
       }
     ]
   },
@@ -11365,12 +11320,6 @@
         "value": "reign length",
         "start": 61,
         "end": 73
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "debate",
-        "start": 30,
-        "end": 36
       }
     ]
   },
@@ -11388,12 +11337,6 @@
         "value": "Nubian ancestry",
         "start": 51,
         "end": 66
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "debate",
-        "start": 14,
-        "end": 20
       }
     ]
   },
@@ -11446,12 +11389,6 @@
         "value": "son",
         "start": 70,
         "end": 73
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "possible coregency",
-        "start": 22,
-        "end": 39
       }
     ]
   },
@@ -13405,7 +13342,7 @@
         "end": 60
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "rise to power",
         "start": 63,
         "end": 76
@@ -13491,8 +13428,8 @@
     "entities": [
       { "entity": "PHARAOH", "value": "Amenemhat I", "start": 38, "end": 49 },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "different accounts",
+        "entity": "PERSONAL_DETAILS",
+        "value": "rose to power",
         "start": 9,
         "end": 27
       }
@@ -13541,34 +13478,10 @@
     "entities": [
       { "entity": "PHARAOH", "value": "Amenemhat I", "start": 37, "end": 48 },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "transition to power",
         "start": 50,
         "end": 68
-      }
-    ]
-  },
-  {
-    "text": "What historical sources provide information about Amenemhat I's rise to power?",
-    "entities": [
-      { "entity": "PHARAOH", "value": "Amenemhat I", "start": 50, "end": 61 },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "historical sources",
-        "start": 5,
-        "end": 24
-      }
-    ]
-  },
-  {
-    "text": "What are the different interpretations of Amenemhat I's political ascension?",
-    "entities": [
-      { "entity": "PHARAOH", "value": "Amenemhat I", "start": 40, "end": 51 },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "different interpretations",
-        "start": 13,
-        "end": 38
       }
     ]
   },
@@ -13577,7 +13490,7 @@
     "entities": [
       { "entity": "PHARAOH", "value": "Amenemhat I", "start": 44, "end": 55 },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "family lineage",
         "start": 57,
         "end": 71
@@ -15404,8 +15317,8 @@
         "end": 44
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "controversy",
+        "entity": "PERSONAL_DETAILS",
+        "value": "rise to power",
         "start": 13,
         "end": 24
       }
@@ -15495,7 +15408,7 @@
         "end": 48
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "co-regency",
         "start": 49,
         "end": 59
@@ -15505,12 +15418,6 @@
         "value": "Amenemhat I",
         "start": 64,
         "end": 76
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "evidence suggests",
-        "start": 5,
-        "end": 22
       }
     ]
   },
@@ -15541,7 +15448,7 @@
         "end": 38
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "co-regency",
         "start": 39,
         "end": 49
@@ -15551,12 +15458,6 @@
         "value": "Amenemhat II",
         "start": 54,
         "end": 67
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "debated",
-        "start": 70,
-        "end": 77
       }
     ]
   },
@@ -15818,12 +15719,6 @@
         "value": "co-ruled with his father",
         "start": 44,
         "end": 66
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "evidence suggests",
-        "start": 5,
-        "end": 22
       }
     ]
   },
@@ -17303,23 +17198,6 @@
     ]
   },
   {
-    "text": "What is the highest attested regnal year for Senusret II?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Senusret II",
-        "start": 39,
-        "end": 50
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "highest attested regnal year",
-        "start": 12,
-        "end": 37
-      }
-    ]
-  },
-  {
     "text": "What is the Turin Canon's proposed reign length for Senusret II?",
     "entities": [
       {
@@ -17329,7 +17207,7 @@
         "end": 58
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Turin Canon's proposed reign length",
         "start": 12,
         "end": 44
@@ -17352,8 +17230,8 @@
         "end": 80
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "evidence suggests a possible co-regency",
+        "entity": "PERSONAL_DETAILS",
+        "value": "co-regency",
         "start": 5,
         "end": 43
       }
@@ -17363,7 +17241,7 @@
     "text": "Which scholar rejects the idea of co-regencies in the 12th Dynasty?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "co-regencies in the 12th Dynasty",
         "start": 29,
         "end": 60
@@ -17386,7 +17264,7 @@
         "end": 73
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "artifact suggests a co-regency",
         "start": 5,
         "end": 37
@@ -17862,14 +17740,8 @@
         "end": 62
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "coregency",
-        "start": 11,
-        "end": 29
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "evidence",
         "start": 11,
         "end": 29
       }
@@ -18919,7 +18791,7 @@
         "end": 67
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "evidence supports the coregency",
         "start": 54,
         "end": 67
@@ -19030,6 +18902,11 @@
         "value": "water management systems",
         "start": 8,
         "end": 32
+      },{
+        "entity": "ECONOMIC_POLICIES",
+        "value": "impact Egypt's economy",
+        "start": 23,
+        "end": 39
       }
     ]
   },
@@ -20826,23 +20703,6 @@
     ]
   },
   {
-    "text": "What debates exist among historians regarding Senusret IV?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Senusret IV",
-        "start": 44,
-        "end": 55
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "historian debates",
-        "start": 19,
-        "end": 36
-      }
-    ]
-  },
-  {
     "text": "What is the significance of the late Second Intermediate Period?",
     "entities": [
       {
@@ -20857,7 +20717,7 @@
     "text": "What are the key characteristics of the 13th Dynasty?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "13th Dynasty",
         "start": 35,
         "end": 47
@@ -22063,7 +21923,7 @@
         "end": 54
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "difficulty determining reign dates",
         "start": 4,
         "end": 41
@@ -22084,23 +21944,6 @@
         "value": "cultural landscape",
         "start": 22,
         "end": 39
-      }
-    ]
-  },
-  {
-    "text": "How does the text highlight the scarcity of records about Sobekhotep V?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Sobekhotep V",
-        "start": 45,
-        "end": 57
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "scarcity of records",
-        "start": 20,
-        "end": 37
       }
     ]
   },
@@ -23070,12 +22913,6 @@
         "value": "historical records",
         "start": 15,
         "end": 48
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "contradictions",
-        "start": 15,
-        "end": 48
       }
     ]
   },
@@ -23087,12 +22924,6 @@
         "value": "Sobekhotep V",
         "start": 36,
         "end": 48
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "uncertainty",
-        "start": 15,
-        "end": 43
       }
     ]
   },
@@ -23987,8 +23818,8 @@
         "end": 47
       },
       {
-        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
-        "value": "tomb artifacts",
+        "entity": "DEATH",
+        "value": "tomb",
         "start": 48,
         "end": 61
       }
@@ -24005,7 +23836,7 @@
       },
       {
         "entity": "DEATH",
-        "value": "burial significant",
+        "value": "burial",
         "start": 39,
         "end": 54
       }
@@ -24021,7 +23852,7 @@
         "end": 47
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "reign duration",
         "start": 48,
         "end": 62
@@ -24038,7 +23869,7 @@
         "end": 47
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "family connections",
         "start": 48,
         "end": 66
@@ -24059,6 +23890,13 @@
         "value": "throne name",
         "start": 44,
         "end": 55
+      },
+      {
+        "entity": "LEGACY",
+        "value": "historical records",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -24093,6 +23931,12 @@
         "value": "kind of tomb",
         "start": 43,
         "end": 52
+      },{
+        "entity": "DEATH",
+        "value": "burial",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -24106,7 +23950,7 @@
         "end": 18
       },
       {
-        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "entity": "DEATH",
         "value": "tomb discovered",
         "start": 19,
         "end": 34
@@ -24127,17 +23971,30 @@
         "value": "burial site importance",
         "start": 22,
         "end": 44
+      },
+      {
+        "entity": "LEGACY",
+        "value": "historians",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
   {
-    "text": "What material evidence suggests Hor Awibre's wealth and status?",
+    "text": "What material evidence found in the tomb suggests Hor Awibre's wealth and status?",
     "entities": [
       {
         "entity": "PHARAOH",
         "value": "Hor Awibre",
         "start": 37,
         "end": 47
+      },
+      {
+        "entity": "DEATH",
+        "value": "tomb",
+        "start": 22,
+        "end": 44
       }
     ]
   },
@@ -24151,10 +24008,17 @@
         "end": 60
       },
       {
-        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "entity": "DEATH",
         "value": "standard burial place",
         "start": 18,
         "end": 39
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "dynasty",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -24168,8 +24032,8 @@
         "end": 58
       },
       {
-        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
-        "value": "Amenemhat III's pyramid",
+        "entity": "DEATH",
+        "value": "burial",
         "start": 18,
         "end": 41
       }
@@ -24189,6 +24053,13 @@
         "value": "burial site differ",
         "start": 25,
         "end": 48
+      },
+      {
+        "entity": "DEATH",
+        "value": "royal burial",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -25355,23 +25226,7 @@
       }
     ]
   },
-  {
-    "text": "What is one of the contradictions in historical accounts about Ahmose I?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Ahmose I",
-        "start": 55,
-        "end": 63
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "contradictions in historical accounts",
-        "start": 18,
-        "end": 52
-      }
-    ]
-  },
+ 
   {
     "text": "How did Ahmose I come to power?",
     "entities": [
@@ -27679,6 +27534,12 @@
         "value": "sun god imagery",
         "start": 8,
         "end": 23
+      },{
+        "entity": "DEATH",
+        "value": "tomb",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -27856,8 +27717,8 @@
         "end": 20
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "Hatshepsut's legacy",
+        "entity": "LEGACY",
+        "value": "legacy",
         "start": 21,
         "end": 39
       }
@@ -27873,7 +27734,7 @@
         "end": 20
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "LEGACY",
         "value": "erase Hatshepsut's inscriptions",
         "start": 21,
         "end": 49
@@ -28812,23 +28673,6 @@
         "value": "impact Egyptian history",
         "start": 22,
         "end": 44
-      }
-    ]
-  },
-  {
-    "text": "Why did Thutmose III erase Hatshepsut's inscriptions?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Thutmose III",
-        "start": 8,
-        "end": 20
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "erase Hatshepsut's inscriptions",
-        "start": 21,
-        "end": 49
       }
     ]
   },
@@ -35168,7 +35012,7 @@
         "end": 36
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "succeeded Khasekhemwy",
         "start": 37,
         "end": 58,
@@ -35494,14 +35338,14 @@
         "end": 0
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "DEATH",
         "value": "burial seals",
         "start": 24,
         "end": 36,
         "parent": "PHARAOH"
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "DEATH",
         "value": "Khasekhemwy's tomb",
         "start": 46,
         "end": 64,
@@ -35831,7 +35675,7 @@
         "end": 28
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "differ from predecessors",
         "start": 29,
         "end": 52,
@@ -35874,7 +35718,7 @@
         "end": 37
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "connection to predecessors",
         "start": 38,
         "end": 64,
@@ -36931,7 +36775,7 @@
         "end": 49
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "length of reign",
         "start": 30,
         "end": 45,
@@ -36949,7 +36793,7 @@
         "end": 36
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Manetho",
         "start": 19,
         "end": 26,
@@ -36967,7 +36811,7 @@
         "end": 55
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "length of reign",
         "start": 24,
         "end": 39,
@@ -36985,28 +36829,10 @@
         "end": 58
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "historical document",
         "start": 6,
         "end": 25,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "According to the Will of Prince Nekure, in what year count was it written?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Khafre",
-        "start": 0,
-        "end": 0
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "Will of Prince Nekure",
-        "start": 13,
-        "end": 33,
         "parent": "PHARAOH"
       }
     ]
@@ -37021,7 +36847,7 @@
         "end": 47
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "ancient Greek historians",
         "start": 10,
         "end": 34,
@@ -37039,7 +36865,7 @@
         "end": 44
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Herodotus and Diodorus",
         "start": 10,
         "end": 32,
@@ -37057,7 +36883,7 @@
         "end": 38
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "LEGACY",
         "value": "modern Egyptologists",
         "start": 8,
         "end": 27,
@@ -37550,10 +37376,24 @@
         "end": 20
       },
       {
+        "entity": "PERSONAL_DETAILS",
+        "value": "brothers",
+        "start": 20,
+        "end": 41,
+        "parent": "PHARAOH"
+      },
+      {
         "entity": "ADMINISTRATION_AND_GOVERNANCE",
         "value": "administrative role",
         "start": 24,
         "end": 34,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "DEATH",
+        "value": "death",
+        "start": 20,
+        "end": 41,
         "parent": "PHARAOH"
       }
     ]
@@ -37909,14 +37749,14 @@
         "end": 0
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Manetho",
         "start": 56,
         "end": 63,
         "parent": "PHARAOH"
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "reign duration",
         "start": 16,
         "end": 30,
@@ -37934,7 +37774,7 @@
         "end": 33
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "predecessor",
         "start": 34,
         "end": 45,
@@ -38125,7 +37965,7 @@
         "end": 20
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "predecessor",
         "start": 21,
         "end": 32,
@@ -38143,7 +37983,7 @@
         "end": 34
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "predecessor",
         "start": 15,
         "end": 26,
@@ -38799,7 +38639,7 @@
         "end": 35
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "predecessor",
         "start": 36,
         "end": 47,
@@ -38817,7 +38657,7 @@
         "end": 27
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "posthumous funerary cult",
         "start": 28,
         "end": 51,
@@ -38835,7 +38675,7 @@
         "end": 31
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "funerary cult decline",
         "start": 12,
         "end": 31,
@@ -39574,7 +39414,7 @@
       },
       {
         "entity": "RELIGIOUS_PRACTICES",
-        "value": "mortuary cult",
+        "value": "cult",
         "start": 21,
         "end": 35,
         "parent": "PHARAOH"
@@ -39743,7 +39583,7 @@
         "end": 40
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "successor",
         "start": 41,
         "end": 50,
@@ -39761,7 +39601,7 @@
         "end": 43
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "possible identities",
         "start": 44,
         "end": 62,
@@ -39786,7 +39626,7 @@
         "end": 39
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "sun temple",
         "start": 40,
         "end": 50,
@@ -40549,7 +40389,7 @@
         "end": 57
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Shepseskare",
         "start": 9,
         "end": 21,
@@ -40567,7 +40407,7 @@
         "end": 23
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "succession",
         "start": 24,
         "end": 34,
@@ -40585,7 +40425,7 @@
         "end": 50
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "reign duration",
         "start": 51,
         "end": 65,
@@ -40639,7 +40479,7 @@
         "end": 66
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "historian",
         "start": 8,
         "end": 17,
@@ -41234,13 +41074,6 @@
         "start": 47,
         "end": 58,
         "parent": "PHARAOH"
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "artifact",
-        "start": 6,
-        "end": 14,
-        "parent": "PHARAOH"
       }
     ]
   },
@@ -41671,7 +41504,7 @@
         "end": 48
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "family lineage",
         "start": 49,
         "end": 63,
@@ -41689,7 +41522,7 @@
         "end": 52
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "ECONOMIC_POLICIES",
         "value": "gold cylinder seal",
         "start": 12,
         "end": 30,
@@ -41707,7 +41540,7 @@
         "end": 45
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Turin Canon",
         "start": 12,
         "end": 23,
@@ -41725,14 +41558,7 @@
         "end": 71
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "classical sources",
-        "start": 3,
-        "end": 20,
-        "parent": "PHARAOH"
-      },
-      {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Turin Canon",
         "start": 33,
         "end": 44,
@@ -41750,7 +41576,7 @@
         "end": 25
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "reign duration",
         "start": 26,
         "end": 40,
@@ -42408,7 +42234,7 @@
         "parent": "PHARAOH"
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "ruled as pharaoh",
         "start": 44,
         "end": 60,
@@ -42426,7 +42252,7 @@
         "end": 44
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "successor",
         "start": 45,
         "end": 54,
@@ -42444,7 +42270,7 @@
         "end": 43
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "daughter Meketaten",
         "start": 44,
         "end": 61,
@@ -42462,7 +42288,7 @@
         "end": 0
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "DEATH",
         "value": "Meketaten death",
         "start": 19,
         "end": 34,
@@ -42535,11 +42361,18 @@
       },
       {
         "entity": "ARCHITECTURAL_ACHIEVEMENTS",
-        "value": "art feature",
+        "value": "Egyptian art",
+        "start": 7,
+        "end": 16,
+        "parent": "PHARAOH"
+      },{
+        "entity": "PERSONAL_DETAILS",
+        "value": "reign",
         "start": 7,
         "end": 16,
         "parent": "PHARAOH"
       }
+
     ]
   },
   {
@@ -43557,7 +43390,7 @@
         "end": 34
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "parentage",
         "start": 35,
         "end": 44,
@@ -43575,7 +43408,7 @@
         "end": 44
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "DEATH",
         "value": "cause of death",
         "start": 45,
         "end": 59,
@@ -43593,7 +43426,7 @@
         "end": 56
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "DEATH",
         "value": "bone fragments",
         "start": 24,
         "end": 38,
@@ -43611,8 +43444,8 @@
         "end": 34
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "ay and horemheb",
+        "entity": "PERSONAL_DETAILS",
+        "value": "relationship with ay and horemheb",
         "start": 35,
         "end": 45,
         "parent": "PHARAOH"
@@ -43816,7 +43649,7 @@
         "parent": "PHARAOH"
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "relation to Ay",
         "start": 35,
         "end": 48,
@@ -43913,7 +43746,7 @@
         "parent": "PHARAOH"
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "heir apparent",
         "start": 42,
         "end": 55,
@@ -43949,7 +43782,7 @@
         "end": 0
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "succession",
         "start": 19,
         "end": 29,
@@ -43967,7 +43800,7 @@
         "end": 16
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "seize power",
         "start": 17,
         "end": 41,
@@ -44084,7 +43917,7 @@
     ]
   },
   {
-    "text": "What did Horemheb's reign mark a return to?",
+    "text": "What did Horemheb's social structures return to ?",
     "entities": [
       {
         "entity": "PHARAOH",
@@ -44094,7 +43927,7 @@
       },
       {
         "entity": "SOCIAL_REFORMS",
-        "value": "return to",
+        "value": "social structures",
         "start": 19,
         "end": 38,
         "parent": "PHARAOH"
@@ -44228,7 +44061,7 @@
     ]
   },
   {
-    "text": "What did Horemheb's reign mark the end of?",
+    "text": "What did Horemheb's reign mark?",
     "entities": [
       {
         "entity": "PHARAOH",
@@ -44237,7 +44070,7 @@
         "end": 18
       },
       {
-        "entity": "RELIGIOUS_PRACTICES",
+        "entity": "PERSONAL_DETAILS",
         "value": "reign mark",
         "start": 19,
         "end": 38,
@@ -44489,7 +44322,7 @@
         "end": 30
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "succession",
         "start": 31,
         "end": 41,
@@ -44507,7 +44340,7 @@
         "end": 28
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "relationship with Ay",
         "start": 29,
         "end": 48,
@@ -44525,7 +44358,7 @@
         "end": 28
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "DEATH",
         "value": "role in burial",
         "start": 29,
         "end": 43,
@@ -44687,7 +44520,7 @@
         "end": 51
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "parentage",
         "start": 6,
         "end": 24,
@@ -44795,8 +44628,8 @@
         "end": 35
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "role after Akhenaten's death",
+        "entity": "PERSONAL_DETAILS",
+        "value": "role after Akhenaten's",
         "start": 6,
         "end": 24,
         "parent": "PHARAOH"
@@ -45074,42 +44907,6 @@
     ]
   },
   {
-    "text": "What older theories about Nefertiti's disappearance have been discredited?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Nefertiti",
-        "start": 25,
-        "end": 34
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "older theories",
-        "start": 12,
-        "end": 35,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "What does the 2012 inscription confirm about Nefertiti?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Nefertiti",
-        "start": 41,
-        "end": 50
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "2012 inscription",
-        "start": 10,
-        "end": 25,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
     "text": "When did Nefertiti's reign (if she ruled as pharaoh) likely end?",
     "entities": [
       {
@@ -45173,7 +44970,7 @@
         "end": 32
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "identity as pharaoh",
         "start": 12,
         "end": 30,
@@ -45191,7 +44988,7 @@
         "end": 30
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "parentage",
         "start": 12,
         "end": 21,
@@ -45209,7 +45006,7 @@
         "end": 51
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "DEATH",
         "value": "tomb location",
         "start": 24,
         "end": 37,
@@ -45217,42 +45014,7 @@
       }
     ]
   },
-  {
-    "text": "What is the significance of the 'Elder Lady' and 'Younger Lady' mummies?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Nefertiti",
-        "start": 0,
-        "end": 0
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "Elder Lady and Younger Lady mummies",
-        "start": 24,
-        "end": 60,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "What does DNA evidence suggest about the 'Younger Lady'?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Nefertiti",
-        "start": 0,
-        "end": 0
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "DNA evidence",
-        "start": 6,
-        "end": 18,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
+  
   {
     "text": "What is the significance of the Amarna Period?",
     "entities": [
@@ -45846,7 +45608,7 @@
         "end": 31
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "parentage and titles",
         "start": 32,
         "end": 51,
@@ -45864,8 +45626,8 @@
         "end": 30
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "royal family role",
+        "entity": "PERSONAL_DETAILS",
+        "value": "royal family",
         "start": 31,
         "end": 48,
         "parent": "PHARAOH"
@@ -46403,24 +46165,6 @@
     ]
   },
   {
-    "text": "What are the mythological variations involving Sekhmet?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Sekhmet",
-        "start": 38,
-        "end": 45
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "mythological variations",
-        "start": 9,
-        "end": 33,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
     "text": "What is the iconographic confusion involving Sekhmet?",
     "entities": [
       {
@@ -46430,7 +46174,7 @@
         "end": 45
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "RELIGIOUS_PRACTICES",
         "value": "iconographic confusion",
         "start": 9,
         "end": 33,
@@ -48035,8 +47779,8 @@
         "end": 47
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "contradictions",
+        "entity": "PERSONAL_DETAILS",
+        "value": "regin",
         "start": 12,
         "end": 35,
         "parent": "PHARAOH"
@@ -48849,7 +48593,7 @@
         "end": 0
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "Ekwesh identity debate",
         "start": 24,
         "end": 54,
@@ -48867,64 +48611,10 @@
         "end": 0
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "Ekwesh circumcision",
         "start": 11,
         "end": 46,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "What does the Merneptah Stele claim about Israel?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Merneptah",
-        "start": 21,
-        "end": 30
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "Israel's claim",
-        "start": 4,
-        "end": 20,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "What does archaeological evidence suggest about Israel during Merneptah's reign?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Merneptah",
-        "start": 68,
-        "end": 77
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "archaeological evidence",
-        "start": 4,
-        "end": 67,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "Why might the Merneptah Stele's claim about Israel be exaggerated?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Merneptah",
-        "start": 31,
-        "end": 40
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "Israel being exaggerated",
-        "start": 4,
-        "end": 30,
         "parent": "PHARAOH"
       }
     ]
@@ -49166,8 +48856,8 @@
         "end": 23
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "challenged",
+        "entity": "PERSONAL_DETAILS",
+        "value": "regin",
         "start": 0,
         "end": 8,
         "parent": "PHARAOH"
@@ -49184,7 +48874,7 @@
         "end": 49
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Amenmesse",
         "start": 16,
         "end": 25,
@@ -49423,7 +49113,14 @@
         "start": 15,
         "end": 29,
         "parent": "PHARAOH"
+      },{
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
+
     ]
   },
   {
@@ -49509,7 +49206,7 @@
       },
       {
         "entity": "LEGACY",
-        "value": "contributions",
+        "value": "civilization",
         "start": 6,
         "end": 19,
         "parent": "PHARAOH"
@@ -49621,6 +49318,13 @@
         "start": 12,
         "end": 26,
         "parent": "PHARAOH"
+      },
+      {
+        "entity": "DEATH",
+        "value": "death",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -49634,7 +49338,7 @@
         "end": 0
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Amenmesse's identity",
         "start": 24,
         "end": 44,
@@ -49652,7 +49356,7 @@
         "end": 0
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Takhat's role",
         "start": 26,
         "end": 39,
@@ -49761,7 +49465,7 @@
       },
       {
         "entity": "ADMINISTRATION_AND_GOVERNANCE",
-        "value": "damnatio memoriae campaign",
+        "value": "damnatio memoriae",
         "start": 12,
         "end": 38,
         "parent": "PHARAOH"
@@ -49772,7 +49476,7 @@
     "text": "What is the main debate surrounding Amenmesse's identity?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Amenmesse's identity",
         "start": 31,
         "end": 51
@@ -49783,8 +49487,8 @@
     "text": "What does some evidence suggest about Amenmesse's relationship to Seti II?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
-        "value": "Amenmesse's relationship to Seti II",
+        "entity": "PERSONAL_DETAILS",
+        "value": "Amenmesse's relationship",
         "start": 33,
         "end": 67
       },
@@ -49800,7 +49504,7 @@
     "text": "What alternative interpretation exists about Amenmesse's claim to the throne?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Amenmesse's claim to the throne",
         "start": 42,
         "end": 72
@@ -49808,38 +49512,10 @@
     ]
   },
   {
-    "text": "Who is Takhat, and why is her role unclear?",
-    "entities": [
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "Takhat",
-        "start": 7,
-        "end": 13
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "her role",
-        "start": 24,
-        "end": 32
-      }
-    ]
-  },
-  {
-    "text": "What do some scholars propose about the name \"Takhat\"?",
-    "entities": [
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "the name \"Takhat\"",
-        "start": 33,
-        "end": 48
-      }
-    ]
-  },
-  {
     "text": "How is Takhat's depiction possibly linked to Seti II's victory?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Takhat's depiction",
         "start": 7,
         "end": 25
@@ -49856,13 +49532,13 @@
     "text": "Who was Paneb, and what was he accused of?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
         "value": "Paneb",
         "start": 7,
         "end": 12
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
         "value": "he accused of",
         "start": 25,
         "end": 38
@@ -49873,7 +49549,7 @@
     "text": "What does the trial of Paneb reveal about the period?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
         "value": "the trial of Paneb",
         "start": 10,
         "end": 26
@@ -49883,28 +49559,12 @@
   {
     "text": "What is unclear about the \"war\" mentioned in records related to Paneb's trial?",
     "entities": [
+     
       {
-        "entity": "CONTRADICTIONS",
-        "value": "the \"war\" mentioned in records",
-        "start": 19,
-        "end": 48
-      },
-      {
-        "entity": "CONTRADICTIONS",
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
         "value": "Paneb's trial",
         "start": 63,
         "end": 76
-      }
-    ]
-  },
-  {
-    "text": "What broader historical conflicts are hinted at in these debates?",
-    "entities": [
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "broader historical conflicts",
-        "start": 5,
-        "end": 31
       }
     ]
   },
@@ -49937,7 +49597,7 @@
       },
       {
         "entity": "DEATH",
-        "value": "rule before his death",
+        "value": "before his death",
         "start": 21,
         "end": 41,
         "parent": "PHARAOH"
@@ -49955,7 +49615,7 @@
       },
       {
         "entity": "DEATH",
-        "value": "death announced to the workers at Deir el-Medina",
+        "value": "death announced",
         "start": 18,
         "end": 64,
         "parent": "PHARAOH"
@@ -50027,7 +49687,7 @@
       },
       {
         "entity": "DEATH",
-        "value": "burial site identified in the Valley of the Kings",
+        "value": "burial site identified",
         "start": 16,
         "end": 62,
         "parent": "PHARAOH"
@@ -50140,8 +49800,8 @@
         "end": 48
       },
       {
-        "entity": "LEGACY",
-        "value": "Trial of Paneb reveal about reign",
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "Trial of Paneb reveal",
         "start": 10,
         "end": 40,
         "parent": "PHARAOH"
@@ -50354,9 +50014,16 @@
       },
       {
         "entity": "RELIGIOUS_PRACTICES",
-        "value": "gods did honor in his religious practices",
+        "value": "gods did ",
         "start": 19,
         "end": 55,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "honor in his religious practices",
+        "start": 15,
+        "end": 29,
         "parent": "PHARAOH"
       }
     ]
@@ -50380,7 +50047,7 @@
     ]
   },
   {
-    "text": "Which temple did Seti II construct in the Timna Valley?",
+    "text": "What religious structures did Seti II built?",
     "entities": [
       {
         "entity": "PHARAOH",
@@ -50390,7 +50057,7 @@
       },
       {
         "entity": "RELIGIOUS_PRACTICES",
-        "value": "temple did construct in the Timna Valley",
+        "value": "religious structures",
         "start": 24,
         "end": 60,
         "parent": "PHARAOH"
@@ -50408,7 +50075,7 @@
       },
       {
         "entity": "RELIGIOUS_PRACTICES",
-        "value": "major religious site did make additions",
+        "value": "major religious site",
         "start": 43,
         "end": 78,
         "parent": "PHARAOH"
@@ -50426,7 +50093,7 @@
       },
       {
         "entity": "RELIGIOUS_PRACTICES",
-        "value": "introduce new religious practices, or did follow tradition",
+        "value": "introduce new religious practices",
         "start": 12,
         "end": 66,
         "parent": "PHARAOH"
@@ -50485,6 +50152,13 @@
         "value": "Seti II",
         "start": 21,
         "end": 28
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "Karnak Temple",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -50496,6 +50170,13 @@
         "value": "Seti II",
         "start": 31,
         "end": 38
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "chapels at Karnak",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -50507,6 +50188,13 @@
         "value": "Seti II",
         "start": 45,
         "end": 52
+      },
+      {
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
+        "value": "barge",
+        "start": 15,
+        "end": 29,
+        "parent": "PHARAOH"
       }
     ]
   },
@@ -51209,16 +50897,10 @@
     "text": "Who were the Ekwesh, and why is their identity debated?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "Ekwesh",
         "start": 11,
         "end": 17
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "their identity debated",
-        "start": 33,
-        "end": 54
       }
     ]
   },
@@ -51226,16 +50908,10 @@
     "text": "What detail about the Ekwesh conflicts with the theory that they were Greek?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "Ekwesh",
         "start": 20,
         "end": 26
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "conflicts with the theory that they were Greek",
-        "start": 27,
-        "end": 70
       }
     ]
   },
@@ -51243,129 +50919,22 @@
     "text": "Why do some scholars doubt that the Ekwesh were Greek?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "Ekwesh",
         "start": 33,
         "end": 39
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "doubt that they were Greek",
-        "start": 40,
-        "end": 64
       }
     ]
   },
-  {
-    "text": "What claim does the Merneptah Stele make about Israel?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Merneptah",
-        "start": 19,
-        "end": 33
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "claim about Israel",
-        "start": 34,
-        "end": 51
-      }
-    ]
-  },
-  {
-    "text": "Does archaeological evidence support the stele's claim that Israel was wiped out?",
-    "entities": [
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "archaeological evidence",
-        "start": 5,
-        "end": 29
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "stele's claim that Israel was wiped out",
-        "start": 38,
-        "end": 77
-      }
-    ]
-  },
-  {
-    "text": "What does the survival of Israel suggest about the stele's accuracy?",
-    "entities": [
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "survival of Israel",
-        "start": 10,
-        "end": 27
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "stele's accuracy",
-        "start": 48,
-        "end": 62
-      }
-    ]
-  },
-  {
-    "text": "Could the pharaoh's inscription about Israel's destruction have been exaggerated?",
-    "entities": [
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "Israel's destruction have been exaggerated",
-        "start": 38,
-        "end": 77
-      }
-    ]
-  },
-  {
-    "text": "What possible reason would Merneptah have for exaggerating Israel's defeat?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Merneptah",
-        "start": 25,
-        "end": 34
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "exaggerating Israel's defeat",
-        "start": 39,
-        "end": 65
-      }
-    ]
-  },
-  {
-    "text": "How does the Merneptah Stele contribute to debates on ancient propaganda?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Merneptah",
-        "start": 13,
-        "end": 27
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "contribute to debates on ancient propaganda",
-        "start": 28,
-        "end": 70
-      }
-    ]
-  },
+ 
   {
     "text": "What does the Ekwesh circumcision detail reveal about historical records?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "Ekwesh circumcision detail",
         "start": 10,
         "end": 34
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "reveal about historical records",
-        "start": 35,
-        "end": 65
       }
     ]
   },
@@ -51526,7 +51095,7 @@
     "entities": [
       {
         "entity": "ADMINISTRATION_AND_GOVERNANCE",
-        "value": "key reason for moving the capital to Memphis",
+        "value": "moving the capital to Memphis",
         "start": 10,
         "end": 51
       }
@@ -51926,24 +51495,6 @@
         "value": "role did art play",
         "start": 8,
         "end": 36,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "Which temple served as Ramesses II's mortuary complex?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Ramesses II",
-        "start": 30,
-        "end": 41
-      },
-      {
-        "entity": "ADMINISTRATION_AND_GOVERNANCE",
-        "value": "mortuary complex",
-        "start": 42,
-        "end": 58,
         "parent": "PHARAOH"
       }
     ]
@@ -52456,7 +52007,7 @@
     "text": "What was the real outcome of the Battle of Kadesh?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "real outcome of the Battle of Kadesh",
         "start": 12,
         "end": 46
@@ -52464,39 +52015,10 @@
     ]
   },
   {
-    "text": "Why did the Hittites accuse Ramesses II of harboring Mursili III?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Ramesses II",
-        "start": 28,
-        "end": 39
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "harboring Mursili III",
-        "start": 8,
-        "end": 46,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "What controversy surrounds the pharaoh's hair color?",
-    "entities": [
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "controversy surrounds pharaoh's hair color",
-        "start": 8,
-        "end": 47
-      }
-    ]
-  },
-  {
     "text": "How do modern scholars view his victory claims at Kadesh?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "modern scholars view his victory claims at Kadesh",
         "start": 8,
         "end": 54
@@ -52504,22 +52026,17 @@
     ]
   },
   {
-    "text": "What was the diplomatic consequence of the Mursili III incident?",
+    "text": "Why do some scholars dispute the red hair findings in ramesses ii mummy?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
-        "value": "diplomatic consequence of the Mursili III incident",
-        "start": 12,
-        "end": 59
-      }
-    ]
-  },
-  {
-    "text": "Why do some scholars dispute the red hair findings?",
-    "entities": [
+        "entity": "PHARAOH",
+        "value": "ramesses ii",
+        "start": 37,
+        "end": 47
+      },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "scholars dispute the red hair findings",
+        "entity": "DEATH",
+        "value": "mummy",
         "start": 12,
         "end": 47
       }
@@ -52529,7 +52046,7 @@
     "text": "How did the Treaty of Kadesh resolve tensions?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "Treaty of Kadesh resolve tensions",
         "start": 8,
         "end": 40
@@ -52546,7 +52063,7 @@
         "end": 40
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "evidence challenges propaganda",
         "start": 8,
         "end": 37,
@@ -52558,7 +52075,7 @@
     "text": "How does the Battle of Kadesh reflect his leadership style?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "MILITARY_CAMPAIGNS",
         "value": "Battle of Kadesh reflect his leadership style",
         "start": 8,
         "end": 51
@@ -52569,7 +52086,7 @@
     "text": "What debates exist about his ethnic background?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "debates exist about his ethnic background",
         "start": 8,
         "end": 45
@@ -53435,13 +52952,13 @@
         "end": 63
       },
       {
-        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "statues",
         "start": 15,
         "end": 33
       },
       {
-        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "Mortuary Temple of Amenhotep III",
         "start": 50,
         "end": 81
@@ -53509,7 +53026,7 @@
         "end": 63
       },
       {
-        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "700+ Sekhmet statues",
         "start": 30,
         "end": 50
@@ -53526,7 +53043,7 @@
     "text": "Who commissioned the construction of the Mortuary Temple statues?",
     "entities": [
       {
-        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "Mortuary Temple statues",
         "start": 45,
         "end": 68
@@ -53595,7 +53112,7 @@
         "end": 63
       },
       {
-        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "entity": "ARCHITECTURAL_ACHIEVEMENTS",
         "value": "Mortuary Temple of Amenhotep III",
         "start": 8,
         "end": 39
@@ -53937,17 +53454,6 @@
     ]
   },
   {
-    "text": "What are the two different outcomes of the beer deception myth?",
-    "entities": [
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "beer deception myth",
-        "start": 12,
-        "end": 58
-      }
-    ]
-  },
-  {
     "text": "Why is Sekhmet sometimes confused with Bastet?",
     "entities": [
       {
@@ -53957,7 +53463,7 @@
         "end": 63
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "RELIGIOUS_PRACTICES",
         "value": "confused with Bastet",
         "start": 7,
         "end": 44
@@ -53974,7 +53480,7 @@
         "end": 63
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "RELIGIOUS_PRACTICES",
         "value": "tricked by the beer",
         "start": 42,
         "end": 76
@@ -53991,7 +53497,7 @@
         "end": 63
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "RELIGIOUS_PRACTICES",
         "value": "feline goddesses difficult",
         "start": 5,
         "end": 77
@@ -54008,7 +53514,7 @@
         "end": 63
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "RELIGIOUS_PRACTICES",
         "value": "Ra",
         "start": 8,
         "end": 59
@@ -54025,27 +53531,10 @@
         "end": 63
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "RELIGIOUS_PRACTICES",
         "value": "goddess shares iconographic",
         "start": 5,
         "end": 57
-      }
-    ]
-  },
-  {
-    "text": "What emotion does Sekhmet feel in the alternate myth where she leaves Egypt?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Sekhmet",
-        "start": 56,
-        "end": 63
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "alternate myth",
-        "start": 5,
-        "end": 73
       }
     ]
   },
@@ -54059,27 +53548,10 @@
         "end": 63
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "RELIGIOUS_PRACTICES",
         "value": "clear artistic distinctions between Bastet",
         "start": 12,
         "end": 62
-      }
-    ]
-  },
-  {
-    "text": "What was the consequence of Sekhmet leaving Egypt in some myths?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Sekhmet",
-        "start": 56,
-        "end": 63
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "leaving Egypt in some myths",
-        "start": 12,
-        "end": 59
       }
     ]
   },
@@ -54093,7 +53565,7 @@
         "end": 63
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "deity's power",
         "start": 5,
         "end": 56
@@ -54728,7 +54200,7 @@
         "end": 27
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "royal title",
         "start": 5,
         "end": 16,
@@ -54740,40 +54212,10 @@
     "text": "Why is Queen Ahmose's lack of the King's Daughter title significant?",
     "entities": [
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Queen Ahmose's lack of the King's Daughter title",
         "start": 7,
         "end": 53,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "What incorrect assumption did older historical works make about Thutmose I's lineage?",
-    "entities": [
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "incorrect assumption did older historical works make",
-        "start": 5,
-        "end": 52,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "How has the understanding of Mutnofret's role evolved over time?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Mutnofret",
-        "start": 29,
-        "end": 38
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "understanding of role evolved over time",
-        "start": 8,
-        "end": 45,
         "parent": "PHARAOH"
       }
     ]
@@ -54788,8 +54230,8 @@
         "end": 31
       },
       {
-        "entity": "CONTRADICTIONS",
-        "value": "uncertain about relationship with Thutmose I's other sons",
+        "entity": "PERSONAL_DETAILS",
+        "value": "relationship with Thutmose I's other sons",
         "start": 8,
         "end": 62,
         "parent": "PHARAOH"
@@ -54806,7 +54248,7 @@
         "end": 69
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "sons (Amenmose and Wadjmose) had unclear ties",
         "start": 15,
         "end": 59,
@@ -54824,27 +54266,9 @@
         "end": 38
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "debate exists regarding influence in the royal family",
         "start": 5,
-        "end": 54,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "Why is Mutnofret's connection to earlier kings important?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Mutnofret",
-        "start": 8,
-        "end": 17
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "connection to earlier kings important",
-        "start": 21,
         "end": 54,
         "parent": "PHARAOH"
       }
@@ -54860,28 +54284,10 @@
         "end": 34
       },
       {
-        "entity": "CONTRADICTIONS",
+        "entity": "PERSONAL_DETAILS",
         "value": "Queen Ahmose",
         "start": 5,
         "end": 58,
-        "parent": "PHARAOH"
-      }
-    ]
-  },
-  {
-    "text": "How did earlier historians misinterpret Mutnofret's role?",
-    "entities": [
-      {
-        "entity": "PHARAOH",
-        "value": "Mutnofret",
-        "start": 37,
-        "end": 46
-      },
-      {
-        "entity": "CONTRADICTIONS",
-        "value": "earlier historians misinterpret role",
-        "start": 8,
-        "end": 41,
         "parent": "PHARAOH"
       }
     ]
@@ -54940,4 +54346,1443 @@
       }
     ]
   }
+,
+  {
+    "text": "Where did Djoser initially start an unfinished tomb?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "entity": "DEATH",
+        "value": "unfinished tomb",
+        "start": 17,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where was Djoser ultimately buried?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "DEATH",
+        "value": "ultimately buried",
+        "start": 16,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What is the name of Djoser's final resting place?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 20,
+        "end": 26
+      },
+      {
+        "entity": "DEATH",
+        "value": "final resting place",
+        "start": 28,
+        "end": 46,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Djoser's burial location differ from earlier practices?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "DEATH",
+        "value": "burial location",
+        "start": 17,
+        "end": 60,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "In which region of Egypt was the Step Pyramid built?",
+    "entities": [
+      {
+        "entity": "DEATH",
+        "value": "Step Pyramid built",
+        "start": 33,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "How did Djoser's Step Pyramid influence future burial practices?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "DEATH",
+        "value": "future burial practices",
+        "start": 17,
+        "end": 61,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does Djoser’s burial at Saqqara indicate about the shift in royal burial practices?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "entity": "DEATH",
+        "value": "burial at Saqqara indicate about the shift in royal burial practices",
+        "start": 17,
+        "end": 80,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+ 
+  {
+    "text": "What was the impact of Djoser’s burial site on future pyramid construction?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 24,
+        "end": 30
+      },
+      {
+        "entity": "DEATH",
+        "value": "burial site on future pyramid construction",
+        "start": 32,
+        "end": 70,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "What was the posthumous status of Userkaf’s funerary cult?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 31,
+        "end": 38
+      },
+      {
+        "entity": "LEGACY",
+        "value": "posthumous status",
+        "start": 9,
+        "end": 51,
+        "parent": "PHARAOH"
+      },{
+        "entity": "LEGACY",
+        "value": "funerary cult",
+        "start": 9,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How long did Userkaf’s funerary cult remain active?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "entity": "LEGACY",
+        "value": "funerary cult remain active",
+        "start": 21,
+        "end": 56,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What happened to Userkaf’s mortuary temple by the Middle Kingdom?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 18,
+        "end": 25
+      },
+      {
+        "entity": "LEGACY",
+        "value": "mortuary temple by the Middle Kingdom",
+        "start": 27,
+        "end": 69,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How were blocks from Userkaf’s mortuary temple reused?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 21,
+        "end": 28
+      },
+      {
+        "entity": "LEGACY",
+        "value": "mortuary temple reused",
+        "start": 10,
+        "end": 55,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which pharaoh reused blocks from Userkaf’s mortuary temple?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 34,
+        "end": 41
+      },
+      {
+        "entity": "LEGACY",
+        "value": "mortuary temple",
+        "start": 24,
+        "end": 55,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the reuse of Userkaf’s temple blocks indicate about royal interest in Old Kingdom funerary cults?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 23,
+        "end": 30
+      },
+      {
+        "entity": "LEGACY",
+        "value": "temple blocks indicate about royal interest in Old Kingdom funerary cults",
+        "start": 13,
+        "end": 96,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Userkaf contribute to the establishment of the sun temple tradition?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "entity": "LEGACY",
+        "value": "contribute to the establishment of the sun temple tradition",
+        "start": 18,
+        "end": 70,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which deity’s worship did Userkaf promote?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 29,
+        "end": 36
+      },
+      {
+        "entity": "LEGACY",
+        "value": "deity’s worship",
+        "start": 6,
+        "end": 41,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What lasting effects did Userkaf’s promotion of Ra worship have on Egyptian society?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 25,
+        "end": 32
+      },
+      {
+        "entity": "LEGACY",
+        "value": "lasting effects promotion of Ra worship have on Egyptian society",
+        "start": 5,
+        "end": 83,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Userkaf’s contributions continue to impact Egypt even after his cult had faded?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Userkaf",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "entity": "LEGACY",
+        "value": "contributions continue to impact Egypt even after his cult had faded",
+        "start": 18,
+        "end": 84,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "Who is traditionally considered Djoser’s predecessor according to some historical records?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 35,
+        "end": 41
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "predecessor",
+        "start": 7,
+        "end": 48,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Which king do modern Egyptologists believe directly preceded Djoser?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 53,
+        "end": 59
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "modern Egyptologists believe directly preceded",
+        "start": 10,
+        "end": 59,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What evidence supports the claim that Djoser succeeded Khasekhemwy?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 36,
+        "end": 42
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "succeeded Khasekhemwy",
+        "start": 5,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Where were the burial seals mentioning Djoser found?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 35,
+        "end": 41
+      },
+      {
+        "entity": "DEATH",
+        "value": "burial seals",
+        "start": 14,
+        "end": 47,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Why do some Egyptologists reject Nebka as Djoser’s immediate predecessor?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 39,
+        "end": 45
+      },
+      {
+        "entity": "PERSONAL_DETAILS",
+        "value": "Nekba",
+        "start": 8,
+        "end": 67,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "What advancements in governance and resource management were seen during Djoser’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 59,
+        "end": 65
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "advancements in governance and resource management",
+        "start": 5,
+        "end": 49,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Djoser's vizier that oversaw major projects?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "vizier that oversaw major projects",
+        "start": 15,
+        "end": 46,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What major project did Imhotep oversee during Djoser’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 41,
+        "end": 47
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "major project did Imhotep oversee",
+        "start": 5,
+        "end": 36,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Djoser’s reign contribute to the improvement of state administration?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "improvement of state administration",
+        "start": 38,
+        "end": 72,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the oversight of major projects by Imhotep indicate about the administrative system during Djoser’s time?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 86,
+        "end": 92
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "oversight of major projects by Imhotep",
+        "start": 10,
+        "end": 45,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administrative system",
+        "start": 64,
+        "end": 85,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does Djoser's Horus name, Netjerikhet, mean?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "Horus name, Netjerikhet",
+        "start": 17,
+        "end": 38,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who was Nimaathap, and how was she honored during Djoser’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 48,
+        "end": 54
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "Nimaathap",
+        "start": 8,
+        "end": 17,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "honored during Djoser’s reign",
+        "start": 22,
+        "end": 51,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What religious advancements occurred during Djoser’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 46,
+        "end": 52
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "religious advancements",
+        "start": 5,
+        "end": 27,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What purpose did the Step Pyramid complex serve during Djoser's reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser",
+        "start": 54,
+        "end": 60
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "Step Pyramid complex",
+        "start": 19,
+        "end": 38,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "purpose",
+        "start": 5,
+        "end": 12,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How does the Step Pyramid complex reflect the integration of religion and architecture?",
+    "entities": [
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "Step Pyramid complex",
+        "start": 13,
+        "end": 32
+      },
+      {
+        "entity": "RELIGIOUS_PRACTICES",
+        "value": "integration of religion and architecture",
+        "start": 48,
+        "end": 86
+      }
+    ]
+  }
+,
+  {
+    "text": "How did Djoser’s reign likely impact social organization?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser’s reign",
+        "start": 8,
+        "end": 21
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "impact social organization",
+        "start": 27,
+        "end": 52,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the veneration of Nimaathap indicate about the social importance of royal family members?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "veneration of Nimaathap",
+        "start": 12,
+        "end": 34
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social importance",
+        "start": 45,
+        "end": 85,
+        "parent": "SOCIAL_REFORMS"
+      }
+      ,{
+        "entity": "PERSONAL_DETAILS",
+        "value": "family members",
+        "start": 7,
+        "end": 16,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "During whose reign did Nimaathap’s cult persist?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "Nimaathap’s cult persist",
+        "start": 16,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "What evidence shows the social significance of royal family members during Djoser’s time?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Djoser’s time",
+        "start": 70,
+        "end": 83
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social significance of royal family members",
+        "start": 20,
+        "end": 63,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "How did Snefru strengthen state administration during his reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "strengthen state administration",
+        "start": 19,
+        "end": 49,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was improved under Snefru’s rule to allow for large-scale pyramid construction?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 22,
+        "end": 28
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "large-scale pyramid construction",
+        "start": 32,
+        "end": 80,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Snefru ensure economic stability while mobilizing labor?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "mobilizing labor",
+        "start": 19,
+        "end": 64,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What impact did Snefru have on agricultural production during his reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 16,
+        "end": 22
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "impact on agricultural production",
+        "start": 26,
+        "end": 56,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Snefru’s social reforms support the workforce for his construction projects?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Snefru",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social reforms support the workforce",
+        "start": 19,
+        "end": 80,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+
+  {
+    "text": "What motivated Senusret III to restructure Egypt's administrative divisions?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 17,
+        "end": 29
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "restructure Egypt's administrative divisions",
+        "start": 30,
+        "end": 68,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Senusret III's restructuring of administrative divisions affect the number of nomes?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 9,
+        "end": 21
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "restructuring of administrative divisions",
+        "start": 22,
+        "end": 61,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "number of nomes",
+        "start": 68,
+        "end": 83,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What impact did the administrative restructuring have on the power of the nomarchs?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "administrative restructuring",
+        "start": 18,
+        "end": 45
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "power of the nomarchs",
+        "start": 50,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "text": "Into how many districts was Egypt divided during Senusret III’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 46,
+        "end": 58
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "divided into three large districts",
+        "start": 14,
+        "end": 45,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who appointed the council that governed each of the three districts?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "appointed the council",
+        "start": 4,
+        "end": 24
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "governed each of the three districts",
+        "start": 29,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "What was the role of the council appointed by the king in the new administrative structure?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "role of the council",
+        "start": 8,
+        "end": 27
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "new administrative structure",
+        "start": 51,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "text": "How did the centralization of power under Senusret III contribute to the strength of the central government?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 38,
+        "end": 50
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "centralization of power",
+        "start": 9,
+        "end": 31,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "strength of the central government",
+        "start": 62,
+        "end": 96,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What effect did the social reforms of Senusret III have on the development of the middle class?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 30,
+        "end": 42
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social reforms",
+        "start": 18,
+        "end": 32,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "development of the middle class",
+        "start": 52,
+        "end": 82,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What new opportunities did lower-level administrators find as a result of Senusret III's reforms?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 66,
+        "end": 78
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "new opportunities",
+        "start": 5,
+        "end": 22,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "lower-level administrators",
+        "start": 27,
+        "end": 52,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Senusret III’s social reforms contribute to the restoration of ma'at in Egypt?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Senusret III",
+        "start": 9,
+        "end": 21
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social reforms",
+        "start": 22,
+        "end": 36,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "restoration of ma'at",
+        "start": 50,
+        "end": 70,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "What shift in focus occurred during Akhenaten’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Akhenaten",
+        "start": 35,
+        "end": 44
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "shift in focus",
+        "start": 5,
+        "end": 19,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How did Akhenaten’s policies impact traditional institutions?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Akhenaten",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "policies impact traditional institutions",
+        "start": 18,
+        "end": 53,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the name of the new capital city during Akhenaten's reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Akhenaten",
+        "start": 48,
+        "end": 57
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "name of the new capital city",
+        "start": 8,
+        "end": 36,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "How might the relocation of the capital to Akhetaten have affected administrative life?",
+    "entities": [
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "relocation of the capital to Akhetaten",
+        "start": 13,
+        "end": 48,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "affected administrative life",
+        "start": 54,
+        "end": 81,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "In what ways did Akhenaten’s changes likely influence social structures?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Akhenaten",
+        "start": 19,
+        "end": 28
+      },
+      {
+        "entity": "SOCIAL_REFORMS",
+        "value": "social structures",
+        "start": 29,
+        "end": 66,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "Who played a crucial role in overseeing the construction of the Great Pyramid?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "overseeing the construction of the Great Pyramid",
+        "start": 36,
+        "end": 82
+      }
+    ]
+  },
+  {
+    "text": "What relation was Hemiunu to Khufu?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Khufu",
+        "start": 29,
+        "end": 34
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "Hemiunu",
+        "start": 5,
+        "end": 13,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What role did Hemiunu play during Khufu’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Khufu",
+        "start": 34,
+        "end": 39
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "role",
+        "start": 5,
+        "end": 9,
+        "parent": "PHARAOH"
+      },{
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "Hemiunu",
+        "start": 5,
+        "end": 9,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What does the text say about Khufu’s administrative structure?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Khufu",
+        "start": 29,
+        "end": 34
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administrative structure",
+        "start": 36,
+        "end": 59,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Does the text provide details on Khufu’s governance?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Khufu",
+        "start": 31,
+        "end": 36
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "governance",
+        "start": 40,
+        "end": 50,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "Who strengthened Menkaure’s administration during his reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 17,
+        "end": 25
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration",
+        "start": 27,
+        "end": 41,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What roles did Nebemakhet, Duaenre, Nikaure, and Iunmin hold in Menkaure’s administration?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 70,
+        "end": 78
+      },{
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "Nebemakhet, Duaenre, Nikaure, and Iunmin",
+        "start": 80,
+        "end": 94,
+        "parent": "PHARAOH"
+      }
+      ,
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration",
+        "start": 80,
+        "end": 94,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "Who were Menkaure’s half-brothers involved in his administration?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 9,
+        "end": 17
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration",
+        "start": 48,
+        "end": 62,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What position did Sekhemkare likely hold after Menkaure’s death?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 50,
+        "end": 58
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "Sekhemkare",
+        "start": 80,
+        "end": 94,
+        "parent": "PHARAOH"
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "position",
+        "start": 5,
+        "end": 13,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What was the role of viziers in Menkaure’s administration?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkaure",
+        "start": 39,
+        "end": 47
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration",
+        "start": 49,
+        "end": 63,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
+,
+  {
+    "text": "Where were nomarchs stationed during this period?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "nomarchs stationed",
+        "start": 6,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "How did the shift in the location of nomarchs impact regional administration?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "shift in the location of nomarchs",
+        "start": 12,
+        "end": 47
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "regional administration",
+        "start": 55,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "text": "What was one of the outcomes of Nyuserre Ini’s reign in terms of governance?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Nyuserre Ini",
+        "start": 31,
+        "end": 40
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "governance",
+        "start": 62,
+        "end": 72,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What role did nomarchs play in the administration of provinces?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "role of nomarchs",
+        "start": 10,
+        "end": 26
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administration of provinces",
+        "start": 38,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "What period did the advancements in administration and governance contribute to?",
+    "entities": [
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "advancements in administration and governance",
+        "start": 20,
+        "end": 63
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "period",
+        "start": 5,
+        "end": 11
+      }
+    ]
+  }
+,
+  {
+    "text": "What did Menkauhor Kaiu’s administrative policies likely reinforce?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkauhor Kaiu",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "administrative policies",
+        "start": 21,
+        "end": 44,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What types of systems supported royal building projects and temple offerings during Menkauhor Kaiu’s reign?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkauhor Kaiu",
+        "start": 76,
+        "end": 85
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "systems supported royal building projects and temple offerings",
+        "start": 15,
+        "end": 74,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What type of state did Menkauhor Kaiu preside over?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkauhor Kaiu",
+        "start": 27,
+        "end": 36
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "state",
+        "start": 15,
+        "end": 20,
+        "parent": "PHARAOH"
+      }
+    ]
+  },
+  {
+    "text": "What did Menkauhor Kaiu’s reign ensure for the Old Kingdom’s legacy?",
+    "entities": [
+      {
+        "entity": "PHARAOH",
+        "value": "Menkauhor",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "entity": "ADMINISTRATION_AND_GOVERNANCE",
+        "value": "reign ensure",
+        "start": 22,
+        "end": 34,
+        "parent": "PHARAOH"
+      }
+    ]
+  }
 ]
+
+

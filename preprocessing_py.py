@@ -1,5 +1,7 @@
 import nltk
 nltk.download('punkt_tab')
+nltk.download('wordnet')
+nltk.download('averaged_perceptron_tagger_eng')
 from nltk.stem import WordNetLemmatizer
 from nltk.corpus import stopwords
 from nltk import pos_tag, word_tokenize
@@ -486,13 +488,16 @@ def process_dataset_nltk(input_file, output_file):
 
 
 # Load your JSON knowledge base
-with open("knowledge_base_lower.json", "r",encoding='utf-8') as f:
+with open("./final_data/knowledge_base_final.json", "r",encoding='utf-8') as f:
     kb = json.load(f)
+
 
 # Preprocess function
 def preprocess_sentence(sentence):
     tokens = word_tokenize(sentence.lower())
-    lemmas = [lemmatizer.lemmatize(token) for token in tokens]
+    pos_tags = pos_tag(tokens)
+    # print("poss_tags",pos_tags)
+    lemmas = [lemmatizer.lemmatize(token.lower(),  get_wordnet_pos(tag)) for token, (_, tag) in zip(tokens, pos_tags)]
     non_stop_lemmas = [lemma for lemma in lemmas if lemma not in words_to_keep and lemma.isalnum()]
     return {"original_text": sentence, "tokens": tokens, "lemmas": lemmas, "non_stop_lemmas": non_stop_lemmas}
 
@@ -507,14 +512,14 @@ for pharaoh, sections in kb.items():
         ]
 
 # Save preprocessed knowledge base
-with open("preprocessed_knowledge_base_lower.json", "w") as f:
+with open("./final_data/preprocessed_knowledge_base_final.json", "w") as f:
     json.dump(preprocessed_kb, f, indent=2)
     
   
   
 def main():
   # To process an entire dataset file, uncomment and modify the following:
-  process_dataset('questions.json', 'processed_questions_lower.json')
+  process_dataset('./final_data/questions_final.json', './final_data/processed_questions_final.json')
 #   process_dataset_nltk('questions.json', 'processed_questions_nltk.json')
   
 if __name__ == "__main__":
